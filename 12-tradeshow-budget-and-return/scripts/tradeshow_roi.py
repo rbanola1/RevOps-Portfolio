@@ -32,12 +32,12 @@ for name, fit, booth, trav, days in EVENTS:
     travel = trav * (days * 250 + 500) * rng.uniform(.9, 1.2)       # hotel + meals + flights
     marketing = 500 + 700 * fit * rng.uniform(.6, 1.2)
     staff_time = trav * (days + 2) * 220                            # loaded daily cost of staff time
-    SC = 5.5                                                         # small-company scale
+    SC = 1.6                                                         # small-company scale: about $180K for all eight events (matches project 03)
     reg, build, ship, travel, marketing, staff_time = (x * SC for x in (reg, build, ship, travel, marketing, staff_time))
     cost = reg + build + ship + travel + marketing + staff_time
     # first-year revenue scales with audience fit (the main driver of event value), then leads and scans are derived from it
     revenue = cost * (.55 + 5.3 * (fit - .45)) * rng.uniform(.88, 1.12)
-    avg_deal = rng.uniform(9000, 13000)
+    avg_deal = rng.uniform(2200, 3200)                              # mostly catalogue orders (about $2,000 average, some larger)
     deals = max(1, int(revenue / avg_deal))
     qual = int(deals / rng.uniform(.10, .14))
     scans = int(qual / (.25 + .2 * fit))

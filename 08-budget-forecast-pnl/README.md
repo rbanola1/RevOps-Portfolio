@@ -17,11 +17,11 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** The budget was a single spreadsheet total, CRM revenue and invoices never matched, and the forecast was last month's number carried forward.
 - **Situation:** Leadership could not see plan against actual: CRM and accounting disagreed and forecasts were extrapolated from last month.
 - **Task:** Give one view of budget, forecast and cash.
 - **Action:** Built the budget by sales route, tracked monthly variance, built a pipeline-based forecast, reconciled CRM to invoices, and added simple scenario and product demand forecasts.
-- **Result:** The year is forecast at $3.2M against a $3.9M budget, the cause (a slow distributor ramp) is visible, and operations gets reorder flags.
+- **Result:** Leaders see one number: year to date 4.6% ahead of budget, full year forecast at $3.90M against a $3.8M plan, with the drivers visible (ICP-targeted pipeline and distributors signed ahead of plan). CRM and invoices reconcile to one figure, and operations gets reorder flags.
 
 ## The problem
 Leadership needed one view of how the year was going against budget, a forecast they could trust, and cash visibility. Three things made that hard: sales numbers from the CRM did not match accounting invoices, the budget lived in spreadsheets with no variance tracking, and forecasts were extrapolated from last month rather than built from the pipeline.
@@ -37,20 +37,20 @@ Leadership needed one view of how the year was going against budget, a forecast 
 | **Scenarios** | Pipeline converts lower or higher, shipping and COGS up, extra hiring, each with full-year revenue and operating profit |
 
 ## Results on the synthetic run (actuals Jan to Sep, forecast Oct to Dec)
-Scale: a company with a revenue plan of about $3.9M for the year, made up of catalogue products (low ticket) and custom projects (high ticket).
+Scale: a company with a revenue plan of $3.8M for the year, made up of catalogue products (about $1.7M, low ticket) and custom projects (about $2.1M, high ticket).
 
 | Metric | Budget | Actual / forecast |
 |---|---|---|
-| YTD revenue | $2.55M | $2.29M (-10%) |
-| YTD gross profit | $1.52M | $1.36M (-11%) |
-| YTD operating expenses | $1.52M | $1.52M (on budget) |
-| YTD operating profit | +$6K | -$158K |
-| Full-year revenue | $3.87M | $3.21M forecast (-17%) |
-| Full-year operating profit | +$220K | -$152K forecast |
+| YTD revenue | $2.50M | $2.61M (+4.6%) |
+| YTD gross profit | $1.49M | $1.55M (+3.9%) |
+| YTD operating expenses | $1.52M | $1.54M (+1.7%) |
+| YTD operating profit | -$24K | +$8K |
+| Full-year revenue | $3.80M | $3.90M forecast (+2.5%) |
+| Full-year operating profit | +$176K | +$213K forecast |
 
-**Why the gap:** the distributor channel ramps slower than budgeted, so revenue lags while costs stay on plan. The budget assumed the channel would contribute from midyear.
-**Won to invoiced:** invoices differ from CRM closed-won because shipping and tax are billed but not in deal amounts, partly offset by orders won but not yet shipped; the bridge in the chart reconciles the two ($2.29M closed-won to $2.37M invoiced).
-**Scenarios:** if the pipeline converts 15% worse, full-year operating profit drops to about -$233K; a 10% hiring increase costs about $54K more.
+**In plain words:** the company planned to sell $3.8M this year. Nine months in, it is ahead of plan, and the forecast says the year will finish around $3.9M with more profit than budgeted. The model shows why: ICP-targeted leads convert slightly better than planned, and the distributor channel (4 distributors signed in 7 months) started contributing earlier than the midyear ramp the budget assumed.
+**Won to invoiced:** invoices differ from CRM closed-won because shipping and tax are billed but not in deal amounts, partly offset by orders won but not yet shipped; the bridge in the chart reconciles the two ($2.61M closed-won to $2.71M invoiced), so sales and finance quote one number.
+**Scenarios:** even if the pipeline converts 15% worse, the year still lands at about $3.70M with an operating profit of about $102K; if it converts 10% better, revenue reaches about $4.02M. A 10% hiring increase costs about $54K of profit.
 
 ## Simple forecasts: sales scenarios and product demand
 ![Simple forecasts](charts/forecast_scenarios_and_demand.png)

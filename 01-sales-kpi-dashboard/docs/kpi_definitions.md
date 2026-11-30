@@ -9,8 +9,8 @@
 | Opportunity | Deal | A deal is created in any pipeline |
 | Customer | Deal | Deal closed won, including free-sample pipeline if reported separately |
 
-**Lead score:** maximum 100, engagement only, decays 20% every 3 months so stale activity stops counting.
-**MQL and SQL** are engagement-based and rep-qualified. Track them from the date scoring went live; do not back-fill earlier quarters.
+**Lead score:** maximum 100, combining company fit, contact fit, engagement and intent (see [GTM-Strategy 02](https://github.com/rbanola1/GTM-Strategy/tree/main/02-lead-scoring-redesign)). Engagement points decay 20% every 3 months so stale activity stops counting. MQL at 45, SQL at 65.
+**MQL and SQL** are score-based and rep-qualified. Track them from the date the combined score went live; do not back-fill earlier quarters.
 
 ## Conversion rates
 | KPI | Formula |

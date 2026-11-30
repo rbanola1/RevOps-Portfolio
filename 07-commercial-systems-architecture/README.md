@@ -1,13 +1,13 @@
 # 07 | Commercial Systems Architecture: Lead to Cash
 
-**Fictional company:** RB Tech · **All data is synthetic**
+**Fictional company:** RB Tech Â· **All data is synthetic**
 
 ![Architecture overview](charts/architecture_overview.png)
 
 ## At a glance
 ```mermaid
 flowchart LR
-    A["Tools disconnected and orders handled by hand"] --> B["Six-layer map with one owner per integration"] --> C["Deal won to invoice 7.8 to 4.4 days"]
+    A["Tools disconnected and orders handled by hand"] --> B["Six-layer map with one owner per integration"] --> C["Deal won to invoice 7.8 to 4.5 days"]
     classDef p fill:#EEF0F3,stroke:#9AA5B1,color:#222
     classDef b fill:#DCE8F7,stroke:#2B5C9E,color:#222
     classDef r fill:#CFE9E3,stroke:#2A9D8F,color:#222
@@ -17,11 +17,11 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** Each tool had been bought on its own over the years, and nobody owned how they talked to each other.
 - **Situation:** The commercial stack had grown one tool at a time, nobody could draw the whole picture, and orders were retyped two or three times.
 - **Task:** Map lead-to-cash end to end and connect it with one owner and one direction per link.
 - **Action:** Drew a six-layer map, wrote an integration register with a match key per connection, linked the CRM and accounting, and documented the CRM-to-reporting runbook.
-- **Result:** Deal-won to invoice fell from 7.8 to 4.4 days and orders with an exception fell from 19% to 5%.
+- **Result:** Deal-won to invoice fell from 7.8 to 4.5 days (-43%) and orders with an exception fell from 19% to 7%, across about 1,100 orders a year.
 
 ## The problem
 The commercial stack had grown one tool at a time: lead sources, a CRM, a web store, an inventory system, accounting software, marketplace platforms, distributors and dashboards. Nobody could draw the whole picture. Products existed in several places with different IDs, someone re-typed each order two or three times, tax-exempt customers were billed tax, duplicate customers appeared, channel orders arrived by email and had no clear path into fulfilment, and revenue in the CRM never matched the invoices.
@@ -94,13 +94,13 @@ Tools behind the roles: a scientific lead database queried by an AI assistant ov
 6. **GTM tools never write to the CRM directly.** Imports are reviewed, tagged by source, and checked against existing records first. All outbound email is sent from the CRM.
 7. **Monitor exceptions, not only successes.** A monthly three-way reconciliation compares CRM, ERP and invoice totals and lists every mismatch.
 
-## Results on the synthetic run (1,500 orders, go-live mid-June)
+## Results on the synthetic run (1,100 orders a year, go-live mid-June)
 | Metric | Manual | Integrated |
 |---|---|---|
-| Days from deal won to invoice | 7.8 | 4.4 (-43%) |
-| Orders with an integration exception | 18.9% | 5.1% |
-| Most common exception | Product ID missing or mismatched | Product ID missing or mismatched |
-| Tax-exempt flag errors | 35 orders | 4 orders |
+| Days from deal won to invoice | 7.8 | 4.5 (-43%) |
+| Orders with an integration exception | 18.6% | 6.7% |
+| Most common exception | Product ID missing or mismatched | Order waiting in the sync queue (clears itself) |
+| Tax-exempt flag errors | 22 orders | 10 orders |
 
 The numbers are simulated; the structure is the point.
 
@@ -111,8 +111,8 @@ The accounting system and the CRM are connected so finance and customer data can
 A written runbook covers how data moves from the CRM into the BI model: the owner of each step, the maintenance routine, and the points where it fails, with the symptom, the check and the fix for each. See [docs/crm_to_bi_runbook.md](docs/crm_to_bi_runbook.md).
 
 ## Documents and diagrams
-- [docs/integration_register.md](docs/integration_register.md) · [docs/layers.md](docs/layers.md) · [docs/data_ownership.md](docs/data_ownership.md) · [docs/decision_log.md](docs/decision_log.md) · [docs/reconciliation_and_monitoring.md](docs/reconciliation_and_monitoring.md)
-- [diagrams/system_map.md](diagrams/system_map.md) · [diagrams/order_flow.md](diagrams/order_flow.md)
+- [docs/integration_register.md](docs/integration_register.md) Â· [docs/layers.md](docs/layers.md) Â· [docs/data_ownership.md](docs/data_ownership.md) Â· [docs/decision_log.md](docs/decision_log.md) Â· [docs/reconciliation_and_monitoring.md](docs/reconciliation_and_monitoring.md)
+- [diagrams/system_map.md](diagrams/system_map.md) Â· [diagrams/order_flow.md](diagrams/order_flow.md)
 
 ## Reproduce
 ```bash
@@ -121,4 +121,4 @@ python scripts/order_to_cash.py    # writes data/*.csv and charts/architecture_o
 ```
 
 ## Skills shown
-Systems architecture · integration design · data governance and ownership · CRM, ERP, accounting and ecommerce integration · channel order operations · reconciliation and exception monitoring · process automation · stakeholder alignment
+Systems architecture Â· integration design Â· data governance and ownership Â· CRM, ERP, accounting and ecommerce integration Â· channel order operations Â· reconciliation and exception monitoring Â· process automation Â· stakeholder alignment

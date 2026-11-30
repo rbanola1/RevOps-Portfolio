@@ -1,6 +1,7 @@
 source,closed,win_rate,avg_won_deal
-Distributor referral,115,0.45,6625.96
-Existing customer,81,0.77,5436.29
-Inbound web,138,0.15,6861.9
-Outbound sequence,133,0.17,2300.0
-Trade show,154,0.28,2026.74
+Distributor referral,228,0.4,4566.85
+Existing customer,723,0.64,6624.14
+Inbound web,304,0.24,3958.9
+Lead database (ICP-matched),178,0.28,7537.76
+Outbound sequence,354,0.21,2500.0
+Trade show,422,0.28,4343.7

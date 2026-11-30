@@ -1,7 +1,7 @@
 measure,value
-Open pipeline value,632500.0
-Weighted pipeline,301342.5
-Quota next quarter,263541.67
-Coverage (open / quota),2.4
-Coverage after removing stalled,2.27
-Open value needed for 3x coverage,790625.0
+Open pipeline value,2445950.0
+Weighted pipeline,758542.5
+Quota next quarter,760000.0
+Coverage (open / quota),3.22
+Coverage after removing stalled,2.62
+Open value needed for 3x coverage,2280000.0

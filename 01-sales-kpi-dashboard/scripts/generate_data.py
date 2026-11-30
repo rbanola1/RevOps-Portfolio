@@ -19,7 +19,7 @@ DATA.mkdir(exist_ok=True)
 CHARTS.mkdir(exist_ok=True)
 rng = np.random.default_rng(SEED)
 
-REPS = ["Avery Stone", "Jordan Pike", "Casey Lund"]
+REPS = ["Avery Stone", "Jordan Pike", "Casey Lund", "Morgan Reyes"]
 SOURCES = {  # name: (share of deals, relative win rate)
     "Field Sales Prospecting": (0.30, 1.0), "Large Conferences": (0.25, 0.9),
     "Inside Sales": (0.15, 0.5), "Inbound Organic": (0.10, 1.2),
@@ -40,10 +40,14 @@ STAGES = [("Discovery and Scoping", 0.15), ("Proposal/Quote Sent", 0.30),
 FORECAST = {"Discovery and Scoping": "PIPELINE", "Proposal/Quote Sent": "BEST_CASE",
             "Verbal Commit": "COMMIT", "Closed Won": "CLOSED", "Closed Lost": "LOST"}
 
-# ---------- leads (contact level) with decaying engagement score ----------
-N_LEADS = 24000
-created = pd.to_datetime("2026-01-01") + pd.to_timedelta(rng.integers(0, 320, N_LEADS), unit="D")
-score = np.clip(rng.gamma(1.1, 6.0, N_LEADS), 0, 100).round()
+# ---------- leads (contact level) ----------
+# RB Tech model: 12,000 new ICP-matched leads a year, so about 10,000 from January to October.
+# Lifecycle comes from the combined fit + engagement + intent score (0-100): MQL at 45, SQL at 65.
+N_LEADS = 10000
+created = pd.to_datetime("2026-01-01") + pd.to_timedelta(rng.integers(0, 300, N_LEADS), unit="D")
+tier = rng.choice(["Lead", "MQL", "SQL"], N_LEADS, p=[.60, .20, .20])          # 40% reach MQL, half of those reach SQL
+score = np.where(tier == "SQL", rng.integers(65, 101, N_LEADS),
+                 np.where(tier == "MQL", rng.integers(45, 65, N_LEADS), rng.integers(0, 45, N_LEADS)))
 leads = pd.DataFrame({
     "lead_id": [f"L{100000 + i}" for i in range(N_LEADS)],
     "created_date": created.date,
@@ -53,34 +57,48 @@ leads = pd.DataFrame({
     "lead_score": score,
 })
 leads["lifecycle_stage"] = np.select(
-    [leads.lead_score >= 30, leads.lead_score >= 15], ["SQL", "MQL"], "Lead")
+    [leads.lead_score >= 65, leads.lead_score >= 45], ["SQL", "MQL"], "Lead")
 leads["in_sequence"] = rng.random(N_LEADS) < 0.38
 
 # ---------- deals ----------
-N_DEALS = 1900
-d_created = pd.to_datetime("2026-01-05") + pd.to_timedelta(rng.integers(0, 300, N_DEALS), unit="D")
-src = rng.choice(list(SOURCES), N_DEALS, p=[v[0] for v in SOURCES.values()])
+# New-logo deals are created from SQL contacts (about 70% of SQLs get a deal), so opportunities can never
+# outnumber SQLs. Repeat orders from existing customers are added on top, as they do not pass through the lead funnel.
+sql = leads[leads.lifecycle_stage == "SQL"]
+new_logo = sql.sample(frac=0.70, random_state=SEED)
+N_REPEAT = 900
+d_created = list(pd.to_datetime(new_logo.created_date) + pd.to_timedelta(rng.integers(3, 21, len(new_logo)), unit="D"))
+d_created += list(pd.to_datetime("2026-01-05") + pd.to_timedelta(rng.integers(0, 295, N_REPEAT), unit="D"))
+src = list(new_logo.source) + ["Existing Customer"] * N_REPEAT
+deal_type = ["New logo"] * len(new_logo) + ["Repeat"] * N_REPEAT
+N_DEALS = len(src)
 rows = []
 for i in range(N_DEALS):
-    prod = rng.choice(list(PRODUCTS), p=[.24, .17, .12, .15, .19, .11, .02])
-    qty = int(rng.integers(1, 9)) if prod != "Custom Project" else 1
+    prod = rng.choice(list(PRODUCTS), p=[.244, .173, .122, .152, .193, .101, .015])
+    qty = int(rng.integers(1, 8)) if prod != "Custom Project" else 1
     amount = qty * PRODUCTS[prod] * (1 - rng.choice([0, 0, .05, .10]))
     pipeline = ("Custom projects" if prod == "Custom Project"
-                else "Free samples" if rng.random() < .12 else "Catalogue products")
-    win_p = 0.30 * SOURCES[src[i]][1] if prod != "Custom Project" else 0.28
+                else "Free samples" if rng.random() < .085 else "Catalogue products")
+    if prod == "Custom Project":
+        win_p = 0.28
+    elif deal_type[i] == "Repeat":
+        win_p = 0.55
+    else:
+        win_p = 0.31 * SOURCES[src[i]][1]
     r = rng.random()
-    stage = ("Closed Won" if r < win_p else "Closed Lost" if r < win_p + .45
+    stage = ("Closed Won" if r < win_p else "Closed Lost" if r < win_p + (1 - win_p) * .80
              else str(rng.choice([s for s, _ in STAGES[:3]], p=[.4, .4, .2])))
     cycle = int(np.clip(rng.normal(35 if pipeline == "Catalogue products" else 25, 12), 3, 120))
     close = d_created[i] + pd.Timedelta(days=cycle)
+    if close > pd.Timestamp("2026-10-31") and stage in ("Closed Won", "Closed Lost"):
+        stage = str(rng.choice(["Proposal/Quote Sent", "Verbal Commit"]))   # not decided yet on the report date
     if pipeline == "Free samples":
         amount = 0
-    if prod == "Custom Project":  # large, slow deals: stay in open pipeline or are lost
-        amount = float(rng.choice([90000, 120000, 150000, 180000, 210000]))
+    if prod == "Custom Project":  # large, slow deals billed as deposit plus milestones
+        amount = float(rng.choice([120000, 135000, 150000, 165000, 180000]))
     rows.append(dict(
         deal_id=f"D{5000 + i}", deal_name=f"{rng.choice(CUSTOMERS)} - {prod}",
-        owner=rng.choice(REPS, p=[.42, .36, .22]), pipeline=pipeline, product=prod, quantity=qty,
-        amount=round(float(amount), 2), deal_source=src[i], stage=stage,
+        owner=rng.choice(REPS, p=[.30, .27, .23, .20]), pipeline=pipeline, product=prod, quantity=qty,
+        amount=round(float(amount), 2), deal_source=src[i], deal_type=deal_type[i], stage=stage,
         forecast_category=FORECAST[stage], create_date=d_created[i].date(),
         close_date=close.date(), sales_cycle_days=cycle,
         region=rng.choice(list(REGIONS), p=list(REGIONS.values()))))
@@ -93,16 +111,16 @@ won["close_month"] = pd.to_datetime(won.close_date).dt.to_period("M").astype(str
 won["close_quarter"] = "Q" + pd.to_datetime(won.close_date).dt.quarter.astype(str)
 
 # ---------- support tickets ----------
-N_T = 180
+N_T = 2000  # about 2,400 tickets a year, so about 2,000 from January to October
 tickets = pd.DataFrame({
     "ticket_id": [f"T{9000 + i}" for i in range(N_T)],
     "category": rng.choice(["Spam", "Pre-sale Support", "Order/Shipping", "Troubleshooting",
                             "Documentation Request", "Large-scale/Custom Order Request", "Accounting"],
                            N_T, p=[.5, .14, .10, .07, .06, .08, .05]),
-    "owner": rng.choice(REPS + ["Ops Lead"], N_T, p=[.1, .1, .1, .7]),
+    "owner": rng.choice(REPS + ["Ops Lead"], N_T, p=[.075, .075, .075, .075, .7]),
 })
 tickets["days_to_close"] = np.where(tickets.category == "Spam", rng.exponential(1, N_T),
-                                    rng.gamma(2, 6, N_T)).round(1)
+                                    rng.gamma(2, 0.9, N_T)).round(1)   # matches the service desk in project 06 (about 1.8 days)
 tickets["stage"] = "Closed"
 
 # ---------- weekly activity ----------
@@ -119,13 +137,19 @@ for name, df in {"leads": leads, "deals": deals, "closed_won": won, "tickets": t
 
 # ---------- KPIs ----------
 stage_cnt = leads.lifecycle_stage.value_counts()
-n_lead, n_mql, n_sql = len(leads), (leads.lead_score >= 15).sum(), (leads.lead_score >= 30).sum()
-n_opp, n_cust = len(deals), len(won)
+# Funnel counts are cumulative (an SQL is also counted as an MQL). Opportunity and Customer count new-logo deals only,
+# because repeat orders from existing customers never pass through the lead funnel.
+n_lead, n_mql, n_sql = len(leads), int((leads.lead_score >= 45).sum()), int((leads.lead_score >= 65).sum())
+nl = deals[deals.deal_type == "New logo"]
+n_opp = len(nl)
+n_cust = int(((nl.stage == "Closed Won") & (nl.pipeline != "Free samples")).sum())
 kpi = {
-    "revenue_ytd": round(won.amount.sum(), 2), "orders": n_cust,
-    "avg_order_value": round(won.amount.mean(), 2),
+    "revenue_ytd": round(won.amount.sum(), 2), "orders": len(won),
+    "catalogue_orders": int((won.pipeline == "Catalogue products").sum()),
+    "avg_catalogue_order_value": round(won[won.pipeline == "Catalogue products"].amount.mean(), 2),
+    "custom_projects_won": int((won.pipeline == "Custom projects").sum()),
     "avg_sales_cycle_days": round(deals[deals.pipeline == "Catalogue products"].sales_cycle_days.mean(), 1),
-    "win_rate": round(n_cust / max((deals.stage.isin(["Closed Won", "Closed Lost"])).sum(), 1), 3),
+    "win_rate": round(len(won) / max(((deals.stage.isin(["Closed Won", "Closed Lost"])) & (deals.pipeline != "Free samples")).sum(), 1), 3),
     "open_pipeline": round(deals[~deals.stage.isin(["Closed Won", "Closed Lost"])].amount.sum(), 2),
     "weighted_forecast": round(deals[~deals.stage.isin(["Closed Won", "Closed Lost"])].weighted_amount.sum(), 2),
     "mql_to_sql": round(n_sql / n_mql, 4), "sql_to_opp": round(n_opp / n_sql, 4),
@@ -154,14 +178,15 @@ vals = [n_lead, n_mql, n_sql, n_opp, n_cust]
 ax[0, 2].barh(stages[::-1], vals[::-1], color=[GOLD, GOLD, BLUE, BLUE, BLUE][::-1])
 for y, v in enumerate(vals[::-1]):
     ax[0, 2].text(v + max(vals) * .01, y, f"{v:,}", va="center")
-ax[0, 2].set(title=f"Funnel from lead to customer | lead to customer {kpi['lead_to_customer']:.3%}")
+ax[0, 2].set(title=f"New-logo funnel, Jan to Oct | lead to customer {kpi['lead_to_customer']:.1%}")
 
-s = deals.groupby("deal_source").amount.sum().sort_values()
+s = won.groupby("deal_source").amount.sum().sort_values()
 ax[1, 0].barh(s.index, s.values / 1000, color=GOLD)
-ax[1, 0].set(title="Pipeline value by deal source", xlabel="$K")
+ax[1, 0].set(title="Closed-won revenue by deal source", xlabel="$K")
 
 openx = deals[~deals.stage.isin(["Closed Won", "Closed Lost"])].groupby("forecast_category").amount.sum()
-ax[1, 1].bar(openx.index, openx.values / 1000, color=[BLUE, TEAL, GREY][: len(openx)])
+openx = openx.reindex([c for c in ["COMMIT", "BEST_CASE", "PIPELINE"] if c in openx.index])
+ax[1, 1].bar([c.replace("_", " ").title() for c in openx.index], openx.values / 1000, color=[TEAL, BLUE, GREY][: len(openx)])
 ax[1, 1].set(title=f"Open pipeline by forecast category  (weighted ${kpi['weighted_forecast']/1000:,.0f}K)", ylabel="$K")
 
 t = tickets.groupby("owner").days_to_close.mean().sort_values()

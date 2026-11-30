@@ -17,7 +17,7 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** Prospecting meant exporting keyword lists from a lead database and matching emails back by hand, and about six in ten exports were already in the CRM.
 - **Situation:** Prospecting used keyword exports in which about six in ten contacts were already in the CRM.
 - **Task:** Find net-new researchers with a reason to contact them now.
 - **Action:** Connected a lead database to an AI assistant, ran signal searches, checked the CRM first, tiered leads, filled email gaps and kept a person in charge of every send.

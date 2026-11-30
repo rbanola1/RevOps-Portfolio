@@ -13,13 +13,13 @@ flowchart LR
         S4[Distributor referrals]
     end
     IN --> A[CRM intake: 12,000 records]
-    A --> B[Touched at least once: 75%]
-    B --> C[Worked with follow-up: 41%]
-    C --> D[Qualified: 13%]
-    D --> E[Deal created: 8%]
-    E --> F[Won: 2%]
-    A -.-> W1[(Never touched: 25%)]
-    B -.-> W2[(Touched once, then idle: 33%)]
+    A --> B[Touched at least once: 79% before, 90% after]
+    B --> C[Worked with follow-up: 44% before, 73% after]
+    C --> D[Qualified: 13.5% before, 18.3% after]
+    D --> E[Deal created: 8.5% before, 12.6% after]
+    E --> F[Won: 2.4% before, 3.2% after]
+    A -.-> W1[(Never touched before controls: 21%)]
+    B -.-> W2[(Touched once, then idle before controls: 36%)]
     W1 --- Z[Idle inventory: nobody owns it, nobody sees it]
     W2 --- Z
 ```

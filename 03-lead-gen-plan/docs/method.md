@@ -23,8 +23,9 @@ Past data may not give a clear close rate (different products, partial years), s
 
 ## Repeat purchasers
 - Assume a fixed number of constant repeat accounts (for example distributors).
-- Assume a share (20%) of the remaining customers reorder.
-- Minimum repeat customers = 20% x (wins - constant accounts) + constant accounts.
+- Use the observed reorder share from the CRM: about 45% of catalogue wins are reorders from existing customers (see project 01).
+- Reorders need no new lead, so only new-logo wins are worked back to SQLs and MQLs.
+- Unique repeat customers = 45% x (wins - constant accounts) + constant accounts.
 - Unique new customers needed = wins - repeat customers.
 
 ## Assumptions to state in every plan

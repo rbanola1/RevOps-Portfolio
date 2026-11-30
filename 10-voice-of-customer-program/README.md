@@ -17,7 +17,7 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** Feedback from trade shows and calls stayed in notebooks and inboxes, and product management heard it second-hand.
 - **Situation:** Customer feedback stayed in booth conversations, inboxes and memory.
 - **Task:** Capture feedback consistently and turn it into action after each event.
 - **Action:** Wrote a capture standard and a nine-theme tagging taxonomy, built a post-event dashboard, and set up an action loop with an owner per theme.

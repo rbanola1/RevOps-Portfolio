@@ -33,6 +33,9 @@ budget = pd.DataFrame(index=MONTHS)
 for r in ROUTES:
     base = BUDGET_REV * share[r] / 12
     budget[f"rev_{r}"] = base * season * (ramp[r] / ramp[r].mean())
+_scale = BUDGET_REV / budget[[f"rev_{r}" for r in ROUTES]].sum().sum()     # ramps change the total, so rescale to exactly $3.8M
+for r in ROUTES:
+    budget[f"rev_{r}"] *= _scale
 budget["revenue"] = budget[[f"rev_{r}" for r in ROUTES]].sum(axis=1)
 GM = {"Direct": .62, "Distributor": .42, "Marketplace": .55}
 budget["cogs"] = sum(budget[f"rev_{r}"] * (1 - GM[r]) for r in ROUTES)
@@ -42,17 +45,17 @@ for k, v in OPEX.items():
     budget[k] = v * (season if k in ("Marketing and events", "Travel", "Shipping and fulfilment") else 1.0)
 
 # ---------------- 2. actual and forecast ----------------
-perf = rng.normal(.92, .07, 12)
+perf = rng.normal(1.03, .03, 12)                     # ICP-targeted pipeline converts slightly ahead of budget
 actual = budget.copy()
 for r in ROUTES:
-    actual[f"rev_{r}"] = budget[f"rev_{r}"] * perf * (0.5 if r == "Distributor" else 1.0) * rng.normal(1, .05, 12)
+    actual[f"rev_{r}"] = budget[f"rev_{r}"] * perf * (1.20 if r == "Distributor" else 1.0)  # distributors signed ahead of plan * rng.normal(1, .05, 12)
 actual["revenue"] = actual[[f"rev_{r}" for r in ROUTES]].sum(axis=1)
-actual["cogs"] = sum(actual[f"rev_{r}"] * (1 - GM[r]) * rng.normal(1.02, .02, 12) for r in ROUTES)
+actual["cogs"] = sum(actual[f"rev_{r}"] * (1 - GM[r]) * rng.normal(1.0, .015, 12) for r in ROUTES)
 for k in OPEX:
-    actual[k] = budget[k] * rng.normal(1.0, .06, 12) * (1.18 if k == "Shipping and fulfilment" else 1.0)
+    actual[k] = budget[k] * rng.normal(1.0, .06, 12) * (1.03 if k == "Shipping and fulfilment" else 1.0)
 # forecast: driver-based from open pipeline for Oct-Dec; actuals cannot exist yet
 fc = actual.copy()
-pipeline_weighted = {"Direct": 570_000, "Distributor": 87_000, "Marketplace": 126_000}   # weighted pipeline, next 3 months
+pipeline_weighted = {"Direct": 880_000, "Distributor": 190_000, "Marketplace": 150_000}   # weighted pipeline, next 3 months
 for r in ROUTES:
     run_rate = actual[f"rev_{r}"].iloc[:ACTUAL_THROUGH].tail(3).mean()
     conv = pipeline_weighted[r] / 3
@@ -145,13 +148,15 @@ ax[1].barh(["Revenue", "COGS", "Opex", "Operating profit"][::-1], v.values[::-1]
 ax[1].axvline(0, color="k", lw=.6)
 ax[1].set(title="YTD variance vs budget ($K, green = favorable)", xlabel="actual minus budget")
 labels = list(bridge.index)
-vals = bridge.values
+vals = bridge.values / 1000                                   # show in $K so the axis reads cleanly
 steps = [vals[0], vals[1], vals[2], vals[3]]
 bottoms = [0, vals[0], vals[0] + vals[1] + min(vals[2], 0), vals[0] + vals[1] + vals[2] + min(vals[3], 0)]
 ax[2].bar(range(4), [abs(s) for s in steps], bottom=bottoms, color=[BLUE, TEAL, RED, RED])
 ax[2].bar(4, vals[4], color=GOLD)
 ax[2].set_xticks(range(5), ["CRM\nwon", "+ship/tax", "- not yet\nshipped", "- credits", "Invoiced"], fontsize=8)
-ax[2].set(title="Won to invoiced bridge ($)", ylim=(vals[4] * .85, vals[1] + vals[0] * 1.03))
+for x_, v_ in ((0, vals[0]), (4, vals[4])):
+    ax[2].text(x_, v_ + 8, f"${v_:,.0f}K", ha="center", fontsize=8, weight="bold")
+ax[2].set(title="CRM won reconciled to invoices ($K, Jan to Sep)", ylabel="$K", ylim=(vals[4] * .85, vals[1] + vals[0] * 1.04))
 ax[3].bar(m, cash.net_cash / 1000, color=[TEAL if x > 0 else RED for x in cash.net_cash])
 ax3 = ax[3].twinx()
 ax3.plot(m, cash.closing_cash / 1000, color=BLUE, marker="o", ms=3)

@@ -1,14 +1,41 @@
 deal_id,source,segment,stage,amount,days_in_stage,idle_days
-D-1412,Trade show,Biotech,Qualified,8550.0,12,23
-D-1250,Outbound sequence,Pharma,Quote sent,5900.0,57,5
-D-1114,Trade show,Academia,Needs confirmed,3450.0,15,31
-D-1598,Distributor referral,Core facility,Needs confirmed,3200.0,2,32
-D-1370,Trade show,Academia,Quote sent,2750.0,99,18
-D-1436,Existing customer,Academia,Negotiation,1800.0,30,2
-D-1317,Existing customer,Academia,Negotiation,1500.0,4,45
-D-1166,Inbound web,Academia,Qualified,1500.0,33,0
-D-1608,Existing customer,CGT developer,Qualified,1400.0,48,13
-D-1483,Outbound sequence,Biotech,Qualified,1250.0,11,25
-D-1027,Outbound sequence,Pharma,Needs confirmed,1150.0,57,8
-D-1354,Inbound web,Core facility,Needs confirmed,1050.0,49,6
-D-1187,Trade show,Academia,Quote sent,750.0,59,10
+D-2783,Existing customer,Biotech,Quote sent,220000.0,6,27
+D-1110,Trade show,Academia,Needs confirmed,121000.0,15,31
+D-2469,Existing customer,Pharma,Needs confirmed,8750.0,45,20
+D-2955,Existing customer,CGT developer,Needs confirmed,5350.0,45,11
+D-1834,Outbound sequence,Academia,Needs confirmed,5150.0,19,31
+D-2504,Existing customer,Biotech,Needs confirmed,4600.0,62,8
+D-2126,Lead database (ICP-matched),Academia,Needs confirmed,4600.0,22,40
+D-2130,Trade show,Academia,Negotiation,4100.0,6,33
+D-2466,Existing customer,Academia,Needs confirmed,3950.0,36,37
+D-1445,Outbound sequence,Academia,Needs confirmed,3650.0,44,13
+D-1085,Outbound sequence,CRO,Needs confirmed,3450.0,23,22
+D-3239,Distributor referral,Academia,Negotiation,3100.0,14,22
+D-2403,Inbound web,Academia,Needs confirmed,2850.0,5,29
+D-1449,Trade show,Core facility,Needs confirmed,2800.0,19,33
+D-2668,Outbound sequence,Core facility,Quote sent,2600.0,0,33
+D-2575,Existing customer,Biotech,Quote sent,2400.0,12,30
+D-2467,Existing customer,Biotech,Qualified,2300.0,13,22
+D-2603,Existing customer,Biotech,Quote sent,2300.0,41,3
+D-3079,Outbound sequence,Pharma,Qualified,2000.0,34,3
+D-2008,Existing customer,Pharma,Negotiation,1850.0,37,9
+D-2447,Trade show,Pharma,Needs confirmed,1800.0,31,33
+D-2559,Trade show,Academia,Qualified,1800.0,31,4
+D-2568,Trade show,Pharma,Quote sent,1750.0,33,36
+D-2512,Lead database (ICP-matched),Biotech,Negotiation,1750.0,4,27
+D-2054,Existing customer,CRO,Quote sent,1700.0,43,3
+D-1771,Trade show,Biotech,Qualified,1650.0,37,8
+D-1332,Inbound web,Academia,Quote sent,1650.0,5,27
+D-2818,Distributor referral,Biotech,Qualified,1650.0,29,2
+D-3204,Lead database (ICP-matched),Pharma,Qualified,1500.0,29,8
+D-1432,Existing customer,CRO,Quote sent,1500.0,17,44
+D-1931,Trade show,Academia,Quote sent,1500.0,3,26
+D-1972,Existing customer,Biotech,Qualified,1400.0,10,22
+D-1874,Existing customer,Pharma,Needs confirmed,1350.0,50,11
+D-1350,Inbound web,CGT developer,Qualified,1350.0,5,28
+D-2543,Existing customer,Pharma,Needs confirmed,1300.0,13,34
+D-2548,Existing customer,Pharma,Negotiation,1300.0,1,36
+D-1437,Existing customer,Pharma,Quote sent,1300.0,50,20
+D-3083,Existing customer,CGT developer,Negotiation,1250.0,36,3
+D-2176,Outbound sequence,Pharma,Quote sent,1200.0,46,5
+D-3425,Trade show,Academia,Qualified,1200.0,33,3

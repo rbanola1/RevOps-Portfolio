@@ -19,7 +19,7 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** Reps worked whichever leads reached them first; there were no lanes, and ownership was settled by whoever argued longest.
 - **Situation:** Reps were contacting the same customers and arguing over who owned trade-show leads.
 - **Task:** Create clear lanes and clear ownership.
 - **Action:** Wrote lane criteria, a research-first rule, mandatory owners with association labels, parent and child accounts, and ticket routing.

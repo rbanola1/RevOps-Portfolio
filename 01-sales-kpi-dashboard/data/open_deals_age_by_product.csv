@@ -1,9 +1,8 @@
 product_name,open_deals,avg_days_open
-Growth Medium Kit,49,143.0
-Media Kit D,61,145.0
-Media Kit C,46,148.0
-Cell Line A 1x10^6,65,149.0
-Cell Line B 1x10^6,119,157.0
-Custom Project,14,160.0
-Compound Set 10mg,89,165.0
-(product missing),2,210.0
+Cell Line A 1x10^6,78,77.0
+Cell Line B 1x10^6,122,77.0
+Growth Medium Kit,43,85.0
+Media Kit C,68,86.0
+Compound Set 10mg,110,89.0
+Media Kit D,78,105.0
+Custom Project,10,149.0

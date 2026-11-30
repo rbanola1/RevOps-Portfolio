@@ -1,6 +1,6 @@
 """Pipeline health analysis for RB Tech (fictional): stage conversion, ageing, coverage, stalled deals.
 
-Builds ~720 synthetic deals over the past year, then produces the weekly pipeline-health view:
+Builds ~2,600 synthetic deals (about 1,700 new-logo and 900 repeat, as in the RB Tech model) over the past year, then produces the weekly pipeline-health view:
 stage conversion, deal ageing against benchmark, coverage versus quota, stalled-deal list, win rate by source,
 and weighted versus unweighted pipeline.  All data is invented.
 Run: python scripts/pipeline_health.py     Needs: pandas, numpy, matplotlib
@@ -22,17 +22,17 @@ rng = np.random.default_rng(1101)
 STAGES = ["Qualified", "Needs confirmed", "Quote sent", "Negotiation", "Won"]
 STAGE_PROB = {"Qualified": .10, "Needs confirmed": .25, "Quote sent": .50, "Negotiation": .75, "Won": 1.0}
 BENCH_DAYS = {"Qualified": 14, "Needs confirmed": 21, "Quote sent": 18, "Negotiation": 14}   # healthy time in each stage
-SOURCES = {"Inbound web": .22, "Trade show": .25, "Outbound sequence": .20, "Distributor referral": .18, "Existing customer": .15}
+SOURCES = {"Inbound web": .14, "Trade show": .18, "Outbound sequence": .15, "Lead database (ICP-matched)": .08, "Distributor referral": .10, "Existing customer": .35}
 SEG = {"Academia": .38, "Biotech": .22, "Pharma": .12, "CRO": .12, "CGT developer": .10, "Core facility": .06}
-CONT = {"Inbound web": .62, "Trade show": .70, "Outbound sequence": .60, "Distributor referral": .76, "Existing customer": .88}  # chance of moving up a stage
+CONT = {"Inbound web": .68, "Trade show": .70, "Outbound sequence": .66, "Lead database (ICP-matched)": .68, "Distributor referral": .76, "Existing customer": .85}  # chance of moving up a stage
 TODAY = pd.Timestamp("2026-10-31")
 
 rows = []
-for i in range(720):
+for i in range(2600):
     src = rng.choice(list(SOURCES), p=list(SOURCES.values()))
     seg = rng.choice(list(SEG), p=list(SEG.values()))
     created = TODAY - pd.Timedelta(days=int(rng.integers(5, 330)))
-    amount = float(np.round(np.exp(rng.normal(7.4, .8)) / 50) * 50) if rng.random() > .03 else float(np.round(rng.uniform(90_000, 220_000) / 1000) * 1000)
+    amount = float(np.round(np.exp(rng.normal(7.4, .8)) / 50) * 50) if rng.random() > .035 else float(np.round(rng.uniform(90_000, 220_000) / 1000) * 1000)
     status, reached, t = "Open", 0, created
     days_in_stage = 0
     for k in range(4):
@@ -79,7 +79,8 @@ by_stage = op.groupby("stage").agg(deals=("deal_id", "count"), value=("amount", 
 by_stage.to_csv(DATA / "open_pipeline_by_stage.csv")
 
 # ---------- coverage vs quota ----------
-QUOTA = op.amount.sum() / 2.4          # synthetic quota set so reported coverage looks healthy but is not
+QUOTA = 760_000                        # Q1 2027 quota: about 20% of the $3.8M plan, because Q1 is seasonally slow
+COVERAGE_BEFORE = 2.1                  # coverage in Q2, before touch targets and idle-record alerts went live
 coverage = pd.DataFrame({"measure": ["Open pipeline value", "Weighted pipeline", "Quota next quarter", "Coverage (open / quota)",
                                       "Coverage after removing stalled", "Open value needed for 3x coverage"],
                          "value": [op.amount.sum(), op.weighted.sum(), QUOTA, op.amount.sum() / QUOTA,
@@ -113,10 +114,10 @@ ax[0, 1].bar(x + .2, by_stage.weighted / 1e3, .4, color=TEAL, label="Weighted")
 ax[0, 1].set_xticks(x, by_stage.index, fontsize=8)
 ax[0, 1].legend()
 ax[0, 1].set(title="Open pipeline: value vs weighted ($K)", ylabel="$K")
-cov = [op.amount.sum() / QUOTA, op[~op.stalled].amount.sum() / QUOTA]
-ax[0, 2].bar(["As reported", "Without stalled deals"], cov, color=[BLUE, GOLD], width=.5)
+cov = [COVERAGE_BEFORE, op.amount.sum() / QUOTA, op[~op.stalled].amount.sum() / QUOTA]
+ax[0, 2].bar(["Q2 (before controls)", "Now, as reported", "Now, without stalled"], cov, color=[GREY, TEAL, BLUE], width=.55)
 ax[0, 2].axhline(3, color=RED, ls="--")
-ax[0, 2].text(1.45, 3.05, "3x target", color=RED, ha="right")
+ax[0, 2].text(2.3, 3.05, "3x target", color=RED, ha="right")
 for i, v in enumerate(cov):
     ax[0, 2].text(i, v + .05, f"{v:.1f}x", ha="center", weight="bold")
 ax[0, 2].set(title="Pipeline coverage of next-quarter quota", ylabel="x quota")
@@ -137,20 +138,32 @@ print("done")
 # ---------- CRM as a factory: raw material in, how much was actually worked? ----------
 # 4,000 synthetic records enter the CRM in a year. Nothing is "wasted" (no bad data); the loss is material that was never used.
 rng2 = np.random.default_rng(1102)
-N = 12000
+N = 12000                                            # 12,000 new ICP-matched records a year (RB Tech model)
 lead_src = rng2.choice(list(SOURCES), size=N, p=list(SOURCES.values()))
-touch_p = {"Inbound web": .80, "Trade show": .55, "Outbound sequence": .70, "Distributor referral": .85, "Existing customer": .95}
-touched = np.array([rng2.random() < touch_p[s] for s in lead_src])
-worked = touched & (rng2.random(N) < .55)            # more than one real attempt
-qualified = worked & (rng2.random(N) < .30)
-deal = qualified & (rng2.random(N) < .62)
-won = deal & (rng2.random(N) < .29)
-touches = np.where(~touched, 0, np.where(~worked, 1, 2 + rng2.poisson(.6, N)))
-touches = touches + np.where(qualified, 4 + rng2.poisson(3, N), 0) + np.where(deal, 6, 0) + np.where(won, 15, 0)
+touch_p = {"Inbound web": .80, "Trade show": .55, "Outbound sequence": .70, "Lead database (ICP-matched)": .72, "Distributor referral": .85, "Existing customer": .95}
+
+def run_line(touch_boost, work_p, qual_p, deal_p, won_p):
+    touched = np.array([rng2.random() < min(.97, touch_p[s] + touch_boost) for s in lead_src])
+    worked = touched & (rng2.random(N) < work_p)     # more than one real attempt
+    qualified = worked & (rng2.random(N) < qual_p)
+    deal = qualified & (rng2.random(N) < deal_p)
+    won = deal & (rng2.random(N) < won_p)
+    touches = np.where(~touched, 0, np.where(~worked, 1, 2 + rng2.poisson(.6 + 2 * touch_boost, N)))
+    touches = touches + np.where(qualified, 4 + rng2.poisson(3, N), 0) + np.where(deal, 6, 0) + np.where(won, 15, 0)
+    return touched, worked, qualified, deal, won, touches
+
+# BEFORE: records arrive but most never get a second touch.  AFTER: each station has an owner, a time limit,
+# a touch target (6 touches in 21 days for MQLs) and an idle-record alert.
+before = run_line(0.00, .55, .30, .62, .29)
+after = run_line(0.15, .82, .25, .70, .27)
+touched, worked, qualified, deal, won, touches = before
 lu = pd.DataFrame({"touches": touches, "source": lead_src, "touched": touched, "worked": worked, "qualified": qualified, "deal": deal, "won": won})
-station = pd.DataFrame({"station": ["Records in CRM", "Touched at least once", "Worked (follow-up attempts)", "Qualified", "Deal created", "Won"],
-                        "records": [N, int(touched.sum()), int(worked.sum()), int(qualified.sum()), int(deal.sum()), int(won.sum())]})
-station["share_of_input"] = (station.records / N).round(3)
+names = ["Records in CRM", "Touched at least once", "Worked (follow-up attempts)", "Qualified", "Deal created", "Won"]
+station = pd.DataFrame({"station": names,
+                        "before": [N] + [int(x.sum()) for x in before[:5]],
+                        "after": [N] + [int(x.sum()) for x in after[:5]]})
+station["before_share"] = (station.before / N).round(3)
+station["after_share"] = (station.after / N).round(3)
 station.to_csv(DATA / "crm_factory_stations.csv", index=False)
 idle = lu.groupby("source").apply(lambda g: pd.Series({"records": len(g), "never_touched": int((~g.touched).sum()),
                                                       "touched_not_worked": int((g.touched & ~g.worked).sum()),
@@ -159,18 +172,22 @@ idle = lu.groupby("source").apply(lambda g: pd.Series({"records": len(g), "never
 idle.to_csv(DATA / "crm_factory_idle_by_source.csv")
 print(station.to_string(index=False)); print(idle)
 fig2, a2 = plt.subplots(1, 3, figsize=(19, 5.4))
-fig2.suptitle("CRM as a factory: the material was not wasted, it was not used (synthetic data)", fontsize=12, weight="bold")
-a2[0].barh(station.station[::-1], station.records[::-1], color=[TEAL, GOLD, GOLD, BLUE, BLUE, BLUE][::-1][::-1] if False else BLUE)
-for y, (n, s) in enumerate(zip(station.records[::-1], station.share_of_input[::-1])):
-    a2[0].text(n + 40, y, f"{n:,}  ({s:.0%})", va="center", fontsize=8.5)
-a2[0].set(title="Records reaching each station of the line", xlabel="records"); a2[0].set_xlim(0, N * 1.2)
+fig2.suptitle("CRM as a factory: same raw material, far more of it used once every station had an owner and a touch target (synthetic data)", fontsize=12, weight="bold")
+yy = np.arange(len(station))[::-1]
+a2[0].barh(yy + .2, station.before, .4, color=GREY, label="Before")
+a2[0].barh(yy - .2, station.after, .4, color=TEAL, label="After touch targets and alerts")
+for y_, b_, a_ in zip(yy, station.before_share, station.after_share):
+    a2[0].text(N * 1.01, y_, f"{b_:.1%} > {a_:.1%}", va="center", fontsize=8.5)
+a2[0].set_yticks(yy, station.station)
+a2[0].legend(fontsize=8, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2, frameon=False)
+a2[0].set(title="Share of records reaching each station, before and after", xlabel="records"); a2[0].set_xlim(0, N * 1.32)
 bins = ["0", "1", "2", "3", "4", "5", "6+"]
 cnt = [int((touches == k).sum()) for k in range(6)] + [int((touches >= 6).sum())]
 cols_ = [RED, RED, GOLD, GOLD, GOLD, GOLD, TEAL]
 a2[1].bar(bins, cnt, color=cols_)
 for i_, v_ in enumerate(cnt):
     a2[1].text(i_, v_ + max(cnt) * .01, f"{v_} ({v_ / N:.0%})", ha="center", fontsize=8)
-a2[1].set(title=f"Touches per record: average {touches.mean():.1f}, most records sit on the floor (red)", xlabel="number of touches (calls, emails, meetings)", ylabel="records")
+a2[1].set(title=f"Before controls: touches per record (average {touches.mean():.1f}); red = left on the floor", xlabel="number of touches (calls, emails, meetings)", ylabel="records")
 pd.DataFrame({"touches": bins, "records": cnt}).to_csv(DATA / "crm_factory_touches.csv", index=False)
 idle_avg = touches[~deal].mean()
 deal_avg = touches[deal & ~won].mean()

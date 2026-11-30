@@ -16,17 +16,17 @@ Lead, MQL and SQL are counted per contact. Opportunity and Customer are counted 
 | Across all stages | **Touches per record**, record data quality, owner assigned, hand-off between inside sales and reps | Average touches; share of records idle; stalled deals |
 
 ## Why touches matter (the proof)
-In the synthetic run, an idle record averages about 2 touches, a record that became a deal about 16, and a closed-won record about 31. 84% of records have three or fewer touches. The signal was there, but effort was not routed toward records showing it.
+In the synthetic run, an idle record averages about 2 touches, a record that became a deal about 16, and a closed-won record about 31. Before the controls, 83% of records had three or fewer touches. The signal was there, but effort was not routed toward records showing it.
 
-## Funnel results in the synthetic run
-| Step | Records | Share of input |
+## Funnel results in the synthetic run, before and after the controls
+| Step | Before | After |
 |---|---|---|
-| Records in the CRM | 12,000 | 100% |
-| Touched at least once | 8,980 | 75% |
-| Worked with follow-up | 4,970 | 41% |
-| Qualified | 1,548 | 13% |
-| Deal created | 970 | 8% |
-| Won | 276 | 2% |
+| Records in the CRM | 12,000 (100%) | 12,000 (100%) |
+| Touched at least once | 9,497 (79%) | 10,737 (90%) |
+| Worked with follow-up | 5,234 (44%) | 8,813 (73%) |
+| Qualified | 1,625 (13.5%) | 2,201 (18.3%) |
+| Deal created | 1,017 (8.5%) | 1,517 (12.6%) |
+| Won | 284 (2.4%) | 384 (3.2%) |
 
 ## The Six Sigma method (DMAIC) applied to the funnel
 | Phase | What was done |

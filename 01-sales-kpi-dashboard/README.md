@@ -17,11 +17,11 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** No reporting structure existed, so I set it up from scratch. I directed a database engineer, connected the reporting tool to the CRM through its API, and defined the metrics. The dashboards use actual CRM and accounting data, so no assumptions were needed.
+- **Starting point:** Numbers lived in CRM exports and spreadsheets that each team built its own way, so every meeting started with an argument about which figure was right.
 - **Situation:** Leaders could not see revenue, pipeline or rep activity in one place, and the commercial team could not see its own performance.
-- **Task:** Create two dashboards: one for executives and team leads, to give visibility of commercial work and lift team morale, and one for the commercial team, with rep performance, deal flow and forecasting.
-- **Action:** Built the executive and team-lead dashboard and a 12-page team dashboard, showed billing from the accounting system next to the raw deal value (excluding tax and shipping), added a sales funnel page, a deal-age view by product and commit, best-case and pipeline forecasts, cleaned the queries, and added two CRM failover dashboards.
-- **Result:** Leaders get one trusted view, the team sees its own rep performance and forecast every week, and reporting continues even when the reporting tool is down.
+- **Task:** Build two dashboards on one set of definitions: an executive dashboard for the C-suite and team leads, and a team dashboard for the commercial team.
+- **Action:** Directed a database engineer, connected the reporting tool to the CRM through its API, built a 5-page executive dashboard and a 12-page team dashboard, showed billing from the accounting system next to deal value, added funnel, deal-age and forecast views, and added two CRM failover dashboards.
+- **Result:** One trusted number for revenue, pipeline and funnel. The funnel now reads cleanly from lead to customer (10,000 leads, 2,034 SQLs, 1,424 opportunities, 326 new customers, Jan to Oct), and reporting continues even when the BI tool is down.
 
 ## The problem
 The commercial team had no reporting structure. Revenue, pipeline and rep activity sat inside the CRM and the accounting system with nothing joining them. Executives wanted revenue, pipeline and forecast on one page; the team wanted weekly activity, data-quality flags and follow-up gaps. Billing numbers come from the accounting system, while the CRM holds the raw deal value (excluding tax and shipping), so the two are shown side by side and clearly labelled.
@@ -31,15 +31,27 @@ I directed a database engineer and connected the reporting tool to the CRM throu
 
 | Dashboard | Audience | Cadence | What it shows |
 |---|---|---|---|
-| Executive and team-lead dashboard | Executives and team leads | Monthly | Billed revenue from the accounting system next to raw deal value (excluding tax and shipping), revenue by month, quarter, region and product, opportunity generation and contact growth. It gives leaders visibility of commercial work and lifts team morale |
-| Sales Performance & Ops KPIs (team dashboard, 12 pages) | Commercial team | Weekly | This-week revenue and orders by rep; free samples by rep; revenue by customer and by rep; new deals by rep and pipeline; open-deal projections; sales and product forecast by category; activity (new contacts, sales emails, tasks); support and voice-of-customer tickets by rep; expired deals and tasks; open deals with age and product; the sales funnel; and an inside-sales tracker |
+| 1. Executive dashboard (5 pages, 15 visuals) | C-suite and team leads | Monthly | Billed revenue from the accounting system next to deal value (excluding tax and shipping); revenue by month, customer, region and product; orders by month; CRM contact growth; the sales funnel; opportunities by month; website visitors and LinkedIn followers |
+| 2. Sales Performance & Ops KPIs (team dashboard, 12 pages) | Commercial team | Weekly | This-week revenue and orders by rep; free samples by rep; revenue by customer and by rep; new deals by rep and pipeline; open-deal projections; sales and product forecast by category; activity (new contacts, sales emails, tasks); support and voice-of-customer tickets by rep; expired deals and tasks; open deals with age and product; the sales funnel; and an inside-sales tracker |
+
+**The funnel in the synthetic data (January to October):**
+
+| Stage | Count | Conversion |
+|---|---|---|
+| Lead (ICP-matched) | 10,000 | |
+| MQL (fit + intent score of 45 or more) | 3,999 | 40% of leads |
+| SQL (score of 65 or more, verified by a rep) | 2,034 | 51% of MQLs |
+| Opportunity (new-logo deal) | 1,424 | 70% of SQLs |
+| New customer | 326 | 3.3% of leads |
+
+Repeat orders from existing customers (900 deals) are tracked separately because they do not pass through the lead funnel. Year to date: 731 catalogue orders at about $1,990 each and 10 custom projects, $2.94M closed-won.
 
 **Sales funnel pages:** contact lifecycle distribution (Lead, MQL, SQL at contact level; Opportunity and Customer at deal level), the live funnel for the current year, quarterly funnel entries and conversion rates, and an inside-sales sequence funnel. See [the funnel and its factors](../11-pipeline-health-analysis/docs/sales_funnel_and_factors.md).
 
 ## Open deal age by product
 ![Open deal age](charts/dashboard_open_deal_age.png)
 
-Every open deal shows how many days it has been open and which product it carries. In the synthetic data, 307 of 445 open deals (69%) are more than 90 days old, which turns the chart into an audit list: the owners review each one in the weekly meeting and either move it forward or close it. The product view shows which products carry the oldest deals.
+Every open deal shows how many days it has been open and which product it carries. In the synthetic data, 197 of 470 open deals (42%) are more than 90 days old, which turns the chart into an audit list: the owners review each one in the weekly meeting and either move it forward or close it. The product view shows which products carry the oldest deals.
 
 ## Forecast and product views (page 2)
 ![Forecast and product performance](charts/dashboard_forecast_and_products.png)
@@ -62,7 +74,7 @@ Every open deal shows how many days it has been open and which product it carrie
 
 ## Resilience
 - **Faster refresh:** the BI queries were cleaned up (unused columns and tables removed, filters applied at the source, one shared date table), so the model refreshes in a fraction of its earlier time.
-- **Scope grew with demand:** the report started as a planned 4 visuals on 1 page and grew to 15 visuals across 5 pages (revenue, pipeline, orders, customers, operations) as teams asked for more.
+- **Scope grew with demand:** the executive dashboard started as a planned 4 visuals on 1 page and grew to 15 visuals across 5 pages as leaders asked for more. The team dashboard is a separate 12-page report.
 - **Failover dashboards:** two native CRM dashboards, one for executives and one for internal KPIs, serve the key numbers when the BI tool is down or refreshing, so leadership is never without a view.
 - **Rule:** each failover dashboard uses the same definitions as the main report, and the KPI dictionary in [project 16](../16-goals-raci-and-kpi-dictionary) names the source of each number. Details: [docs/resilience.md](docs/resilience.md).
 
@@ -79,10 +91,10 @@ python scripts/generate_data.py      # writes data/*.csv and charts/dashboard_ov
 
 | File | What it is |
 |---|---|
-| `data/leads.csv` | 24,000 contacts with source, segment, region, score, lifecycle stage |
-| `data/deals.csv` | 130 deals across three pipelines with stage, forecast category, cycle days |
+| `data/leads.csv` | 10,000 ICP-matched leads (January to October) with source, segment, region, score, lifecycle stage |
+| `data/deals.csv` | 2,324 deals (1,424 new-logo from SQLs, 900 repeat) across three pipelines with stage, forecast category, cycle days |
 | `data/closed_won.csv` | Won revenue deals with month and quarter |
-| `data/tickets.csv` | 180 support tickets with category and days to close |
+| `data/tickets.csv` | 2,000 support tickets with category and days to close |
 | `data/weekly_activity.csv` | Emails, contacts added, tasks and meetings by rep and week |
 | `data/kpi_summary.csv` | Headline KPIs calculated from the above |
 

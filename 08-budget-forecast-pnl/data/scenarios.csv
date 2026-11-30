@@ -1,6 +1,6 @@
 scenario,full_year_revenue,full_year_operating_profit,vs_budget_revenue
-Base forecast,3206318,-151889,-668669.0
-Pipeline converts 15% lower,3068645,-233142,-806342.0
-Pipeline converts 10% higher,3298100,-97720,-576887.0
-Shipping and COGS +8%,3206318,-181979,-668669.0
-Hiring: opex +10%,3206318,-205464,-668669.0
+Base forecast,3896567,212885,96567.0
+Pipeline converts 15% lower,3704063,101839,-95937.0
+Pipeline converts 10% higher,4024903,286916,224903.0
+Shipping and COGS +8%,3896567,169441,96567.0
+Hiring: opex +10%,3896567,159310,96567.0

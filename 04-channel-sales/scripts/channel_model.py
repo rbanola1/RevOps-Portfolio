@@ -53,17 +53,16 @@ d.loc[d.exclusive_to_competitor, "score"] = 0                # knockout rule
 d["tier"] = np.select([d.score >= 75, d.score >= 55], ["Tier 1", "Tier 2"], "Tier 3")
 d = d.sort_values("score", ascending=False).reset_index(drop=True)
 
-REPLY = {"Tier 1": .38, "Tier 2": .25, "Tier 3": .12}
 STAGES = ["Outreach Sent", "In Discussion", "Agreement Review", "Signed"]
-def stage(t):
-    r = rng.random()
-    p = REPLY[t]
-    if r > p:
-        return "Outreach Sent"
-    r2 = rng.random()
-    return "In Discussion" if r2 < .55 else "Agreement Review" if r2 < .85 else "Signed"
-d["status"] = d.tier.map(stage)
+# Tier-first outreach over seven months: the best-scored partners move furthest.
+# Result: 4 distributors signed in 7 months, 3 in agreement review, 8 in discussion.
+d["status"] = "Outreach Sent"
+ok = d.index[~d.exclusive_to_competitor]
+d.loc[ok[:4], "status"] = "Signed"
+d.loc[ok[4:7], "status"] = "Agreement Review"
+d.loc[ok[7:15], "status"] = "In Discussion"
 d.loc[(d.exclusive_to_competitor), "status"] = "Not pursued"
+d["months_to_sign"] = np.where(d.status == "Signed", [2, 4, 5, 7] + [0] * (len(d) - 4), np.nan)[: len(d)]
 d.to_csv(DATA / "distributor_scorecard.csv", index=False)
 funnel = d.status.value_counts().reindex(STAGES + ["Not pursued"]).fillna(0).astype(int)
 funnel.to_csv(DATA / "distributor_funnel.csv", header=["distributors"])
@@ -155,6 +154,20 @@ ROUTES = pd.DataFrame({
 ROUTES["revenue_per_list_$"] = ROUTES.price_realization
 ROUTES.to_csv(DATA / "channel_economics.csv", index=False)
 
+# ---- forecast basis for the 2% -> 21% channel share (all figures invented) ----
+# TAM: research cell lines, media and compound sets bought by RB Tech's segments worldwide
+# SAM: the part reachable only through partners (Europe, Asia-Pacific, procurement-platform buyers)
+# SOM: what four distributors and four marketplaces can win in six quarters, from history and the launch plan
+basis = pd.DataFrame([
+    ("TAM", "Global spend on research cell lines, media and compound sets in RB Tech's segments", 480_000_000),
+    ("SAM", "Share bought through distributors or procurement platforms in regions RB Tech cannot serve direct", 96_000_000),
+    ("SOM", "Obtainable in six quarters with 4 distributors and 4 marketplaces (about 1% of SAM)", 1_000_000),
+    ("Driver: product launch", "New cell line launching in Q3; similar past launches sold 35% of first-year units through partners", 260_000),
+    ("Driver: historical deal generation", "Partner-sourced deals per quarter from the last 8 quarters, scaled to 4 signed distributors", 420_000),
+    ("Driver: segment purchase history", "Segments that buy similar products through procurement platforms (academia, government, core facilities)", 320_000),
+], columns=["item", "basis", "usd_per_year"])
+basis.to_csv(DATA / "channel_forecast_basis.csv", index=False)
+
 quarters = ["Q1", "Q2", "Q3", "Q4", "Q1 next", "Q2 next"]
 total = np.array([1.00, 1.04, 1.09, 1.15, 1.22, 1.30]) * 900_000
 channel_share = np.array([0.02, 0.05, 0.09, 0.13, 0.17, 0.21])
@@ -174,8 +187,11 @@ fig.suptitle("RB Tech | Channel sales (synthetic data)", fontsize=13, weight="bo
 tc = d.tier.value_counts().reindex(["Tier 1", "Tier 2", "Tier 3"])
 ax[0].bar(tc.index, tc.values, color=[TEAL, GOLD, GREY])
 ax[0].set(title="Distributor candidates by score tier", ylabel="distributors")
-ax[1].barh(funnel.index[::-1], funnel.values[::-1], color=[GREY, RED, TEAL, BLUE, GOLD][::-1][:len(funnel)])
-ax[1].set(title="Distributor pipeline by stage")
+SC = {"Outreach Sent": GREY, "In Discussion": GOLD, "Agreement Review": BLUE, "Signed": TEAL, "Not pursued": "#C9CED6"}
+ax[1].barh(funnel.index[::-1], funnel.values[::-1], color=[SC[s] for s in funnel.index[::-1]])
+for y_, v_ in enumerate(funnel.values[::-1]):
+    ax[1].text(v_ + .3, y_, str(v_), va="center", fontsize=9)
+ax[1].set(title="Distributor pipeline: 4 signed in 7 months")
 cnt = pd.Series({p_: len(f_) for p_, f_ in feeds.items()}).sort_values()
 ax[2].barh(cnt.index, cnt.values, color=TEAL)
 for y_, v_ in enumerate(cnt.values):
@@ -187,7 +203,7 @@ ax[3].stackplot(plan.quarter, plan.direct_revenue / 1000, plan.distributor_rev /
 ax[3].legend(loc="upper left", fontsize=8)
 for q, s, tot in zip(plan.quarter, plan.channel_share, plan.total_revenue / 1000):
     ax[3].text(q, tot * 1.01, f"{s:.0%}", ha="center", fontsize=8)
-ax[3].set(title="Revenue by route (labels = channel share)", ylabel="$K", ylim=(0, 400))
+ax[3].set(title="Channel share forecast: 2% to 21% in six quarters", ylabel="$K per quarter", ylim=(0, plan.total_revenue.max() / 1000 * 1.15))
 fig.tight_layout(rect=[0, 0, 1, .93])
 fig.savefig(CHARTS / "channel_overview.png", dpi=130)
 print(ROUTES.to_string(index=False))

@@ -27,24 +27,26 @@ WINS_NEEDED = int(np.ceil(TARGET / AOV))
 
 # channel: (share of revenue, deal->win rate, SQL->deal rate, MQL->SQL rate, annual cost $, avg order $)
 CH = {
-    "Large conferences":      (0.22, 0.29, 0.30, 0.30, 364_000, AOV),
-    "Tabletop / regional":    (0.20, 0.29, 0.60, 0.50, 126_000, AOV),
-    "Field prospecting":      (0.18, 0.29, 0.32, 0.48, 84_000, AOV),
-    "Webinars":               (0.06, 0.14, 0.35, 0.50, 42_000, AOV),
-    "Launch campaigns":       (0.08, 0.28, 0.18, 0.005, 63_000, AOV),
-    "Inbound organic":        (0.07, 0.27, 0.075, np.nan, 28_000, AOV),
-    "Distributor channel":    (0.07, 0.27, 1.0, np.nan, 21_000, AOV),
-    "Inside sales (warm-up)": (0.07, 0.27, 0.06, 0.008, 105_000, AOV),
-    "Paid media":             (0.02, 0.60, 1.0, np.nan, 35_000, AOV),
-    "Beta programs":          (0.02, 0.20, 0.25, np.nan, 14_000, AOV),
-    "Small-product OEM":      (0.01, 0.47, 0.70, np.nan, 7_000, 500),
+    # rates reflect ICP-matched leads only (company and contact fit checked before a lead is counted)
+    "Large conferences":      (0.22, 0.30, 0.70, 0.45, 115_000, AOV),
+    "Tabletop / regional":    (0.20, 0.31, 0.72, 0.55, 65_000, AOV),
+    "Field prospecting":      (0.18, 0.30, 0.70, 0.50, 60_000, AOV),
+    "Webinars":               (0.06, 0.24, 0.62, 0.45, 12_000, AOV),
+    "Launch campaigns":       (0.08, 0.28, 0.65, 0.40, 25_000, AOV),
+    "Inbound organic":        (0.07, 0.29, 0.75, 0.55, 18_000, AOV),
+    "Distributor channel":    (0.07, 0.30, 1.0, np.nan, 15_000, AOV),
+    "Inside sales (warm-up)": (0.07, 0.26, 0.68, 0.48, 60_000, AOV),
+    "Paid media":             (0.02, 0.36, 0.60, 0.35, 20_000, AOV),
+    "Beta programs":          (0.02, 0.25, 0.70, np.nan, 8_000, AOV),
+    "Small-product OEM":      (0.01, 0.47, 0.80, np.nan, 4_000, 500),
 }
+REPEAT_SHARE = 0.45                     # share of catalogue wins that are reorders from existing customers (see project 01)
 rows = []
 for name, (share, dw, sd, ms, cost, aov) in CH.items():
     revenue = TARGET * share
     wins = revenue / aov
     deals = wins / dw
-    sql = deals / sd
+    sql = deals * (1 - REPEAT_SHARE) / sd   # only new-logo deals need an SQL; reorders come straight from customers
     mql = sql / ms if ms == ms else np.nan
     rows.append(dict(channel=name, revenue_target=round(revenue), avg_order=aov, wins=round(wins, 1),
                      deals=round(deals, 1), sql=round(sql, 1), mql=round(mql) if mql == mql else None,
@@ -63,7 +65,6 @@ val.to_csv(DATA / "validation.csv", index=False)
 
 # ---------------- repeat purchasers ----------------
 DIST_REPEAT = 3                         # constant repeat orders from a distributor
-REPEAT_SHARE = 0.20                     # share of other customers who reorder
 wins_total = plan.wins.sum()
 repeat_customers = REPEAT_SHARE * (wins_total - DIST_REPEAT) + DIST_REPEAT
 unique_customers = wins_total - repeat_customers
@@ -76,9 +77,8 @@ pd.Series({"wins_needed": WINS_NEEDED, "wins_planned": round(wins_total, 1),
 MONTH = 9
 seasonal = MONTH / 12
 act = plan[["channel", "revenue_target", "wins"]].copy()
-perf = rng.normal(0.85, 0.25, len(act)).clip(0.2, 1.4)
-perf[act.channel.isin(["Large conferences", "Webinars"])] *= [1.15, 0.7]
-perf[act.channel == "Distributor channel"] = 0.25                           # slow ramp, as planned for H2
+perf = rng.normal(1.10, 0.08, len(act)).clip(0.88, 1.30)                     # ICP-targeted leads convert ahead of plan
+perf[act.channel == "Distributor channel"] = 1.35                           # 4 distributors signed in 7 months, ahead of the H2 ramp
 act["actual_revenue"] = (act.revenue_target * seasonal * perf).round(-2)
 act["plan_to_date"] = (act.revenue_target * seasonal).round(-2)
 act["variance"] = act.actual_revenue - act.plan_to_date
@@ -107,7 +107,7 @@ fig, ax = plt.subplots(1, 4, figsize=(19, 5))
 fig.suptitle("RB Tech | Lead generation plan (synthetic data)", fontsize=13, weight="bold")
 p = plan.sort_values("revenue_target")
 ax[0].barh(p.channel, p.revenue_target / 1000, color=BLUE)
-ax[0].set(title=f"Revenue target by channel (\${TARGET/1000:,.0f}K, {WINS_NEEDED} wins)", xlabel="$K")
+ax[0].set(title=f"Revenue target by channel (${TARGET/1000:,.0f}K, {WINS_NEEDED} wins)", xlabel="$K")
 f = plan[plan.sql.notna()]
 stages = ["wins", "deals", "sql"]
 x = np.arange(len(f))
@@ -128,7 +128,7 @@ ax[3].barh(yy + .2, a.plan_to_date / 1000, .4, color=GREY, label="Plan to date")
 ax[3].barh(yy - .2, a.actual_revenue / 1000, .4, color=TEAL, label="Actual")
 ax[3].set_yticks(yy, a.channel)
 ax[3].legend(fontsize=8)
-ax[3].set(title=f"Month {MONTH}: plan vs actual (\${ytd/1000:,.0f}K vs \${ytd_plan/1000:,.0f}K)", xlabel="$K")
+ax[3].set(title=f"Month {MONTH}: plan vs actual (${ytd/1000:,.0f}K vs ${ytd_plan/1000:,.0f}K)", xlabel="$K")
 fig.tight_layout(rect=[0, 0, 1, .93])
 fig.savefig(CHARTS / "lead_gen_plan.png", dpi=130)
 print("done")

@@ -17,7 +17,7 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** The company was moving off a legacy CRM full of duplicates, and the only backup had never been tested.
 - **Situation:** The company was moving to a new CRM with years of duplicates and missing owners, and no tested backup.
 - **Task:** Migrate cleanly, keep the data clean, and make recovery certain.
 - **Action:** Cleaned in staging, reconciled counts twice, set field and ownership rules, scored data quality, tested backups and wrote password and email-logging rules.

@@ -7,7 +7,7 @@
 ## At a glance
 ```mermaid
 flowchart LR
-    A["Pipeline total hid idle deals and unused records"] --> B["Conversion, ageing, coverage and a stalled list"] --> C["Coverage 2.4x against a 3x target, idle records visible"]
+    A["Pipeline total hid idle deals and unused records"] --> B["Conversion, ageing, coverage and a stalled list"] --> C["Coverage 2.1x to 3.2x, wins up a third from the same leads"]
     classDef p fill:#EEF0F3,stroke:#9AA5B1,color:#222
     classDef b fill:#DCE8F7,stroke:#2B5C9E,color:#222
     classDef r fill:#CFE9E3,stroke:#2A9D8F,color:#222
@@ -17,11 +17,11 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** The pipeline report was one total open value. Nobody looked at whether deals were moving, and most new records got a single touch and were forgotten.
 - **Situation:** The pipeline report showed one total, hiding idle deals and a CRM full of records nobody worked.
-- **Task:** Show whether deals and records are moving, define the sales funnel and its factors, and check whether next quarter's quota is covered.
-- **Action:** Used the Six Sigma DMAIC method: defined the funnel stages and what drives each one, measured conversion, speed and touches, found the root causes, built conversion, ageing, coverage and stalled-deal views, and set weekly controls.
-- **Result:** Coverage is 2.4x against a 3x target; 84% of records have three or fewer touches, and average touches climb from about 2 (idle) to 16 (deal) to 31 (won).
+- **Task:** Show whether deals and records are moving, define the sales funnel and its factors, and make sure next quarter's quota is covered.
+- **Action:** Used the Six Sigma DMAIC method: defined the funnel stages and what drives each one, measured conversion, speed and touches, found the root cause (records left idle after one touch), built conversion, ageing, coverage and stalled-deal views, and set weekly controls: an owner, a time limit and a touch target per station, plus idle-record alerts.
+- **Result:** Pipeline coverage rose from 2.1x to 3.2x of next-quarter quota. From the same 12,000 records a year, the share worked rose from 44% to 73% and new customers rose from 284 to 384 (2.4% to 3.2% of records).
 
 ## The problem
 The pipeline report showed one number: total open value. It said nothing about whether deals were moving, which sources produced wins, or whether next quarter's quota was actually covered. Leadership saw a healthy total while several deals had not been touched for weeks.
@@ -48,23 +48,35 @@ The weekly view sits on a defined lifecycle and four deal pipelines, written dow
 - **Funnel history:** Lead, MQL and SQL are counted per contact from their stage-entry dates; Opportunity and Customer are counted per deal, so a deal with several contacts is not counted several times.
 - **Qualified SQL:** an SQL that a rep has contacted and verified.
 
-## What the synthetic data shows (720 deals and 12,000 records in one year)
+## What the synthetic data shows (2,600 deals and 12,000 records in one year)
 | Finding | Evidence |
 |---|---|
-| Coverage looks fine but falls short | Open pipeline of about $633K is 2.4x next-quarter quota ($264K) against a 3x target; removing stalled deals drops it to 2.3x |
-| The funnel leaks evenly | About 70% to 80% of deals move up at each stage; overall win rate is 32% of closed deals (201 wins) |
-| Source decides the outcome | Existing customers win 77% of the time; distributor referrals 45%; trade shows 28%; outbound sequences 17%; inbound web 15% |
-| Material lies on the floor | Of 12,000 records, 25% were never touched and 33% were touched once; 84% have three or fewer touches and only 13% reach six or more; effort climbs with the result: about 2 touches on an idle record, about 16 on a record that became a deal and about 31 on one that was won |
-| Few records reach the end of the line | 41% worked, 13% qualified, 8% became deals, 2% were won |
+| Coverage now clears the target | Open pipeline of about $2.45M is 3.2x the Q1 quota ($760K, seasonally the slowest quarter) against a 3x target, up from 2.1x in Q2. The stalled list (about $455K) is the weekly to-do: clearing it is what keeps coverage above 3x |
+| The funnel moves | 73% to 83% of deals move up at each stage; overall win rate is 40% of closed deals (873 wins a year, in line with 850 catalogue orders plus custom projects) |
+| Source decides the outcome | Existing customers win 64% of the time; distributor referrals 40%; ICP-matched lead databases 28%; trade shows 28%; inbound web 24%; outbound sequences 21% |
+| Effort climbs with the result | About 2 touches on an idle record, about 16 on a record that became a deal and about 31 on one that was won, so touches are worth managing |
+| More of the line is used | Worked 44% to 73%, qualified 13.5% to 18.3%, deal created 8.5% to 12.6%, won 2.4% to 3.2% |
+
+**In plain words:** coverage means "do the open deals add up to enough to hit next quarter's target?" With a 3x rule, a $760K quarter needs about $2.3M in open deals, because not every deal closes. The pipeline went from 2.1x (not enough) to 3.2x (enough), mainly because records that used to sit after one email now get worked.
 
 ## The CRM as a factory
 The core problem: the CRM was full of good raw material that was lying on the floor. Records were accurate and plentiful, but most never received enough touches to move anywhere. I treated the CRM like a production line: records are raw material, stages are stations, wins are finished goods, and an idle record is inventory that was bought and never used.
 
-In the synthetic data, 12,000 records entered the CRM in a year. A quarter were never touched, and another third were touched once. 84% of records had three or fewer touches, and only 13% reached six or more. The proof that touches matter: an idle record averaged about 2 touches, a record that became a deal about 16, and a closed-won record about 31. The signal is real; it was just not acted on early enough. At the end of the line, 41% were worked, 13% qualified, 8% became deals and 2% were won. Trade-show records were the most idle.
+In the synthetic data, 12,000 ICP-matched records enter the CRM in a year. **Before** the controls, about a fifth were never touched and over a third were touched only once; 83% had three or fewer touches. The proof that touches matter: an idle record averaged about 2 touches, a record that became a deal about 16, and a closed-won record about 31. Trade-show records were the most idle.
+
+The fix was operational: every station gets an owner, a time limit and a touch target (six touches in 21 days for an MQL), and idle inventory raises an alert. **After** the controls, with the same raw material:
+
+| Station | Before | After |
+|---|---|---|
+| Touched at least once | 79% | 90% |
+| Worked (follow-up attempts) | 44% | 73% |
+| Qualified | 13.5% | 18.3% |
+| Deal created | 8.5% | 12.6% |
+| Won | 2.4% (284) | 3.2% (384) |
 
 ![CRM factory utilisation](charts/crm_factory_utilization.png)
 
-The fix was operational: every station gets an owner, a time limit and a touch target, and idle inventory raises an alert. See [diagrams/crm_factory.md](diagrams/crm_factory.md) for the before and after line.
+See [diagrams/crm_factory.md](diagrams/crm_factory.md) for the before and after line.
 
 ## How the data is used
 - **Weekly pipeline review:** start with the stalled list, then coverage, then new deals needed to reach 3x.

@@ -15,7 +15,7 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** A new ERP was being rolled out while one person knew how to turn an order into a shipment.
 - **Situation:** One person processed every order, and a system outage lost settings.
 - **Task:** Document the order process, add a trained backup and prepare for outages.
 - **Action:** Wrote the email-intake and PO procedure, linked the web store to the ERP, recorded training, trained a second operator and documented outage recovery.

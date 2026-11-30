@@ -1,7 +1,7 @@
-station,records,share_of_input
-Records in CRM,12000,1.0
-Touched at least once,8980,0.748
-Worked (follow-up attempts),4970,0.414
-Qualified,1548,0.129
-Deal created,970,0.081
-Won,276,0.023
+station,before,after,before_share,after_share
+Records in CRM,12000,12000,1.0,1.0
+Touched at least once,9497,10737,0.791,0.895
+Worked (follow-up attempts),5234,8813,0.436,0.734
+Qualified,1625,2201,0.135,0.183
+Deal created,1017,1517,0.085,0.126
+Won,284,384,0.024,0.032

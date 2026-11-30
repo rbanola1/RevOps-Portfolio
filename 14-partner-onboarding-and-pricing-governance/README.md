@@ -17,7 +17,7 @@ flowchart LR
 ```
 
 ## The story in STAR
-- **Starting point:** Nothing existed for this yet, so I set it up from scratch.
+- **Starting point:** Every partner arrived with its own forms and price sheet, and listings were typed by hand for each one.
 - **Situation:** More partners meant different forms, price sheets and mismatched product listings, and onboarding took months.
 - **Task:** Make onboarding repeatable and keep every catalog consistent.
 - **Action:** Wrote an eight-stage distributor journey and a faster marketplace track, built a partner scorecard and one master price sheet, and checked listings across partners.

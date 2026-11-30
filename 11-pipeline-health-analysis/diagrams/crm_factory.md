@@ -5,9 +5,9 @@ The problem was not bad material. The CRM held plenty of good records, but most 
 ## Before: material on the floor
 ```mermaid
 flowchart LR
-    IN["12,000 records in"] --> FL["On the floor<br>58% have 0 or 1 touch<br>84% have 3 or fewer; average 3.1"]
-    IN --> W["Worked<br>41%"]
-    W --> Q["Qualified 13%"] --> D["Deals 8%"] --> X["Won 2%"]
+    IN["12,000 records in"] --> FL["On the floor<br>57% have 0 or 1 touch<br>83% have 3 or fewer"]
+    IN --> W["Worked<br>44%"]
+    W --> Q["Qualified 13.5%"] --> D["Deals 8.5%"] --> X["Won 2.4%"]
     FL -.->|"no owner, no alert, no touch target"| LOST["Bought, never used"]
     classDef a fill:#DCE8F7,stroke:#2B5C9E,color:#222
     classDef g fill:#CFE9E3,stroke:#2A9D8F,color:#222
@@ -20,7 +20,7 @@ flowchart LR
 ## After: nothing stays on the floor
 ```mermaid
 flowchart LR
-    A["Record in with an owner"] --> R["Routed by fit and intent"] --> W["Touch plan: 6 or more touches in a set time"] --> D["Deal with next step"] --> X["Won"]
+    A["Record in with an owner"] --> R["Routed by fit and intent"] --> W["Touch plan: 6 touches in 21 days<br>Worked 73%"] --> D["Deal with next step<br>12.6%"] --> X["Won 3.2%"]
     W -.->|"idle too long"| AL["Alert to owner"]
     AL -.-> W
     classDef a fill:#DCE8F7,stroke:#2B5C9E,color:#222

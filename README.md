@@ -7,12 +7,16 @@ By [Rishabh Banola](https://github.com/rbanola1) · see the [profile](https://gi
 ## The company in this portfolio (RB Tech)
 | Item | Value used throughout |
 |---|---|
-| Annual revenue | About $3.8M plan, about $3.2M forecast |
-| Catalogue products | About $1.7M a year, low ticket (about $2,000 per order, range $100 to $12,000) |
+| Annual revenue | $3.8M plan, $3.9M forecast (ahead of plan) |
+| Catalogue products | About $1.7M a year: about 850 orders at about $2,000 each (range $100 to $12,000); about 45% are reorders from existing customers |
 | Custom projects | About $2.1M a year, high ticket (about 14 projects at about $150,000, billed as a deposit plus milestones) |
 | Free samples | About 220 a year, no revenue, tracked separately |
 | CRM pipelines | Three separate pipelines: catalogue products, custom projects and free samples |
-| Team and data | 4 reps, about 60,000 CRM contacts, about 1,500 orders and 2,400 support tickets a year |
+| Lead funnel (per year) | About 12,000 new ICP-matched leads, 4,800 MQLs (40%), 2,400 SQLs (50%), 1,700 new-logo opportunities (70%) and about 400 new customers |
+| Deals and orders | About 2,600 deals a year (new-logo plus repeat), about 1,100 orders including samples |
+| Channel | 4 distributors signed in 7 months and 4 B2B marketplaces live; channel share forecast 2% to 21% of revenue in six quarters |
+| Team and data | 4 reps, about 60,000 CRM contacts (32,000 at lead stage), about 2,400 support tickets a year |
+
 All data is synthetic, and every project uses these same figures.
 
 | # | Project |

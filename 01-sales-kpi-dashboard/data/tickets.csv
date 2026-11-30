@@ -1,181 +1,2001 @@
 ticket_id,category,owner,days_to_close,stage
-T9000,Pre-sale Support,Casey Lund,2.9,Closed
-T9001,Large-scale/Custom Order Request,Ops Lead,11.2,Closed
-T9002,Order/Shipping,Ops Lead,23.4,Closed
-T9003,Spam,Ops Lead,1.2,Closed
-T9004,Pre-sale Support,Jordan Pike,25.3,Closed
-T9005,Spam,Ops Lead,1.9,Closed
-T9006,Spam,Ops Lead,2.2,Closed
-T9007,Large-scale/Custom Order Request,Ops Lead,12.2,Closed
-T9008,Order/Shipping,Ops Lead,5.8,Closed
-T9009,Spam,Ops Lead,0.3,Closed
-T9010,Spam,Ops Lead,0.3,Closed
-T9011,Pre-sale Support,Ops Lead,14.4,Closed
-T9012,Spam,Ops Lead,1.3,Closed
-T9013,Spam,Jordan Pike,0.5,Closed
-T9014,Spam,Avery Stone,1.8,Closed
-T9015,Spam,Ops Lead,0.2,Closed
-T9016,Spam,Avery Stone,0.1,Closed
-T9017,Large-scale/Custom Order Request,Ops Lead,9.3,Closed
-T9018,Pre-sale Support,Ops Lead,13.4,Closed
-T9019,Order/Shipping,Ops Lead,34.5,Closed
-T9020,Spam,Ops Lead,0.1,Closed
-T9021,Spam,Ops Lead,0.0,Closed
-T9022,Spam,Ops Lead,0.6,Closed
-T9023,Pre-sale Support,Casey Lund,12.1,Closed
-T9024,Spam,Ops Lead,1.2,Closed
-T9025,Spam,Ops Lead,0.1,Closed
-T9026,Spam,Ops Lead,1.6,Closed
-T9027,Pre-sale Support,Jordan Pike,10.5,Closed
-T9028,Spam,Jordan Pike,1.9,Closed
-T9029,Spam,Ops Lead,0.5,Closed
-T9030,Spam,Ops Lead,0.2,Closed
-T9031,Spam,Avery Stone,1.6,Closed
-T9032,Spam,Avery Stone,0.3,Closed
-T9033,Spam,Ops Lead,0.1,Closed
-T9034,Order/Shipping,Jordan Pike,7.4,Closed
-T9035,Spam,Ops Lead,0.7,Closed
-T9036,Spam,Ops Lead,0.2,Closed
-T9037,Spam,Jordan Pike,2.1,Closed
-T9038,Troubleshooting,Ops Lead,29.6,Closed
-T9039,Spam,Ops Lead,0.7,Closed
-T9040,Pre-sale Support,Ops Lead,24.7,Closed
-T9041,Pre-sale Support,Jordan Pike,5.1,Closed
-T9042,Pre-sale Support,Ops Lead,11.4,Closed
-T9043,Large-scale/Custom Order Request,Casey Lund,3.9,Closed
-T9044,Spam,Casey Lund,1.2,Closed
-T9045,Large-scale/Custom Order Request,Ops Lead,13.9,Closed
-T9046,Order/Shipping,Jordan Pike,3.0,Closed
-T9047,Spam,Avery Stone,0.0,Closed
-T9048,Large-scale/Custom Order Request,Ops Lead,12.9,Closed
-T9049,Pre-sale Support,Ops Lead,12.4,Closed
-T9050,Large-scale/Custom Order Request,Ops Lead,14.7,Closed
-T9051,Spam,Jordan Pike,0.5,Closed
-T9052,Order/Shipping,Ops Lead,8.3,Closed
-T9053,Spam,Ops Lead,1.7,Closed
-T9054,Spam,Ops Lead,0.3,Closed
-T9055,Large-scale/Custom Order Request,Ops Lead,4.0,Closed
-T9056,Spam,Ops Lead,0.2,Closed
-T9057,Spam,Ops Lead,1.6,Closed
-T9058,Accounting,Jordan Pike,15.1,Closed
-T9059,Spam,Ops Lead,0.4,Closed
-T9060,Spam,Avery Stone,0.3,Closed
-T9061,Documentation Request,Jordan Pike,35.1,Closed
-T9062,Spam,Jordan Pike,0.1,Closed
-T9063,Pre-sale Support,Ops Lead,44.0,Closed
-T9064,Large-scale/Custom Order Request,Jordan Pike,18.2,Closed
-T9065,Spam,Avery Stone,2.1,Closed
-T9066,Spam,Ops Lead,0.8,Closed
-T9067,Spam,Avery Stone,1.2,Closed
-T9068,Spam,Ops Lead,3.0,Closed
-T9069,Order/Shipping,Jordan Pike,18.8,Closed
-T9070,Order/Shipping,Ops Lead,11.2,Closed
-T9071,Spam,Avery Stone,3.0,Closed
-T9072,Spam,Ops Lead,3.8,Closed
-T9073,Spam,Avery Stone,1.3,Closed
-T9074,Spam,Ops Lead,0.7,Closed
-T9075,Spam,Ops Lead,0.5,Closed
-T9076,Spam,Ops Lead,0.2,Closed
-T9077,Documentation Request,Avery Stone,52.8,Closed
-T9078,Pre-sale Support,Ops Lead,19.5,Closed
-T9079,Order/Shipping,Ops Lead,17.8,Closed
-T9080,Spam,Jordan Pike,1.6,Closed
-T9081,Spam,Casey Lund,0.1,Closed
-T9082,Documentation Request,Ops Lead,15.3,Closed
-T9083,Spam,Jordan Pike,0.0,Closed
-T9084,Spam,Ops Lead,1.3,Closed
-T9085,Documentation Request,Jordan Pike,6.4,Closed
-T9086,Troubleshooting,Ops Lead,4.9,Closed
-T9087,Order/Shipping,Ops Lead,10.3,Closed
-T9088,Spam,Casey Lund,0.6,Closed
-T9089,Spam,Ops Lead,1.0,Closed
-T9090,Pre-sale Support,Ops Lead,7.6,Closed
-T9091,Spam,Ops Lead,1.5,Closed
-T9092,Spam,Ops Lead,0.5,Closed
-T9093,Spam,Avery Stone,1.6,Closed
-T9094,Order/Shipping,Ops Lead,13.5,Closed
-T9095,Spam,Ops Lead,1.8,Closed
-T9096,Spam,Ops Lead,0.5,Closed
-T9097,Spam,Avery Stone,2.3,Closed
-T9098,Spam,Casey Lund,0.2,Closed
-T9099,Pre-sale Support,Jordan Pike,9.8,Closed
-T9100,Spam,Ops Lead,0.0,Closed
-T9101,Large-scale/Custom Order Request,Ops Lead,9.3,Closed
-T9102,Spam,Jordan Pike,0.1,Closed
-T9103,Documentation Request,Jordan Pike,18.6,Closed
-T9104,Accounting,Jordan Pike,6.1,Closed
-T9105,Pre-sale Support,Ops Lead,8.4,Closed
-T9106,Spam,Ops Lead,0.4,Closed
-T9107,Troubleshooting,Casey Lund,6.6,Closed
-T9108,Order/Shipping,Ops Lead,3.2,Closed
-T9109,Documentation Request,Ops Lead,25.6,Closed
-T9110,Spam,Ops Lead,0.6,Closed
-T9111,Pre-sale Support,Ops Lead,10.2,Closed
-T9112,Spam,Casey Lund,0.0,Closed
-T9113,Large-scale/Custom Order Request,Avery Stone,15.6,Closed
-T9114,Accounting,Ops Lead,4.5,Closed
-T9115,Spam,Ops Lead,0.3,Closed
-T9116,Pre-sale Support,Ops Lead,20.3,Closed
-T9117,Documentation Request,Ops Lead,31.7,Closed
-T9118,Spam,Ops Lead,1.1,Closed
-T9119,Spam,Ops Lead,1.3,Closed
-T9120,Spam,Jordan Pike,0.3,Closed
-T9121,Spam,Avery Stone,2.2,Closed
-T9122,Spam,Ops Lead,0.9,Closed
-T9123,Spam,Ops Lead,1.6,Closed
-T9124,Large-scale/Custom Order Request,Jordan Pike,7.2,Closed
-T9125,Spam,Ops Lead,0.3,Closed
-T9126,Accounting,Ops Lead,6.3,Closed
-T9127,Documentation Request,Casey Lund,7.1,Closed
-T9128,Spam,Ops Lead,0.7,Closed
-T9129,Spam,Ops Lead,0.6,Closed
-T9130,Spam,Ops Lead,1.7,Closed
-T9131,Troubleshooting,Ops Lead,22.8,Closed
-T9132,Large-scale/Custom Order Request,Ops Lead,4.7,Closed
-T9133,Order/Shipping,Ops Lead,4.6,Closed
-T9134,Spam,Casey Lund,2.0,Closed
-T9135,Troubleshooting,Ops Lead,4.0,Closed
-T9136,Spam,Ops Lead,0.3,Closed
-T9137,Order/Shipping,Ops Lead,2.1,Closed
-T9138,Order/Shipping,Jordan Pike,13.1,Closed
-T9139,Spam,Ops Lead,0.3,Closed
-T9140,Spam,Ops Lead,1.3,Closed
-T9141,Spam,Ops Lead,0.8,Closed
-T9142,Large-scale/Custom Order Request,Jordan Pike,22.2,Closed
-T9143,Spam,Ops Lead,0.0,Closed
-T9144,Spam,Ops Lead,1.2,Closed
-T9145,Pre-sale Support,Casey Lund,8.1,Closed
-T9146,Pre-sale Support,Ops Lead,43.8,Closed
-T9147,Spam,Ops Lead,0.2,Closed
-T9148,Large-scale/Custom Order Request,Ops Lead,3.8,Closed
-T9149,Spam,Ops Lead,2.4,Closed
-T9150,Pre-sale Support,Jordan Pike,24.0,Closed
-T9151,Spam,Ops Lead,0.3,Closed
-T9152,Spam,Ops Lead,1.2,Closed
-T9153,Spam,Ops Lead,6.0,Closed
-T9154,Documentation Request,Ops Lead,7.6,Closed
-T9155,Spam,Jordan Pike,0.1,Closed
-T9156,Spam,Ops Lead,4.3,Closed
-T9157,Troubleshooting,Ops Lead,23.5,Closed
-T9158,Pre-sale Support,Jordan Pike,3.5,Closed
-T9159,Spam,Ops Lead,0.7,Closed
-T9160,Order/Shipping,Ops Lead,2.5,Closed
-T9161,Spam,Ops Lead,1.2,Closed
-T9162,Pre-sale Support,Ops Lead,23.2,Closed
-T9163,Spam,Ops Lead,0.7,Closed
-T9164,Pre-sale Support,Casey Lund,18.6,Closed
-T9165,Order/Shipping,Ops Lead,9.0,Closed
-T9166,Pre-sale Support,Ops Lead,8.9,Closed
-T9167,Spam,Ops Lead,1.9,Closed
-T9168,Documentation Request,Ops Lead,13.7,Closed
-T9169,Spam,Ops Lead,2.0,Closed
-T9170,Spam,Ops Lead,0.2,Closed
+T9000,Spam,Avery Stone,0.3,Closed
+T9001,Spam,Ops Lead,0.5,Closed
+T9002,Spam,Avery Stone,0.5,Closed
+T9003,Spam,Casey Lund,0.3,Closed
+T9004,Spam,Morgan Reyes,0.1,Closed
+T9005,Spam,Ops Lead,0.1,Closed
+T9006,Spam,Ops Lead,5.1,Closed
+T9007,Spam,Ops Lead,0.3,Closed
+T9008,Spam,Jordan Pike,0.5,Closed
+T9009,Pre-sale Support,Jordan Pike,2.3,Closed
+T9010,Spam,Ops Lead,0.7,Closed
+T9011,Pre-sale Support,Jordan Pike,3.2,Closed
+T9012,Spam,Ops Lead,0.3,Closed
+T9013,Spam,Ops Lead,1.6,Closed
+T9014,Troubleshooting,Ops Lead,1.1,Closed
+T9015,Spam,Morgan Reyes,0.0,Closed
+T9016,Pre-sale Support,Ops Lead,5.0,Closed
+T9017,Order/Shipping,Ops Lead,1.0,Closed
+T9018,Accounting,Ops Lead,1.6,Closed
+T9019,Documentation Request,Ops Lead,1.2,Closed
+T9020,Spam,Ops Lead,0.4,Closed
+T9021,Spam,Ops Lead,0.4,Closed
+T9022,Large-scale/Custom Order Request,Ops Lead,0.3,Closed
+T9023,Troubleshooting,Jordan Pike,2.0,Closed
+T9024,Order/Shipping,Ops Lead,1.2,Closed
+T9025,Spam,Ops Lead,2.9,Closed
+T9026,Spam,Jordan Pike,0.0,Closed
+T9027,Spam,Ops Lead,0.0,Closed
+T9028,Spam,Jordan Pike,0.2,Closed
+T9029,Spam,Ops Lead,1.6,Closed
+T9030,Large-scale/Custom Order Request,Ops Lead,1.8,Closed
+T9031,Troubleshooting,Ops Lead,2.6,Closed
+T9032,Spam,Ops Lead,3.0,Closed
+T9033,Spam,Jordan Pike,1.9,Closed
+T9034,Spam,Ops Lead,0.5,Closed
+T9035,Spam,Avery Stone,2.5,Closed
+T9036,Order/Shipping,Ops Lead,0.6,Closed
+T9037,Pre-sale Support,Ops Lead,2.4,Closed
+T9038,Spam,Avery Stone,0.7,Closed
+T9039,Spam,Casey Lund,0.4,Closed
+T9040,Documentation Request,Ops Lead,3.7,Closed
+T9041,Order/Shipping,Ops Lead,6.7,Closed
+T9042,Spam,Ops Lead,0.8,Closed
+T9043,Spam,Avery Stone,0.2,Closed
+T9044,Documentation Request,Ops Lead,1.7,Closed
+T9045,Order/Shipping,Ops Lead,0.9,Closed
+T9046,Accounting,Jordan Pike,1.1,Closed
+T9047,Spam,Avery Stone,1.0,Closed
+T9048,Accounting,Casey Lund,2.0,Closed
+T9049,Accounting,Ops Lead,2.6,Closed
+T9050,Pre-sale Support,Ops Lead,0.2,Closed
+T9051,Large-scale/Custom Order Request,Ops Lead,1.3,Closed
+T9052,Spam,Ops Lead,1.8,Closed
+T9053,Spam,Ops Lead,1.4,Closed
+T9054,Documentation Request,Jordan Pike,1.0,Closed
+T9055,Spam,Ops Lead,0.7,Closed
+T9056,Pre-sale Support,Morgan Reyes,0.9,Closed
+T9057,Spam,Ops Lead,0.8,Closed
+T9058,Spam,Ops Lead,0.3,Closed
+T9059,Order/Shipping,Ops Lead,0.4,Closed
+T9060,Spam,Ops Lead,3.3,Closed
+T9061,Pre-sale Support,Ops Lead,0.8,Closed
+T9062,Documentation Request,Ops Lead,3.7,Closed
+T9063,Spam,Jordan Pike,0.1,Closed
+T9064,Accounting,Ops Lead,3.0,Closed
+T9065,Troubleshooting,Ops Lead,2.2,Closed
+T9066,Accounting,Ops Lead,1.2,Closed
+T9067,Spam,Ops Lead,0.2,Closed
+T9068,Pre-sale Support,Ops Lead,2.2,Closed
+T9069,Pre-sale Support,Ops Lead,0.4,Closed
+T9070,Pre-sale Support,Ops Lead,2.0,Closed
+T9071,Order/Shipping,Ops Lead,1.9,Closed
+T9072,Pre-sale Support,Avery Stone,0.8,Closed
+T9073,Accounting,Ops Lead,0.4,Closed
+T9074,Spam,Morgan Reyes,0.4,Closed
+T9075,Pre-sale Support,Ops Lead,0.8,Closed
+T9076,Accounting,Ops Lead,1.4,Closed
+T9077,Spam,Ops Lead,0.5,Closed
+T9078,Large-scale/Custom Order Request,Ops Lead,2.1,Closed
+T9079,Pre-sale Support,Ops Lead,0.5,Closed
+T9080,Spam,Avery Stone,0.0,Closed
+T9081,Order/Shipping,Ops Lead,0.3,Closed
+T9082,Spam,Ops Lead,0.3,Closed
+T9083,Pre-sale Support,Ops Lead,0.8,Closed
+T9084,Large-scale/Custom Order Request,Ops Lead,0.5,Closed
+T9085,Pre-sale Support,Jordan Pike,1.2,Closed
+T9086,Troubleshooting,Ops Lead,2.5,Closed
+T9087,Large-scale/Custom Order Request,Morgan Reyes,0.8,Closed
+T9088,Spam,Ops Lead,3.4,Closed
+T9089,Order/Shipping,Ops Lead,6.5,Closed
+T9090,Troubleshooting,Jordan Pike,4.9,Closed
+T9091,Large-scale/Custom Order Request,Ops Lead,0.8,Closed
+T9092,Spam,Morgan Reyes,0.4,Closed
+T9093,Accounting,Casey Lund,0.6,Closed
+T9094,Spam,Ops Lead,0.5,Closed
+T9095,Spam,Morgan Reyes,3.0,Closed
+T9096,Large-scale/Custom Order Request,Ops Lead,0.5,Closed
+T9097,Large-scale/Custom Order Request,Ops Lead,0.4,Closed
+T9098,Spam,Jordan Pike,0.3,Closed
+T9099,Documentation Request,Avery Stone,6.0,Closed
+T9100,Order/Shipping,Morgan Reyes,1.6,Closed
+T9101,Spam,Morgan Reyes,0.9,Closed
+T9102,Spam,Ops Lead,0.0,Closed
+T9103,Order/Shipping,Ops Lead,2.5,Closed
+T9104,Spam,Ops Lead,0.4,Closed
+T9105,Spam,Ops Lead,0.4,Closed
+T9106,Large-scale/Custom Order Request,Jordan Pike,0.7,Closed
+T9107,Spam,Ops Lead,0.8,Closed
+T9108,Large-scale/Custom Order Request,Ops Lead,3.1,Closed
+T9109,Documentation Request,Ops Lead,2.5,Closed
+T9110,Troubleshooting,Ops Lead,1.8,Closed
+T9111,Pre-sale Support,Ops Lead,0.2,Closed
+T9112,Spam,Jordan Pike,0.8,Closed
+T9113,Spam,Jordan Pike,1.2,Closed
+T9114,Spam,Casey Lund,0.7,Closed
+T9115,Spam,Ops Lead,1.1,Closed
+T9116,Spam,Ops Lead,1.0,Closed
+T9117,Documentation Request,Morgan Reyes,1.6,Closed
+T9118,Accounting,Ops Lead,2.0,Closed
+T9119,Spam,Ops Lead,2.7,Closed
+T9120,Spam,Ops Lead,0.2,Closed
+T9121,Spam,Ops Lead,0.6,Closed
+T9122,Spam,Ops Lead,1.5,Closed
+T9123,Spam,Morgan Reyes,0.9,Closed
+T9124,Spam,Ops Lead,0.1,Closed
+T9125,Spam,Ops Lead,1.8,Closed
+T9126,Large-scale/Custom Order Request,Morgan Reyes,0.9,Closed
+T9127,Spam,Casey Lund,0.0,Closed
+T9128,Pre-sale Support,Ops Lead,0.2,Closed
+T9129,Spam,Ops Lead,0.1,Closed
+T9130,Pre-sale Support,Ops Lead,0.4,Closed
+T9131,Spam,Ops Lead,0.7,Closed
+T9132,Order/Shipping,Avery Stone,0.6,Closed
+T9133,Troubleshooting,Ops Lead,1.3,Closed
+T9134,Spam,Ops Lead,1.2,Closed
+T9135,Spam,Jordan Pike,0.2,Closed
+T9136,Spam,Ops Lead,0.5,Closed
+T9137,Spam,Ops Lead,0.2,Closed
+T9138,Order/Shipping,Ops Lead,2.6,Closed
+T9139,Accounting,Ops Lead,1.1,Closed
+T9140,Documentation Request,Ops Lead,3.3,Closed
+T9141,Spam,Ops Lead,0.5,Closed
+T9142,Large-scale/Custom Order Request,Ops Lead,1.8,Closed
+T9143,Spam,Avery Stone,1.1,Closed
+T9144,Spam,Avery Stone,1.0,Closed
+T9145,Spam,Ops Lead,0.8,Closed
+T9146,Order/Shipping,Ops Lead,2.2,Closed
+T9147,Spam,Ops Lead,0.0,Closed
+T9148,Pre-sale Support,Ops Lead,3.8,Closed
+T9149,Spam,Jordan Pike,2.9,Closed
+T9150,Pre-sale Support,Ops Lead,1.3,Closed
+T9151,Spam,Morgan Reyes,0.8,Closed
+T9152,Troubleshooting,Ops Lead,2.4,Closed
+T9153,Large-scale/Custom Order Request,Ops Lead,1.1,Closed
+T9154,Pre-sale Support,Casey Lund,4.0,Closed
+T9155,Pre-sale Support,Ops Lead,1.5,Closed
+T9156,Spam,Ops Lead,0.3,Closed
+T9157,Pre-sale Support,Jordan Pike,1.7,Closed
+T9158,Spam,Ops Lead,0.8,Closed
+T9159,Spam,Ops Lead,1.7,Closed
+T9160,Pre-sale Support,Morgan Reyes,3.5,Closed
+T9161,Order/Shipping,Ops Lead,3.9,Closed
+T9162,Troubleshooting,Ops Lead,1.4,Closed
+T9163,Large-scale/Custom Order Request,Ops Lead,1.7,Closed
+T9164,Order/Shipping,Ops Lead,8.6,Closed
+T9165,Spam,Avery Stone,2.0,Closed
+T9166,Troubleshooting,Ops Lead,2.5,Closed
+T9167,Spam,Ops Lead,3.1,Closed
+T9168,Pre-sale Support,Ops Lead,0.4,Closed
+T9169,Pre-sale Support,Casey Lund,0.9,Closed
+T9170,Spam,Ops Lead,0.8,Closed
 T9171,Spam,Ops Lead,0.2,Closed
-T9172,Spam,Jordan Pike,0.6,Closed
-T9173,Spam,Ops Lead,1.0,Closed
-T9174,Documentation Request,Casey Lund,6.0,Closed
-T9175,Documentation Request,Jordan Pike,3.1,Closed
-T9176,Spam,Ops Lead,0.5,Closed
-T9177,Large-scale/Custom Order Request,Avery Stone,27.8,Closed
-T9178,Spam,Ops Lead,0.8,Closed
-T9179,Spam,Casey Lund,0.1,Closed
+T9172,Spam,Ops Lead,0.3,Closed
+T9173,Pre-sale Support,Ops Lead,4.5,Closed
+T9174,Pre-sale Support,Casey Lund,3.7,Closed
+T9175,Order/Shipping,Ops Lead,2.8,Closed
+T9176,Accounting,Ops Lead,1.9,Closed
+T9177,Pre-sale Support,Ops Lead,3.4,Closed
+T9178,Pre-sale Support,Ops Lead,3.7,Closed
+T9179,Spam,Ops Lead,2.1,Closed
+T9180,Spam,Ops Lead,0.5,Closed
+T9181,Spam,Ops Lead,0.1,Closed
+T9182,Spam,Ops Lead,0.6,Closed
+T9183,Spam,Ops Lead,0.5,Closed
+T9184,Spam,Ops Lead,0.1,Closed
+T9185,Troubleshooting,Jordan Pike,1.4,Closed
+T9186,Pre-sale Support,Morgan Reyes,2.5,Closed
+T9187,Pre-sale Support,Casey Lund,0.7,Closed
+T9188,Spam,Ops Lead,0.2,Closed
+T9189,Spam,Ops Lead,0.3,Closed
+T9190,Large-scale/Custom Order Request,Ops Lead,2.2,Closed
+T9191,Spam,Ops Lead,0.4,Closed
+T9192,Spam,Ops Lead,0.2,Closed
+T9193,Spam,Ops Lead,0.3,Closed
+T9194,Spam,Morgan Reyes,2.9,Closed
+T9195,Spam,Ops Lead,1.6,Closed
+T9196,Large-scale/Custom Order Request,Ops Lead,1.2,Closed
+T9197,Order/Shipping,Ops Lead,4.3,Closed
+T9198,Order/Shipping,Ops Lead,1.9,Closed
+T9199,Order/Shipping,Ops Lead,2.4,Closed
+T9200,Spam,Avery Stone,0.5,Closed
+T9201,Order/Shipping,Ops Lead,1.1,Closed
+T9202,Spam,Jordan Pike,0.4,Closed
+T9203,Large-scale/Custom Order Request,Ops Lead,3.4,Closed
+T9204,Spam,Ops Lead,0.9,Closed
+T9205,Spam,Ops Lead,0.8,Closed
+T9206,Spam,Morgan Reyes,1.4,Closed
+T9207,Order/Shipping,Ops Lead,1.7,Closed
+T9208,Accounting,Morgan Reyes,0.4,Closed
+T9209,Spam,Ops Lead,0.2,Closed
+T9210,Pre-sale Support,Casey Lund,4.2,Closed
+T9211,Order/Shipping,Ops Lead,2.1,Closed
+T9212,Spam,Ops Lead,0.3,Closed
+T9213,Spam,Ops Lead,2.4,Closed
+T9214,Documentation Request,Ops Lead,0.4,Closed
+T9215,Documentation Request,Ops Lead,2.3,Closed
+T9216,Spam,Morgan Reyes,0.6,Closed
+T9217,Spam,Ops Lead,1.7,Closed
+T9218,Large-scale/Custom Order Request,Ops Lead,6.6,Closed
+T9219,Spam,Avery Stone,0.4,Closed
+T9220,Accounting,Casey Lund,0.5,Closed
+T9221,Spam,Ops Lead,0.2,Closed
+T9222,Documentation Request,Avery Stone,2.5,Closed
+T9223,Spam,Jordan Pike,2.4,Closed
+T9224,Order/Shipping,Ops Lead,1.9,Closed
+T9225,Pre-sale Support,Ops Lead,1.9,Closed
+T9226,Pre-sale Support,Ops Lead,2.2,Closed
+T9227,Large-scale/Custom Order Request,Ops Lead,2.1,Closed
+T9228,Pre-sale Support,Ops Lead,0.3,Closed
+T9229,Troubleshooting,Ops Lead,1.0,Closed
+T9230,Spam,Jordan Pike,0.8,Closed
+T9231,Order/Shipping,Ops Lead,1.2,Closed
+T9232,Accounting,Ops Lead,0.9,Closed
+T9233,Large-scale/Custom Order Request,Ops Lead,2.4,Closed
+T9234,Spam,Ops Lead,2.3,Closed
+T9235,Spam,Casey Lund,1.5,Closed
+T9236,Accounting,Ops Lead,0.7,Closed
+T9237,Spam,Ops Lead,0.7,Closed
+T9238,Spam,Casey Lund,0.3,Closed
+T9239,Spam,Ops Lead,1.7,Closed
+T9240,Spam,Ops Lead,0.3,Closed
+T9241,Spam,Avery Stone,0.7,Closed
+T9242,Spam,Jordan Pike,0.7,Closed
+T9243,Troubleshooting,Ops Lead,0.3,Closed
+T9244,Spam,Ops Lead,0.9,Closed
+T9245,Pre-sale Support,Ops Lead,0.7,Closed
+T9246,Spam,Ops Lead,0.5,Closed
+T9247,Spam,Casey Lund,1.1,Closed
+T9248,Spam,Ops Lead,0.2,Closed
+T9249,Order/Shipping,Morgan Reyes,2.1,Closed
+T9250,Spam,Ops Lead,0.9,Closed
+T9251,Pre-sale Support,Ops Lead,1.2,Closed
+T9252,Order/Shipping,Morgan Reyes,2.4,Closed
+T9253,Documentation Request,Morgan Reyes,0.4,Closed
+T9254,Large-scale/Custom Order Request,Jordan Pike,0.4,Closed
+T9255,Spam,Ops Lead,1.1,Closed
+T9256,Order/Shipping,Ops Lead,2.8,Closed
+T9257,Pre-sale Support,Ops Lead,2.6,Closed
+T9258,Spam,Ops Lead,0.0,Closed
+T9259,Spam,Ops Lead,2.5,Closed
+T9260,Spam,Ops Lead,1.7,Closed
+T9261,Spam,Ops Lead,0.8,Closed
+T9262,Spam,Jordan Pike,0.2,Closed
+T9263,Spam,Morgan Reyes,0.4,Closed
+T9264,Documentation Request,Ops Lead,1.9,Closed
+T9265,Documentation Request,Ops Lead,1.1,Closed
+T9266,Spam,Ops Lead,0.1,Closed
+T9267,Spam,Ops Lead,1.5,Closed
+T9268,Spam,Ops Lead,0.0,Closed
+T9269,Spam,Ops Lead,1.9,Closed
+T9270,Documentation Request,Jordan Pike,1.0,Closed
+T9271,Spam,Ops Lead,0.9,Closed
+T9272,Spam,Ops Lead,0.6,Closed
+T9273,Pre-sale Support,Ops Lead,1.3,Closed
+T9274,Large-scale/Custom Order Request,Jordan Pike,0.2,Closed
+T9275,Spam,Ops Lead,2.1,Closed
+T9276,Troubleshooting,Ops Lead,1.1,Closed
+T9277,Spam,Ops Lead,0.1,Closed
+T9278,Documentation Request,Casey Lund,1.0,Closed
+T9279,Pre-sale Support,Ops Lead,2.2,Closed
+T9280,Order/Shipping,Morgan Reyes,2.2,Closed
+T9281,Order/Shipping,Jordan Pike,4.2,Closed
+T9282,Spam,Avery Stone,0.0,Closed
+T9283,Troubleshooting,Ops Lead,0.4,Closed
+T9284,Large-scale/Custom Order Request,Ops Lead,4.0,Closed
+T9285,Pre-sale Support,Avery Stone,0.6,Closed
+T9286,Order/Shipping,Casey Lund,1.0,Closed
+T9287,Spam,Jordan Pike,1.4,Closed
+T9288,Spam,Avery Stone,0.4,Closed
+T9289,Accounting,Ops Lead,8.4,Closed
+T9290,Large-scale/Custom Order Request,Ops Lead,0.4,Closed
+T9291,Pre-sale Support,Ops Lead,2.9,Closed
+T9292,Spam,Avery Stone,0.1,Closed
+T9293,Pre-sale Support,Ops Lead,0.5,Closed
+T9294,Spam,Jordan Pike,0.0,Closed
+T9295,Accounting,Ops Lead,1.8,Closed
+T9296,Spam,Casey Lund,0.0,Closed
+T9297,Spam,Ops Lead,0.1,Closed
+T9298,Large-scale/Custom Order Request,Ops Lead,2.8,Closed
+T9299,Spam,Ops Lead,3.2,Closed
+T9300,Spam,Morgan Reyes,0.4,Closed
+T9301,Spam,Ops Lead,0.7,Closed
+T9302,Spam,Ops Lead,2.2,Closed
+T9303,Troubleshooting,Ops Lead,0.8,Closed
+T9304,Order/Shipping,Ops Lead,0.8,Closed
+T9305,Spam,Ops Lead,2.6,Closed
+T9306,Spam,Ops Lead,1.2,Closed
+T9307,Spam,Ops Lead,0.8,Closed
+T9308,Pre-sale Support,Avery Stone,0.6,Closed
+T9309,Spam,Ops Lead,0.6,Closed
+T9310,Troubleshooting,Ops Lead,1.5,Closed
+T9311,Pre-sale Support,Ops Lead,1.2,Closed
+T9312,Order/Shipping,Ops Lead,1.9,Closed
+T9313,Spam,Ops Lead,1.6,Closed
+T9314,Documentation Request,Ops Lead,1.1,Closed
+T9315,Spam,Ops Lead,0.1,Closed
+T9316,Spam,Morgan Reyes,2.5,Closed
+T9317,Pre-sale Support,Ops Lead,1.6,Closed
+T9318,Large-scale/Custom Order Request,Ops Lead,0.9,Closed
+T9319,Spam,Jordan Pike,2.4,Closed
+T9320,Accounting,Ops Lead,1.1,Closed
+T9321,Spam,Avery Stone,0.6,Closed
+T9322,Troubleshooting,Ops Lead,2.9,Closed
+T9323,Spam,Ops Lead,0.4,Closed
+T9324,Large-scale/Custom Order Request,Morgan Reyes,1.9,Closed
+T9325,Spam,Casey Lund,3.4,Closed
+T9326,Troubleshooting,Ops Lead,1.8,Closed
+T9327,Order/Shipping,Ops Lead,1.1,Closed
+T9328,Large-scale/Custom Order Request,Ops Lead,0.5,Closed
+T9329,Troubleshooting,Ops Lead,0.9,Closed
+T9330,Pre-sale Support,Ops Lead,2.2,Closed
+T9331,Accounting,Ops Lead,4.9,Closed
+T9332,Pre-sale Support,Ops Lead,0.8,Closed
+T9333,Large-scale/Custom Order Request,Ops Lead,3.2,Closed
+T9334,Spam,Ops Lead,0.1,Closed
+T9335,Spam,Casey Lund,0.1,Closed
+T9336,Large-scale/Custom Order Request,Ops Lead,0.8,Closed
+T9337,Spam,Jordan Pike,0.2,Closed
+T9338,Spam,Ops Lead,3.3,Closed
+T9339,Spam,Casey Lund,0.7,Closed
+T9340,Spam,Morgan Reyes,0.5,Closed
+T9341,Large-scale/Custom Order Request,Morgan Reyes,2.0,Closed
+T9342,Documentation Request,Avery Stone,0.8,Closed
+T9343,Spam,Ops Lead,0.6,Closed
+T9344,Pre-sale Support,Ops Lead,4.4,Closed
+T9345,Order/Shipping,Ops Lead,0.3,Closed
+T9346,Troubleshooting,Avery Stone,0.8,Closed
+T9347,Spam,Ops Lead,0.5,Closed
+T9348,Spam,Ops Lead,1.8,Closed
+T9349,Spam,Ops Lead,0.6,Closed
+T9350,Large-scale/Custom Order Request,Ops Lead,0.5,Closed
+T9351,Spam,Ops Lead,0.1,Closed
+T9352,Spam,Ops Lead,0.9,Closed
+T9353,Large-scale/Custom Order Request,Ops Lead,2.7,Closed
+T9354,Large-scale/Custom Order Request,Morgan Reyes,1.1,Closed
+T9355,Spam,Ops Lead,1.3,Closed
+T9356,Troubleshooting,Ops Lead,1.8,Closed
+T9357,Order/Shipping,Ops Lead,0.5,Closed
+T9358,Documentation Request,Ops Lead,0.7,Closed
+T9359,Spam,Jordan Pike,0.4,Closed
+T9360,Accounting,Avery Stone,0.9,Closed
+T9361,Documentation Request,Ops Lead,6.9,Closed
+T9362,Spam,Ops Lead,0.1,Closed
+T9363,Spam,Ops Lead,0.1,Closed
+T9364,Large-scale/Custom Order Request,Ops Lead,0.9,Closed
+T9365,Troubleshooting,Ops Lead,0.9,Closed
+T9366,Pre-sale Support,Avery Stone,1.9,Closed
+T9367,Order/Shipping,Ops Lead,0.9,Closed
+T9368,Pre-sale Support,Ops Lead,0.6,Closed
+T9369,Spam,Ops Lead,0.3,Closed
+T9370,Spam,Ops Lead,0.4,Closed
+T9371,Spam,Ops Lead,1.4,Closed
+T9372,Accounting,Ops Lead,2.8,Closed
+T9373,Spam,Ops Lead,0.9,Closed
+T9374,Spam,Ops Lead,0.8,Closed
+T9375,Pre-sale Support,Ops Lead,5.4,Closed
+T9376,Documentation Request,Ops Lead,1.4,Closed
+T9377,Spam,Avery Stone,1.5,Closed
+T9378,Order/Shipping,Ops Lead,0.2,Closed
+T9379,Large-scale/Custom Order Request,Ops Lead,1.7,Closed
+T9380,Accounting,Morgan Reyes,1.1,Closed
+T9381,Order/Shipping,Casey Lund,1.5,Closed
+T9382,Spam,Ops Lead,0.9,Closed
+T9383,Troubleshooting,Jordan Pike,1.9,Closed
+T9384,Pre-sale Support,Ops Lead,1.0,Closed
+T9385,Documentation Request,Avery Stone,4.5,Closed
+T9386,Spam,Casey Lund,1.2,Closed
+T9387,Spam,Ops Lead,0.9,Closed
+T9388,Spam,Ops Lead,0.4,Closed
+T9389,Documentation Request,Jordan Pike,1.0,Closed
+T9390,Spam,Morgan Reyes,1.1,Closed
+T9391,Spam,Ops Lead,0.5,Closed
+T9392,Pre-sale Support,Ops Lead,1.7,Closed
+T9393,Pre-sale Support,Avery Stone,4.5,Closed
+T9394,Spam,Ops Lead,0.5,Closed
+T9395,Documentation Request,Ops Lead,2.1,Closed
+T9396,Spam,Ops Lead,3.0,Closed
+T9397,Documentation Request,Ops Lead,2.4,Closed
+T9398,Spam,Avery Stone,0.8,Closed
+T9399,Spam,Ops Lead,0.6,Closed
+T9400,Order/Shipping,Casey Lund,6.4,Closed
+T9401,Accounting,Avery Stone,1.0,Closed
+T9402,Order/Shipping,Casey Lund,1.1,Closed
+T9403,Pre-sale Support,Ops Lead,2.7,Closed
+T9404,Spam,Morgan Reyes,0.7,Closed
+T9405,Spam,Morgan Reyes,0.0,Closed
+T9406,Troubleshooting,Ops Lead,2.9,Closed
+T9407,Spam,Jordan Pike,0.1,Closed
+T9408,Documentation Request,Casey Lund,1.3,Closed
+T9409,Troubleshooting,Morgan Reyes,1.9,Closed
+T9410,Spam,Avery Stone,1.1,Closed
+T9411,Spam,Jordan Pike,2.9,Closed
+T9412,Large-scale/Custom Order Request,Ops Lead,1.3,Closed
+T9413,Troubleshooting,Jordan Pike,1.5,Closed
+T9414,Spam,Ops Lead,0.8,Closed
+T9415,Order/Shipping,Ops Lead,2.4,Closed
+T9416,Documentation Request,Ops Lead,0.7,Closed
+T9417,Spam,Casey Lund,0.3,Closed
+T9418,Spam,Jordan Pike,0.7,Closed
+T9419,Spam,Ops Lead,0.1,Closed
+T9420,Accounting,Ops Lead,1.2,Closed
+T9421,Order/Shipping,Jordan Pike,0.5,Closed
+T9422,Spam,Morgan Reyes,0.7,Closed
+T9423,Spam,Ops Lead,1.6,Closed
+T9424,Spam,Ops Lead,0.3,Closed
+T9425,Pre-sale Support,Ops Lead,0.9,Closed
+T9426,Large-scale/Custom Order Request,Ops Lead,1.3,Closed
+T9427,Spam,Morgan Reyes,0.5,Closed
+T9428,Accounting,Avery Stone,1.5,Closed
+T9429,Spam,Avery Stone,0.5,Closed
+T9430,Troubleshooting,Jordan Pike,3.0,Closed
+T9431,Troubleshooting,Ops Lead,0.5,Closed
+T9432,Order/Shipping,Ops Lead,1.3,Closed
+T9433,Large-scale/Custom Order Request,Ops Lead,1.2,Closed
+T9434,Order/Shipping,Ops Lead,0.4,Closed
+T9435,Pre-sale Support,Ops Lead,1.1,Closed
+T9436,Troubleshooting,Ops Lead,2.2,Closed
+T9437,Spam,Ops Lead,0.8,Closed
+T9438,Spam,Casey Lund,1.5,Closed
+T9439,Spam,Ops Lead,0.2,Closed
+T9440,Large-scale/Custom Order Request,Casey Lund,0.8,Closed
+T9441,Spam,Ops Lead,1.5,Closed
+T9442,Troubleshooting,Morgan Reyes,0.2,Closed
+T9443,Spam,Morgan Reyes,2.6,Closed
+T9444,Spam,Ops Lead,0.3,Closed
+T9445,Large-scale/Custom Order Request,Avery Stone,1.2,Closed
+T9446,Spam,Jordan Pike,0.9,Closed
+T9447,Spam,Ops Lead,0.7,Closed
+T9448,Pre-sale Support,Ops Lead,1.1,Closed
+T9449,Spam,Ops Lead,0.8,Closed
+T9450,Accounting,Ops Lead,1.0,Closed
+T9451,Pre-sale Support,Casey Lund,0.9,Closed
+T9452,Spam,Ops Lead,2.1,Closed
+T9453,Spam,Casey Lund,0.2,Closed
+T9454,Large-scale/Custom Order Request,Morgan Reyes,1.7,Closed
+T9455,Spam,Jordan Pike,0.2,Closed
+T9456,Spam,Morgan Reyes,0.4,Closed
+T9457,Troubleshooting,Jordan Pike,0.9,Closed
+T9458,Spam,Casey Lund,1.2,Closed
+T9459,Troubleshooting,Ops Lead,1.6,Closed
+T9460,Spam,Avery Stone,0.7,Closed
+T9461,Spam,Ops Lead,0.1,Closed
+T9462,Spam,Ops Lead,1.6,Closed
+T9463,Spam,Ops Lead,0.5,Closed
+T9464,Large-scale/Custom Order Request,Ops Lead,0.9,Closed
+T9465,Large-scale/Custom Order Request,Casey Lund,3.5,Closed
+T9466,Spam,Morgan Reyes,1.3,Closed
+T9467,Pre-sale Support,Jordan Pike,1.7,Closed
+T9468,Spam,Ops Lead,1.6,Closed
+T9469,Spam,Casey Lund,0.1,Closed
+T9470,Pre-sale Support,Ops Lead,4.1,Closed
+T9471,Spam,Avery Stone,3.7,Closed
+T9472,Spam,Jordan Pike,0.5,Closed
+T9473,Spam,Ops Lead,0.6,Closed
+T9474,Spam,Ops Lead,0.8,Closed
+T9475,Spam,Ops Lead,0.7,Closed
+T9476,Pre-sale Support,Ops Lead,0.5,Closed
+T9477,Spam,Ops Lead,0.1,Closed
+T9478,Large-scale/Custom Order Request,Casey Lund,2.8,Closed
+T9479,Spam,Ops Lead,0.1,Closed
+T9480,Troubleshooting,Ops Lead,1.0,Closed
+T9481,Accounting,Jordan Pike,2.5,Closed
+T9482,Spam,Ops Lead,1.1,Closed
+T9483,Pre-sale Support,Ops Lead,1.1,Closed
+T9484,Large-scale/Custom Order Request,Jordan Pike,0.9,Closed
+T9485,Order/Shipping,Ops Lead,2.7,Closed
+T9486,Pre-sale Support,Ops Lead,1.6,Closed
+T9487,Documentation Request,Ops Lead,0.4,Closed
+T9488,Large-scale/Custom Order Request,Avery Stone,0.3,Closed
+T9489,Pre-sale Support,Ops Lead,0.6,Closed
+T9490,Pre-sale Support,Ops Lead,1.1,Closed
+T9491,Accounting,Jordan Pike,2.1,Closed
+T9492,Spam,Ops Lead,0.9,Closed
+T9493,Spam,Ops Lead,1.2,Closed
+T9494,Spam,Ops Lead,0.8,Closed
+T9495,Spam,Morgan Reyes,0.0,Closed
+T9496,Spam,Morgan Reyes,1.4,Closed
+T9497,Accounting,Ops Lead,0.6,Closed
+T9498,Pre-sale Support,Ops Lead,0.6,Closed
+T9499,Troubleshooting,Ops Lead,1.4,Closed
+T9500,Spam,Ops Lead,1.0,Closed
+T9501,Spam,Casey Lund,0.7,Closed
+T9502,Pre-sale Support,Ops Lead,0.5,Closed
+T9503,Spam,Ops Lead,0.5,Closed
+T9504,Spam,Jordan Pike,1.1,Closed
+T9505,Spam,Jordan Pike,0.2,Closed
+T9506,Spam,Ops Lead,0.1,Closed
+T9507,Spam,Casey Lund,0.8,Closed
+T9508,Pre-sale Support,Morgan Reyes,0.7,Closed
+T9509,Large-scale/Custom Order Request,Ops Lead,2.2,Closed
+T9510,Spam,Jordan Pike,0.3,Closed
+T9511,Pre-sale Support,Ops Lead,2.1,Closed
+T9512,Pre-sale Support,Ops Lead,1.7,Closed
+T9513,Large-scale/Custom Order Request,Jordan Pike,1.4,Closed
+T9514,Spam,Ops Lead,2.1,Closed
+T9515,Spam,Ops Lead,2.4,Closed
+T9516,Spam,Ops Lead,0.2,Closed
+T9517,Pre-sale Support,Ops Lead,3.5,Closed
+T9518,Pre-sale Support,Ops Lead,3.3,Closed
+T9519,Pre-sale Support,Ops Lead,1.5,Closed
+T9520,Spam,Jordan Pike,1.2,Closed
+T9521,Pre-sale Support,Ops Lead,2.5,Closed
+T9522,Spam,Jordan Pike,3.2,Closed
+T9523,Spam,Morgan Reyes,1.4,Closed
+T9524,Accounting,Ops Lead,0.7,Closed
+T9525,Spam,Ops Lead,0.8,Closed
+T9526,Spam,Ops Lead,0.1,Closed
+T9527,Accounting,Casey Lund,2.6,Closed
+T9528,Pre-sale Support,Ops Lead,0.3,Closed
+T9529,Spam,Ops Lead,0.1,Closed
+T9530,Spam,Ops Lead,0.3,Closed
+T9531,Spam,Ops Lead,1.0,Closed
+T9532,Pre-sale Support,Ops Lead,1.3,Closed
+T9533,Large-scale/Custom Order Request,Ops Lead,0.6,Closed
+T9534,Spam,Ops Lead,1.1,Closed
+T9535,Spam,Jordan Pike,2.1,Closed
+T9536,Spam,Ops Lead,0.9,Closed
+T9537,Spam,Ops Lead,1.2,Closed
+T9538,Spam,Ops Lead,0.1,Closed
+T9539,Spam,Avery Stone,0.7,Closed
+T9540,Spam,Ops Lead,0.8,Closed
+T9541,Spam,Ops Lead,0.9,Closed
+T9542,Spam,Jordan Pike,0.5,Closed
+T9543,Pre-sale Support,Ops Lead,1.4,Closed
+T9544,Order/Shipping,Ops Lead,2.9,Closed
+T9545,Spam,Ops Lead,4.2,Closed
+T9546,Spam,Ops Lead,0.4,Closed
+T9547,Spam,Ops Lead,1.5,Closed
+T9548,Large-scale/Custom Order Request,Ops Lead,2.0,Closed
+T9549,Spam,Ops Lead,1.8,Closed
+T9550,Spam,Ops Lead,1.3,Closed
+T9551,Pre-sale Support,Ops Lead,0.7,Closed
+T9552,Pre-sale Support,Morgan Reyes,2.7,Closed
+T9553,Spam,Ops Lead,4.7,Closed
+T9554,Troubleshooting,Ops Lead,0.5,Closed
+T9555,Spam,Ops Lead,0.1,Closed
+T9556,Spam,Ops Lead,0.0,Closed
+T9557,Spam,Casey Lund,0.4,Closed
+T9558,Pre-sale Support,Ops Lead,4.3,Closed
+T9559,Spam,Ops Lead,1.5,Closed
+T9560,Troubleshooting,Ops Lead,2.4,Closed
+T9561,Troubleshooting,Ops Lead,1.1,Closed
+T9562,Large-scale/Custom Order Request,Ops Lead,2.5,Closed
+T9563,Large-scale/Custom Order Request,Ops Lead,1.6,Closed
+T9564,Spam,Jordan Pike,0.0,Closed
+T9565,Spam,Ops Lead,0.4,Closed
+T9566,Spam,Ops Lead,0.3,Closed
+T9567,Spam,Ops Lead,1.6,Closed
+T9568,Large-scale/Custom Order Request,Avery Stone,3.2,Closed
+T9569,Spam,Ops Lead,1.4,Closed
+T9570,Spam,Ops Lead,2.6,Closed
+T9571,Pre-sale Support,Ops Lead,4.4,Closed
+T9572,Spam,Ops Lead,1.8,Closed
+T9573,Spam,Ops Lead,1.4,Closed
+T9574,Pre-sale Support,Jordan Pike,0.4,Closed
+T9575,Pre-sale Support,Ops Lead,1.0,Closed
+T9576,Spam,Ops Lead,0.2,Closed
+T9577,Spam,Ops Lead,1.0,Closed
+T9578,Accounting,Ops Lead,3.6,Closed
+T9579,Large-scale/Custom Order Request,Ops Lead,2.1,Closed
+T9580,Spam,Ops Lead,0.1,Closed
+T9581,Pre-sale Support,Morgan Reyes,0.6,Closed
+T9582,Spam,Ops Lead,2.3,Closed
+T9583,Spam,Morgan Reyes,0.1,Closed
+T9584,Spam,Ops Lead,0.8,Closed
+T9585,Pre-sale Support,Ops Lead,2.2,Closed
+T9586,Spam,Morgan Reyes,0.0,Closed
+T9587,Spam,Ops Lead,0.5,Closed
+T9588,Troubleshooting,Ops Lead,1.5,Closed
+T9589,Spam,Ops Lead,0.1,Closed
+T9590,Pre-sale Support,Casey Lund,3.5,Closed
+T9591,Spam,Ops Lead,0.2,Closed
+T9592,Pre-sale Support,Ops Lead,0.4,Closed
+T9593,Spam,Ops Lead,1.0,Closed
+T9594,Spam,Jordan Pike,0.6,Closed
+T9595,Pre-sale Support,Ops Lead,1.6,Closed
+T9596,Spam,Casey Lund,2.8,Closed
+T9597,Spam,Ops Lead,0.4,Closed
+T9598,Accounting,Ops Lead,1.9,Closed
+T9599,Pre-sale Support,Ops Lead,1.4,Closed
+T9600,Accounting,Ops Lead,0.9,Closed
+T9601,Spam,Ops Lead,0.8,Closed
+T9602,Order/Shipping,Avery Stone,1.2,Closed
+T9603,Troubleshooting,Avery Stone,1.4,Closed
+T9604,Spam,Avery Stone,0.5,Closed
+T9605,Pre-sale Support,Ops Lead,0.1,Closed
+T9606,Spam,Ops Lead,0.2,Closed
+T9607,Spam,Ops Lead,2.0,Closed
+T9608,Large-scale/Custom Order Request,Ops Lead,1.6,Closed
+T9609,Documentation Request,Jordan Pike,1.4,Closed
+T9610,Pre-sale Support,Jordan Pike,0.9,Closed
+T9611,Spam,Ops Lead,0.3,Closed
+T9612,Spam,Ops Lead,1.3,Closed
+T9613,Pre-sale Support,Ops Lead,1.3,Closed
+T9614,Spam,Ops Lead,0.9,Closed
+T9615,Spam,Ops Lead,1.1,Closed
+T9616,Documentation Request,Casey Lund,3.8,Closed
+T9617,Spam,Ops Lead,4.4,Closed
+T9618,Accounting,Ops Lead,0.9,Closed
+T9619,Pre-sale Support,Ops Lead,0.7,Closed
+T9620,Order/Shipping,Ops Lead,0.7,Closed
+T9621,Spam,Casey Lund,0.3,Closed
+T9622,Troubleshooting,Ops Lead,4.6,Closed
+T9623,Spam,Ops Lead,0.4,Closed
+T9624,Spam,Ops Lead,1.1,Closed
+T9625,Pre-sale Support,Casey Lund,0.3,Closed
+T9626,Spam,Ops Lead,1.1,Closed
+T9627,Spam,Ops Lead,0.6,Closed
+T9628,Spam,Casey Lund,0.7,Closed
+T9629,Pre-sale Support,Ops Lead,2.4,Closed
+T9630,Accounting,Ops Lead,2.2,Closed
+T9631,Spam,Ops Lead,1.9,Closed
+T9632,Pre-sale Support,Morgan Reyes,4.1,Closed
+T9633,Spam,Casey Lund,2.3,Closed
+T9634,Spam,Casey Lund,1.2,Closed
+T9635,Spam,Avery Stone,0.4,Closed
+T9636,Spam,Ops Lead,0.7,Closed
+T9637,Spam,Ops Lead,0.3,Closed
+T9638,Pre-sale Support,Ops Lead,1.9,Closed
+T9639,Pre-sale Support,Avery Stone,0.2,Closed
+T9640,Order/Shipping,Ops Lead,1.2,Closed
+T9641,Spam,Ops Lead,0.1,Closed
+T9642,Spam,Jordan Pike,0.4,Closed
+T9643,Pre-sale Support,Morgan Reyes,5.2,Closed
+T9644,Accounting,Ops Lead,0.1,Closed
+T9645,Accounting,Ops Lead,4.8,Closed
+T9646,Spam,Ops Lead,0.7,Closed
+T9647,Documentation Request,Avery Stone,0.6,Closed
+T9648,Pre-sale Support,Jordan Pike,2.5,Closed
+T9649,Order/Shipping,Ops Lead,1.6,Closed
+T9650,Spam,Ops Lead,0.8,Closed
+T9651,Spam,Ops Lead,0.3,Closed
+T9652,Spam,Ops Lead,0.4,Closed
+T9653,Spam,Jordan Pike,0.4,Closed
+T9654,Spam,Ops Lead,1.4,Closed
+T9655,Spam,Ops Lead,0.6,Closed
+T9656,Pre-sale Support,Morgan Reyes,2.5,Closed
+T9657,Spam,Ops Lead,0.6,Closed
+T9658,Pre-sale Support,Ops Lead,2.0,Closed
+T9659,Spam,Ops Lead,1.9,Closed
+T9660,Troubleshooting,Ops Lead,0.5,Closed
+T9661,Spam,Ops Lead,0.4,Closed
+T9662,Spam,Avery Stone,0.6,Closed
+T9663,Troubleshooting,Jordan Pike,1.3,Closed
+T9664,Spam,Ops Lead,1.6,Closed
+T9665,Spam,Jordan Pike,1.8,Closed
+T9666,Troubleshooting,Jordan Pike,1.6,Closed
+T9667,Spam,Ops Lead,0.1,Closed
+T9668,Spam,Ops Lead,0.8,Closed
+T9669,Pre-sale Support,Ops Lead,0.8,Closed
+T9670,Troubleshooting,Ops Lead,3.5,Closed
+T9671,Spam,Ops Lead,1.8,Closed
+T9672,Pre-sale Support,Avery Stone,0.4,Closed
+T9673,Accounting,Jordan Pike,2.1,Closed
+T9674,Spam,Jordan Pike,0.0,Closed
+T9675,Spam,Ops Lead,0.6,Closed
+T9676,Large-scale/Custom Order Request,Casey Lund,0.6,Closed
+T9677,Accounting,Avery Stone,0.9,Closed
+T9678,Order/Shipping,Ops Lead,1.3,Closed
+T9679,Spam,Ops Lead,0.7,Closed
+T9680,Pre-sale Support,Ops Lead,2.2,Closed
+T9681,Spam,Ops Lead,0.7,Closed
+T9682,Large-scale/Custom Order Request,Ops Lead,2.7,Closed
+T9683,Spam,Jordan Pike,0.4,Closed
+T9684,Spam,Ops Lead,0.3,Closed
+T9685,Pre-sale Support,Ops Lead,2.4,Closed
+T9686,Documentation Request,Ops Lead,2.3,Closed
+T9687,Large-scale/Custom Order Request,Ops Lead,1.5,Closed
+T9688,Pre-sale Support,Ops Lead,3.3,Closed
+T9689,Spam,Morgan Reyes,1.0,Closed
+T9690,Spam,Ops Lead,1.4,Closed
+T9691,Spam,Ops Lead,0.5,Closed
+T9692,Spam,Ops Lead,0.7,Closed
+T9693,Spam,Ops Lead,0.0,Closed
+T9694,Large-scale/Custom Order Request,Ops Lead,0.6,Closed
+T9695,Spam,Ops Lead,0.3,Closed
+T9696,Troubleshooting,Casey Lund,3.9,Closed
+T9697,Spam,Ops Lead,0.3,Closed
+T9698,Pre-sale Support,Jordan Pike,3.3,Closed
+T9699,Spam,Ops Lead,3.1,Closed
+T9700,Pre-sale Support,Ops Lead,0.9,Closed
+T9701,Large-scale/Custom Order Request,Ops Lead,1.6,Closed
+T9702,Spam,Ops Lead,0.5,Closed
+T9703,Large-scale/Custom Order Request,Ops Lead,2.0,Closed
+T9704,Large-scale/Custom Order Request,Ops Lead,2.9,Closed
+T9705,Pre-sale Support,Ops Lead,0.5,Closed
+T9706,Spam,Jordan Pike,0.1,Closed
+T9707,Spam,Ops Lead,0.4,Closed
+T9708,Order/Shipping,Ops Lead,0.8,Closed
+T9709,Spam,Ops Lead,5.2,Closed
+T9710,Troubleshooting,Morgan Reyes,0.5,Closed
+T9711,Spam,Ops Lead,1.7,Closed
+T9712,Spam,Ops Lead,1.3,Closed
+T9713,Spam,Ops Lead,1.3,Closed
+T9714,Spam,Ops Lead,0.5,Closed
+T9715,Accounting,Ops Lead,0.7,Closed
+T9716,Spam,Ops Lead,1.0,Closed
+T9717,Troubleshooting,Jordan Pike,0.6,Closed
+T9718,Accounting,Casey Lund,2.0,Closed
+T9719,Spam,Ops Lead,1.5,Closed
+T9720,Spam,Ops Lead,1.6,Closed
+T9721,Spam,Ops Lead,0.4,Closed
+T9722,Order/Shipping,Ops Lead,1.3,Closed
+T9723,Pre-sale Support,Avery Stone,1.6,Closed
+T9724,Spam,Ops Lead,0.5,Closed
+T9725,Spam,Morgan Reyes,1.2,Closed
+T9726,Spam,Ops Lead,0.8,Closed
+T9727,Spam,Ops Lead,1.1,Closed
+T9728,Spam,Ops Lead,1.4,Closed
+T9729,Pre-sale Support,Jordan Pike,2.5,Closed
+T9730,Pre-sale Support,Casey Lund,2.5,Closed
+T9731,Documentation Request,Ops Lead,1.1,Closed
+T9732,Spam,Jordan Pike,1.8,Closed
+T9733,Accounting,Ops Lead,0.1,Closed
+T9734,Large-scale/Custom Order Request,Ops Lead,3.4,Closed
+T9735,Large-scale/Custom Order Request,Ops Lead,1.2,Closed
+T9736,Pre-sale Support,Casey Lund,2.5,Closed
+T9737,Spam,Ops Lead,1.5,Closed
+T9738,Troubleshooting,Ops Lead,4.1,Closed
+T9739,Documentation Request,Ops Lead,0.3,Closed
+T9740,Pre-sale Support,Ops Lead,0.4,Closed
+T9741,Spam,Ops Lead,2.6,Closed
+T9742,Spam,Ops Lead,0.3,Closed
+T9743,Documentation Request,Ops Lead,1.3,Closed
+T9744,Large-scale/Custom Order Request,Casey Lund,0.9,Closed
+T9745,Spam,Ops Lead,0.6,Closed
+T9746,Large-scale/Custom Order Request,Jordan Pike,2.0,Closed
+T9747,Accounting,Ops Lead,0.7,Closed
+T9748,Spam,Avery Stone,0.3,Closed
+T9749,Pre-sale Support,Casey Lund,1.2,Closed
+T9750,Spam,Avery Stone,0.8,Closed
+T9751,Spam,Ops Lead,0.1,Closed
+T9752,Order/Shipping,Ops Lead,1.8,Closed
+T9753,Spam,Ops Lead,2.0,Closed
+T9754,Spam,Ops Lead,0.1,Closed
+T9755,Pre-sale Support,Ops Lead,2.4,Closed
+T9756,Pre-sale Support,Ops Lead,1.8,Closed
+T9757,Spam,Morgan Reyes,0.6,Closed
+T9758,Spam,Avery Stone,0.9,Closed
+T9759,Pre-sale Support,Ops Lead,4.3,Closed
+T9760,Order/Shipping,Ops Lead,0.2,Closed
+T9761,Spam,Avery Stone,0.4,Closed
+T9762,Spam,Ops Lead,3.4,Closed
+T9763,Pre-sale Support,Morgan Reyes,2.3,Closed
+T9764,Spam,Ops Lead,0.7,Closed
+T9765,Troubleshooting,Morgan Reyes,1.2,Closed
+T9766,Spam,Ops Lead,0.3,Closed
+T9767,Spam,Ops Lead,0.2,Closed
+T9768,Large-scale/Custom Order Request,Ops Lead,1.6,Closed
+T9769,Spam,Ops Lead,0.7,Closed
+T9770,Pre-sale Support,Ops Lead,2.7,Closed
+T9771,Documentation Request,Ops Lead,1.7,Closed
+T9772,Spam,Ops Lead,1.2,Closed
+T9773,Troubleshooting,Avery Stone,2.0,Closed
+T9774,Spam,Ops Lead,1.2,Closed
+T9775,Spam,Ops Lead,1.2,Closed
+T9776,Large-scale/Custom Order Request,Avery Stone,0.6,Closed
+T9777,Spam,Casey Lund,2.4,Closed
+T9778,Spam,Ops Lead,0.4,Closed
+T9779,Order/Shipping,Ops Lead,2.1,Closed
+T9780,Order/Shipping,Casey Lund,0.8,Closed
+T9781,Spam,Ops Lead,1.1,Closed
+T9782,Order/Shipping,Avery Stone,2.6,Closed
+T9783,Spam,Ops Lead,5.3,Closed
+T9784,Spam,Avery Stone,0.4,Closed
+T9785,Pre-sale Support,Ops Lead,0.5,Closed
+T9786,Accounting,Ops Lead,1.0,Closed
+T9787,Spam,Ops Lead,0.2,Closed
+T9788,Spam,Jordan Pike,0.1,Closed
+T9789,Troubleshooting,Ops Lead,2.2,Closed
+T9790,Spam,Morgan Reyes,0.9,Closed
+T9791,Spam,Ops Lead,0.0,Closed
+T9792,Spam,Jordan Pike,0.4,Closed
+T9793,Documentation Request,Ops Lead,3.3,Closed
+T9794,Spam,Ops Lead,0.4,Closed
+T9795,Spam,Ops Lead,0.3,Closed
+T9796,Accounting,Ops Lead,1.2,Closed
+T9797,Spam,Ops Lead,0.1,Closed
+T9798,Spam,Ops Lead,0.1,Closed
+T9799,Spam,Ops Lead,0.1,Closed
+T9800,Order/Shipping,Ops Lead,1.3,Closed
+T9801,Spam,Casey Lund,0.8,Closed
+T9802,Large-scale/Custom Order Request,Morgan Reyes,2.5,Closed
+T9803,Spam,Ops Lead,0.1,Closed
+T9804,Documentation Request,Ops Lead,2.6,Closed
+T9805,Pre-sale Support,Jordan Pike,2.9,Closed
+T9806,Pre-sale Support,Avery Stone,0.7,Closed
+T9807,Documentation Request,Ops Lead,4.8,Closed
+T9808,Spam,Ops Lead,0.8,Closed
+T9809,Spam,Ops Lead,0.3,Closed
+T9810,Spam,Avery Stone,2.6,Closed
+T9811,Spam,Ops Lead,0.3,Closed
+T9812,Spam,Ops Lead,0.6,Closed
+T9813,Spam,Ops Lead,0.0,Closed
+T9814,Spam,Ops Lead,1.2,Closed
+T9815,Spam,Ops Lead,0.4,Closed
+T9816,Spam,Ops Lead,0.1,Closed
+T9817,Order/Shipping,Ops Lead,2.4,Closed
+T9818,Pre-sale Support,Ops Lead,1.6,Closed
+T9819,Spam,Ops Lead,0.9,Closed
+T9820,Spam,Ops Lead,0.6,Closed
+T9821,Troubleshooting,Ops Lead,2.3,Closed
+T9822,Spam,Morgan Reyes,0.9,Closed
+T9823,Accounting,Morgan Reyes,1.2,Closed
+T9824,Spam,Ops Lead,0.3,Closed
+T9825,Spam,Morgan Reyes,0.0,Closed
+T9826,Spam,Ops Lead,0.1,Closed
+T9827,Pre-sale Support,Ops Lead,0.8,Closed
+T9828,Spam,Ops Lead,1.1,Closed
+T9829,Spam,Ops Lead,0.4,Closed
+T9830,Spam,Ops Lead,0.6,Closed
+T9831,Large-scale/Custom Order Request,Morgan Reyes,1.7,Closed
+T9832,Accounting,Ops Lead,5.0,Closed
+T9833,Order/Shipping,Jordan Pike,0.9,Closed
+T9834,Large-scale/Custom Order Request,Ops Lead,2.3,Closed
+T9835,Large-scale/Custom Order Request,Ops Lead,7.2,Closed
+T9836,Large-scale/Custom Order Request,Ops Lead,5.0,Closed
+T9837,Spam,Avery Stone,0.1,Closed
+T9838,Accounting,Casey Lund,0.6,Closed
+T9839,Large-scale/Custom Order Request,Ops Lead,1.7,Closed
+T9840,Spam,Ops Lead,1.1,Closed
+T9841,Documentation Request,Morgan Reyes,1.1,Closed
+T9842,Pre-sale Support,Ops Lead,3.2,Closed
+T9843,Spam,Ops Lead,1.6,Closed
+T9844,Spam,Ops Lead,0.3,Closed
+T9845,Troubleshooting,Casey Lund,1.2,Closed
+T9846,Pre-sale Support,Avery Stone,1.1,Closed
+T9847,Spam,Avery Stone,1.4,Closed
+T9848,Spam,Ops Lead,0.1,Closed
+T9849,Spam,Jordan Pike,0.5,Closed
+T9850,Spam,Ops Lead,4.4,Closed
+T9851,Pre-sale Support,Ops Lead,1.5,Closed
+T9852,Spam,Ops Lead,0.4,Closed
+T9853,Spam,Ops Lead,0.0,Closed
+T9854,Spam,Ops Lead,1.9,Closed
+T9855,Spam,Ops Lead,0.7,Closed
+T9856,Spam,Ops Lead,0.1,Closed
+T9857,Spam,Ops Lead,0.4,Closed
+T9858,Spam,Ops Lead,0.2,Closed
+T9859,Pre-sale Support,Ops Lead,1.2,Closed
+T9860,Order/Shipping,Ops Lead,0.7,Closed
+T9861,Documentation Request,Ops Lead,2.4,Closed
+T9862,Documentation Request,Ops Lead,1.9,Closed
+T9863,Spam,Morgan Reyes,0.1,Closed
+T9864,Spam,Ops Lead,2.6,Closed
+T9865,Spam,Ops Lead,1.8,Closed
+T9866,Spam,Ops Lead,2.0,Closed
+T9867,Spam,Ops Lead,0.6,Closed
+T9868,Spam,Ops Lead,0.3,Closed
+T9869,Spam,Ops Lead,0.4,Closed
+T9870,Documentation Request,Ops Lead,2.0,Closed
+T9871,Spam,Ops Lead,0.3,Closed
+T9872,Spam,Ops Lead,0.4,Closed
+T9873,Order/Shipping,Avery Stone,1.1,Closed
+T9874,Spam,Ops Lead,2.4,Closed
+T9875,Spam,Jordan Pike,0.2,Closed
+T9876,Order/Shipping,Ops Lead,2.5,Closed
+T9877,Order/Shipping,Casey Lund,1.0,Closed
+T9878,Spam,Ops Lead,0.9,Closed
+T9879,Spam,Avery Stone,0.7,Closed
+T9880,Pre-sale Support,Casey Lund,2.0,Closed
+T9881,Large-scale/Custom Order Request,Jordan Pike,2.7,Closed
+T9882,Large-scale/Custom Order Request,Ops Lead,0.0,Closed
+T9883,Spam,Ops Lead,2.1,Closed
+T9884,Order/Shipping,Ops Lead,0.6,Closed
+T9885,Documentation Request,Ops Lead,1.4,Closed
+T9886,Large-scale/Custom Order Request,Casey Lund,0.3,Closed
+T9887,Spam,Ops Lead,0.7,Closed
+T9888,Spam,Ops Lead,1.4,Closed
+T9889,Pre-sale Support,Ops Lead,2.2,Closed
+T9890,Pre-sale Support,Morgan Reyes,1.6,Closed
+T9891,Documentation Request,Ops Lead,2.8,Closed
+T9892,Spam,Ops Lead,1.0,Closed
+T9893,Documentation Request,Ops Lead,0.8,Closed
+T9894,Spam,Ops Lead,1.9,Closed
+T9895,Spam,Jordan Pike,0.0,Closed
+T9896,Documentation Request,Ops Lead,5.4,Closed
+T9897,Troubleshooting,Ops Lead,0.9,Closed
+T9898,Large-scale/Custom Order Request,Ops Lead,0.5,Closed
+T9899,Spam,Ops Lead,0.3,Closed
+T9900,Order/Shipping,Ops Lead,0.2,Closed
+T9901,Spam,Ops Lead,1.2,Closed
+T9902,Documentation Request,Morgan Reyes,0.9,Closed
+T9903,Spam,Ops Lead,0.1,Closed
+T9904,Large-scale/Custom Order Request,Ops Lead,5.1,Closed
+T9905,Spam,Ops Lead,0.4,Closed
+T9906,Spam,Ops Lead,3.5,Closed
+T9907,Spam,Ops Lead,0.2,Closed
+T9908,Spam,Ops Lead,4.4,Closed
+T9909,Pre-sale Support,Casey Lund,8.0,Closed
+T9910,Spam,Ops Lead,1.1,Closed
+T9911,Order/Shipping,Ops Lead,2.2,Closed
+T9912,Spam,Avery Stone,1.7,Closed
+T9913,Spam,Ops Lead,2.2,Closed
+T9914,Pre-sale Support,Ops Lead,2.6,Closed
+T9915,Spam,Ops Lead,2.4,Closed
+T9916,Spam,Ops Lead,1.1,Closed
+T9917,Spam,Avery Stone,2.5,Closed
+T9918,Spam,Ops Lead,0.5,Closed
+T9919,Documentation Request,Ops Lead,3.6,Closed
+T9920,Troubleshooting,Ops Lead,2.0,Closed
+T9921,Spam,Ops Lead,1.4,Closed
+T9922,Troubleshooting,Ops Lead,1.4,Closed
+T9923,Spam,Ops Lead,0.7,Closed
+T9924,Spam,Ops Lead,0.9,Closed
+T9925,Spam,Ops Lead,0.5,Closed
+T9926,Spam,Ops Lead,0.2,Closed
+T9927,Spam,Ops Lead,0.3,Closed
+T9928,Large-scale/Custom Order Request,Casey Lund,1.5,Closed
+T9929,Spam,Ops Lead,1.6,Closed
+T9930,Pre-sale Support,Ops Lead,1.0,Closed
+T9931,Spam,Casey Lund,0.2,Closed
+T9932,Large-scale/Custom Order Request,Morgan Reyes,0.7,Closed
+T9933,Troubleshooting,Ops Lead,1.0,Closed
+T9934,Pre-sale Support,Jordan Pike,2.1,Closed
+T9935,Spam,Ops Lead,1.1,Closed
+T9936,Spam,Ops Lead,2.1,Closed
+T9937,Spam,Ops Lead,0.9,Closed
+T9938,Spam,Ops Lead,0.9,Closed
+T9939,Order/Shipping,Ops Lead,0.8,Closed
+T9940,Documentation Request,Jordan Pike,1.8,Closed
+T9941,Pre-sale Support,Jordan Pike,3.0,Closed
+T9942,Spam,Ops Lead,1.6,Closed
+T9943,Accounting,Ops Lead,4.5,Closed
+T9944,Large-scale/Custom Order Request,Ops Lead,2.8,Closed
+T9945,Spam,Ops Lead,1.1,Closed
+T9946,Order/Shipping,Casey Lund,0.3,Closed
+T9947,Spam,Ops Lead,0.3,Closed
+T9948,Order/Shipping,Ops Lead,1.5,Closed
+T9949,Spam,Ops Lead,0.2,Closed
+T9950,Accounting,Ops Lead,1.0,Closed
+T9951,Spam,Morgan Reyes,1.8,Closed
+T9952,Spam,Ops Lead,0.0,Closed
+T9953,Spam,Morgan Reyes,0.1,Closed
+T9954,Troubleshooting,Ops Lead,5.4,Closed
+T9955,Pre-sale Support,Ops Lead,2.4,Closed
+T9956,Pre-sale Support,Ops Lead,0.1,Closed
+T9957,Spam,Casey Lund,0.2,Closed
+T9958,Spam,Ops Lead,1.0,Closed
+T9959,Accounting,Ops Lead,1.2,Closed
+T9960,Spam,Ops Lead,0.8,Closed
+T9961,Spam,Ops Lead,0.6,Closed
+T9962,Order/Shipping,Ops Lead,2.3,Closed
+T9963,Large-scale/Custom Order Request,Ops Lead,2.2,Closed
+T9964,Order/Shipping,Ops Lead,1.4,Closed
+T9965,Spam,Ops Lead,1.0,Closed
+T9966,Spam,Ops Lead,1.5,Closed
+T9967,Documentation Request,Ops Lead,3.0,Closed
+T9968,Spam,Jordan Pike,2.6,Closed
+T9969,Spam,Ops Lead,0.1,Closed
+T9970,Accounting,Ops Lead,1.3,Closed
+T9971,Spam,Avery Stone,2.4,Closed
+T9972,Spam,Ops Lead,0.3,Closed
+T9973,Spam,Casey Lund,0.0,Closed
+T9974,Troubleshooting,Ops Lead,0.8,Closed
+T9975,Pre-sale Support,Ops Lead,0.5,Closed
+T9976,Pre-sale Support,Jordan Pike,2.0,Closed
+T9977,Documentation Request,Ops Lead,0.5,Closed
+T9978,Spam,Morgan Reyes,0.1,Closed
+T9979,Spam,Ops Lead,0.4,Closed
+T9980,Pre-sale Support,Ops Lead,2.3,Closed
+T9981,Documentation Request,Ops Lead,1.1,Closed
+T9982,Pre-sale Support,Jordan Pike,2.9,Closed
+T9983,Order/Shipping,Ops Lead,0.9,Closed
+T9984,Pre-sale Support,Ops Lead,1.4,Closed
+T9985,Spam,Morgan Reyes,0.8,Closed
+T9986,Troubleshooting,Ops Lead,0.5,Closed
+T9987,Order/Shipping,Ops Lead,3.0,Closed
+T9988,Accounting,Ops Lead,1.9,Closed
+T9989,Order/Shipping,Ops Lead,0.4,Closed
+T9990,Order/Shipping,Jordan Pike,0.5,Closed
+T9991,Troubleshooting,Ops Lead,1.6,Closed
+T9992,Pre-sale Support,Morgan Reyes,0.4,Closed
+T9993,Troubleshooting,Ops Lead,2.0,Closed
+T9994,Order/Shipping,Ops Lead,2.2,Closed
+T9995,Large-scale/Custom Order Request,Casey Lund,3.6,Closed
+T9996,Documentation Request,Ops Lead,0.2,Closed
+T9997,Spam,Morgan Reyes,1.1,Closed
+T9998,Spam,Ops Lead,0.7,Closed
+T9999,Documentation Request,Jordan Pike,1.5,Closed
+T10000,Spam,Casey Lund,1.8,Closed
+T10001,Large-scale/Custom Order Request,Casey Lund,1.0,Closed
+T10002,Troubleshooting,Ops Lead,3.5,Closed
+T10003,Spam,Avery Stone,0.6,Closed
+T10004,Pre-sale Support,Ops Lead,3.8,Closed
+T10005,Order/Shipping,Ops Lead,4.9,Closed
+T10006,Spam,Ops Lead,4.5,Closed
+T10007,Spam,Ops Lead,1.8,Closed
+T10008,Spam,Ops Lead,1.3,Closed
+T10009,Order/Shipping,Ops Lead,0.3,Closed
+T10010,Spam,Jordan Pike,0.6,Closed
+T10011,Spam,Ops Lead,0.9,Closed
+T10012,Order/Shipping,Casey Lund,2.2,Closed
+T10013,Large-scale/Custom Order Request,Ops Lead,0.4,Closed
+T10014,Pre-sale Support,Ops Lead,1.6,Closed
+T10015,Pre-sale Support,Ops Lead,1.3,Closed
+T10016,Accounting,Ops Lead,1.3,Closed
+T10017,Spam,Ops Lead,0.4,Closed
+T10018,Spam,Ops Lead,1.0,Closed
+T10019,Spam,Ops Lead,1.8,Closed
+T10020,Spam,Ops Lead,0.0,Closed
+T10021,Pre-sale Support,Avery Stone,1.6,Closed
+T10022,Pre-sale Support,Ops Lead,2.2,Closed
+T10023,Troubleshooting,Ops Lead,1.6,Closed
+T10024,Spam,Ops Lead,0.1,Closed
+T10025,Large-scale/Custom Order Request,Ops Lead,0.6,Closed
+T10026,Troubleshooting,Casey Lund,1.0,Closed
+T10027,Spam,Morgan Reyes,0.8,Closed
+T10028,Spam,Morgan Reyes,0.1,Closed
+T10029,Spam,Ops Lead,0.8,Closed
+T10030,Spam,Ops Lead,0.4,Closed
+T10031,Order/Shipping,Ops Lead,3.8,Closed
+T10032,Order/Shipping,Ops Lead,2.1,Closed
+T10033,Large-scale/Custom Order Request,Ops Lead,2.4,Closed
+T10034,Spam,Ops Lead,1.5,Closed
+T10035,Spam,Ops Lead,1.2,Closed
+T10036,Troubleshooting,Morgan Reyes,0.4,Closed
+T10037,Spam,Ops Lead,0.3,Closed
+T10038,Pre-sale Support,Ops Lead,1.6,Closed
+T10039,Documentation Request,Jordan Pike,3.0,Closed
+T10040,Pre-sale Support,Ops Lead,0.5,Closed
+T10041,Troubleshooting,Ops Lead,1.4,Closed
+T10042,Accounting,Ops Lead,0.8,Closed
+T10043,Pre-sale Support,Ops Lead,1.0,Closed
+T10044,Order/Shipping,Ops Lead,2.0,Closed
+T10045,Spam,Ops Lead,2.1,Closed
+T10046,Spam,Ops Lead,2.6,Closed
+T10047,Accounting,Ops Lead,0.5,Closed
+T10048,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10049,Accounting,Avery Stone,1.9,Closed
+T10050,Spam,Ops Lead,0.3,Closed
+T10051,Spam,Ops Lead,0.1,Closed
+T10052,Pre-sale Support,Avery Stone,0.4,Closed
+T10053,Order/Shipping,Ops Lead,3.1,Closed
+T10054,Spam,Ops Lead,3.5,Closed
+T10055,Spam,Ops Lead,1.6,Closed
+T10056,Spam,Ops Lead,1.2,Closed
+T10057,Pre-sale Support,Ops Lead,1.6,Closed
+T10058,Documentation Request,Ops Lead,0.3,Closed
+T10059,Large-scale/Custom Order Request,Ops Lead,1.2,Closed
+T10060,Pre-sale Support,Ops Lead,3.7,Closed
+T10061,Pre-sale Support,Morgan Reyes,1.7,Closed
+T10062,Spam,Morgan Reyes,1.3,Closed
+T10063,Spam,Ops Lead,0.8,Closed
+T10064,Spam,Jordan Pike,1.7,Closed
+T10065,Troubleshooting,Ops Lead,0.5,Closed
+T10066,Spam,Morgan Reyes,0.5,Closed
+T10067,Large-scale/Custom Order Request,Morgan Reyes,3.0,Closed
+T10068,Spam,Ops Lead,0.8,Closed
+T10069,Spam,Ops Lead,0.5,Closed
+T10070,Troubleshooting,Ops Lead,0.8,Closed
+T10071,Spam,Ops Lead,1.3,Closed
+T10072,Spam,Ops Lead,1.7,Closed
+T10073,Large-scale/Custom Order Request,Ops Lead,3.3,Closed
+T10074,Spam,Ops Lead,0.8,Closed
+T10075,Order/Shipping,Ops Lead,0.3,Closed
+T10076,Spam,Ops Lead,0.2,Closed
+T10077,Pre-sale Support,Morgan Reyes,1.3,Closed
+T10078,Documentation Request,Avery Stone,0.9,Closed
+T10079,Pre-sale Support,Casey Lund,0.8,Closed
+T10080,Spam,Ops Lead,0.3,Closed
+T10081,Spam,Ops Lead,1.1,Closed
+T10082,Accounting,Ops Lead,1.4,Closed
+T10083,Spam,Ops Lead,1.4,Closed
+T10084,Order/Shipping,Ops Lead,2.0,Closed
+T10085,Spam,Ops Lead,1.6,Closed
+T10086,Large-scale/Custom Order Request,Avery Stone,1.8,Closed
+T10087,Spam,Ops Lead,0.3,Closed
+T10088,Pre-sale Support,Ops Lead,0.5,Closed
+T10089,Large-scale/Custom Order Request,Ops Lead,3.9,Closed
+T10090,Troubleshooting,Morgan Reyes,1.8,Closed
+T10091,Spam,Ops Lead,1.0,Closed
+T10092,Spam,Avery Stone,0.1,Closed
+T10093,Accounting,Avery Stone,1.1,Closed
+T10094,Spam,Ops Lead,1.8,Closed
+T10095,Spam,Ops Lead,1.0,Closed
+T10096,Documentation Request,Ops Lead,2.1,Closed
+T10097,Spam,Morgan Reyes,0.6,Closed
+T10098,Pre-sale Support,Casey Lund,2.9,Closed
+T10099,Accounting,Ops Lead,0.2,Closed
+T10100,Order/Shipping,Ops Lead,5.1,Closed
+T10101,Spam,Ops Lead,1.4,Closed
+T10102,Pre-sale Support,Ops Lead,0.5,Closed
+T10103,Large-scale/Custom Order Request,Ops Lead,0.6,Closed
+T10104,Spam,Casey Lund,0.4,Closed
+T10105,Spam,Ops Lead,1.3,Closed
+T10106,Spam,Ops Lead,0.6,Closed
+T10107,Spam,Ops Lead,0.4,Closed
+T10108,Documentation Request,Jordan Pike,1.7,Closed
+T10109,Troubleshooting,Ops Lead,0.4,Closed
+T10110,Accounting,Jordan Pike,1.4,Closed
+T10111,Pre-sale Support,Ops Lead,1.7,Closed
+T10112,Large-scale/Custom Order Request,Ops Lead,1.9,Closed
+T10113,Spam,Avery Stone,1.2,Closed
+T10114,Spam,Casey Lund,0.1,Closed
+T10115,Spam,Ops Lead,1.0,Closed
+T10116,Order/Shipping,Ops Lead,3.1,Closed
+T10117,Order/Shipping,Ops Lead,7.7,Closed
+T10118,Spam,Casey Lund,0.1,Closed
+T10119,Spam,Ops Lead,2.1,Closed
+T10120,Spam,Avery Stone,0.7,Closed
+T10121,Spam,Ops Lead,1.3,Closed
+T10122,Spam,Ops Lead,1.2,Closed
+T10123,Spam,Ops Lead,1.8,Closed
+T10124,Pre-sale Support,Ops Lead,3.3,Closed
+T10125,Spam,Ops Lead,0.5,Closed
+T10126,Spam,Ops Lead,0.1,Closed
+T10127,Spam,Ops Lead,1.3,Closed
+T10128,Spam,Casey Lund,1.0,Closed
+T10129,Large-scale/Custom Order Request,Ops Lead,1.2,Closed
+T10130,Large-scale/Custom Order Request,Avery Stone,4.9,Closed
+T10131,Spam,Ops Lead,1.3,Closed
+T10132,Spam,Ops Lead,0.1,Closed
+T10133,Spam,Ops Lead,0.0,Closed
+T10134,Spam,Ops Lead,0.6,Closed
+T10135,Troubleshooting,Ops Lead,0.4,Closed
+T10136,Spam,Avery Stone,1.3,Closed
+T10137,Spam,Ops Lead,0.9,Closed
+T10138,Spam,Ops Lead,0.5,Closed
+T10139,Spam,Ops Lead,0.0,Closed
+T10140,Pre-sale Support,Ops Lead,1.2,Closed
+T10141,Spam,Ops Lead,1.2,Closed
+T10142,Spam,Casey Lund,1.1,Closed
+T10143,Spam,Ops Lead,0.0,Closed
+T10144,Spam,Ops Lead,0.8,Closed
+T10145,Order/Shipping,Ops Lead,1.0,Closed
+T10146,Pre-sale Support,Ops Lead,1.3,Closed
+T10147,Spam,Ops Lead,0.9,Closed
+T10148,Spam,Ops Lead,0.2,Closed
+T10149,Spam,Ops Lead,1.4,Closed
+T10150,Spam,Jordan Pike,1.2,Closed
+T10151,Troubleshooting,Ops Lead,2.5,Closed
+T10152,Spam,Ops Lead,0.4,Closed
+T10153,Order/Shipping,Ops Lead,1.9,Closed
+T10154,Order/Shipping,Ops Lead,2.8,Closed
+T10155,Spam,Ops Lead,2.0,Closed
+T10156,Documentation Request,Jordan Pike,2.9,Closed
+T10157,Spam,Casey Lund,0.1,Closed
+T10158,Accounting,Ops Lead,2.5,Closed
+T10159,Troubleshooting,Casey Lund,0.4,Closed
+T10160,Spam,Ops Lead,0.2,Closed
+T10161,Troubleshooting,Ops Lead,3.4,Closed
+T10162,Troubleshooting,Casey Lund,3.7,Closed
+T10163,Documentation Request,Ops Lead,2.3,Closed
+T10164,Pre-sale Support,Jordan Pike,1.7,Closed
+T10165,Pre-sale Support,Avery Stone,4.4,Closed
+T10166,Accounting,Ops Lead,1.5,Closed
+T10167,Pre-sale Support,Ops Lead,2.5,Closed
+T10168,Pre-sale Support,Ops Lead,0.6,Closed
+T10169,Documentation Request,Ops Lead,0.6,Closed
+T10170,Order/Shipping,Ops Lead,1.4,Closed
+T10171,Large-scale/Custom Order Request,Ops Lead,0.7,Closed
+T10172,Order/Shipping,Jordan Pike,2.6,Closed
+T10173,Spam,Avery Stone,3.0,Closed
+T10174,Spam,Casey Lund,1.4,Closed
+T10175,Spam,Ops Lead,6.0,Closed
+T10176,Spam,Ops Lead,1.1,Closed
+T10177,Spam,Ops Lead,0.3,Closed
+T10178,Pre-sale Support,Ops Lead,2.4,Closed
+T10179,Troubleshooting,Ops Lead,1.5,Closed
+T10180,Pre-sale Support,Jordan Pike,3.4,Closed
+T10181,Large-scale/Custom Order Request,Morgan Reyes,1.9,Closed
+T10182,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10183,Documentation Request,Avery Stone,1.8,Closed
+T10184,Troubleshooting,Ops Lead,2.9,Closed
+T10185,Spam,Ops Lead,1.5,Closed
+T10186,Spam,Ops Lead,0.9,Closed
+T10187,Pre-sale Support,Ops Lead,1.0,Closed
+T10188,Spam,Ops Lead,0.1,Closed
+T10189,Spam,Casey Lund,2.0,Closed
+T10190,Spam,Ops Lead,1.3,Closed
+T10191,Spam,Jordan Pike,0.8,Closed
+T10192,Spam,Ops Lead,0.1,Closed
+T10193,Accounting,Ops Lead,1.7,Closed
+T10194,Pre-sale Support,Ops Lead,2.1,Closed
+T10195,Spam,Ops Lead,3.0,Closed
+T10196,Spam,Ops Lead,1.8,Closed
+T10197,Large-scale/Custom Order Request,Ops Lead,2.0,Closed
+T10198,Troubleshooting,Ops Lead,0.9,Closed
+T10199,Spam,Ops Lead,0.4,Closed
+T10200,Pre-sale Support,Ops Lead,1.9,Closed
+T10201,Large-scale/Custom Order Request,Ops Lead,2.0,Closed
+T10202,Spam,Morgan Reyes,0.1,Closed
+T10203,Spam,Ops Lead,0.5,Closed
+T10204,Order/Shipping,Ops Lead,2.1,Closed
+T10205,Pre-sale Support,Casey Lund,0.9,Closed
+T10206,Spam,Ops Lead,0.3,Closed
+T10207,Spam,Avery Stone,0.7,Closed
+T10208,Spam,Casey Lund,0.1,Closed
+T10209,Spam,Ops Lead,0.0,Closed
+T10210,Spam,Ops Lead,1.6,Closed
+T10211,Spam,Ops Lead,1.6,Closed
+T10212,Spam,Ops Lead,1.1,Closed
+T10213,Spam,Morgan Reyes,0.4,Closed
+T10214,Pre-sale Support,Avery Stone,0.6,Closed
+T10215,Pre-sale Support,Ops Lead,1.3,Closed
+T10216,Troubleshooting,Ops Lead,1.3,Closed
+T10217,Order/Shipping,Ops Lead,8.4,Closed
+T10218,Spam,Ops Lead,1.3,Closed
+T10219,Troubleshooting,Jordan Pike,0.2,Closed
+T10220,Spam,Ops Lead,0.4,Closed
+T10221,Spam,Ops Lead,0.2,Closed
+T10222,Spam,Ops Lead,3.1,Closed
+T10223,Spam,Ops Lead,0.1,Closed
+T10224,Troubleshooting,Ops Lead,3.0,Closed
+T10225,Spam,Ops Lead,0.7,Closed
+T10226,Spam,Ops Lead,2.2,Closed
+T10227,Spam,Ops Lead,0.6,Closed
+T10228,Troubleshooting,Ops Lead,1.8,Closed
+T10229,Spam,Jordan Pike,0.7,Closed
+T10230,Order/Shipping,Morgan Reyes,2.5,Closed
+T10231,Spam,Ops Lead,0.4,Closed
+T10232,Pre-sale Support,Casey Lund,1.1,Closed
+T10233,Large-scale/Custom Order Request,Ops Lead,1.8,Closed
+T10234,Spam,Jordan Pike,0.4,Closed
+T10235,Spam,Ops Lead,0.5,Closed
+T10236,Spam,Ops Lead,0.5,Closed
+T10237,Troubleshooting,Ops Lead,0.5,Closed
+T10238,Pre-sale Support,Ops Lead,1.6,Closed
+T10239,Order/Shipping,Casey Lund,1.1,Closed
+T10240,Spam,Ops Lead,1.3,Closed
+T10241,Spam,Casey Lund,1.0,Closed
+T10242,Documentation Request,Ops Lead,0.4,Closed
+T10243,Troubleshooting,Jordan Pike,1.0,Closed
+T10244,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10245,Spam,Ops Lead,1.5,Closed
+T10246,Troubleshooting,Ops Lead,0.7,Closed
+T10247,Accounting,Ops Lead,0.6,Closed
+T10248,Spam,Ops Lead,0.1,Closed
+T10249,Spam,Jordan Pike,0.5,Closed
+T10250,Order/Shipping,Ops Lead,3.0,Closed
+T10251,Accounting,Ops Lead,1.6,Closed
+T10252,Pre-sale Support,Morgan Reyes,0.8,Closed
+T10253,Pre-sale Support,Ops Lead,2.0,Closed
+T10254,Order/Shipping,Ops Lead,0.3,Closed
+T10255,Troubleshooting,Ops Lead,0.7,Closed
+T10256,Accounting,Ops Lead,2.7,Closed
+T10257,Spam,Ops Lead,3.7,Closed
+T10258,Spam,Ops Lead,0.7,Closed
+T10259,Pre-sale Support,Avery Stone,0.8,Closed
+T10260,Spam,Casey Lund,2.6,Closed
+T10261,Pre-sale Support,Ops Lead,1.3,Closed
+T10262,Spam,Jordan Pike,0.4,Closed
+T10263,Pre-sale Support,Ops Lead,1.5,Closed
+T10264,Pre-sale Support,Ops Lead,4.0,Closed
+T10265,Spam,Ops Lead,0.6,Closed
+T10266,Pre-sale Support,Ops Lead,1.1,Closed
+T10267,Spam,Ops Lead,0.6,Closed
+T10268,Large-scale/Custom Order Request,Ops Lead,3.4,Closed
+T10269,Large-scale/Custom Order Request,Ops Lead,1.6,Closed
+T10270,Large-scale/Custom Order Request,Ops Lead,3.9,Closed
+T10271,Spam,Ops Lead,0.5,Closed
+T10272,Spam,Ops Lead,3.7,Closed
+T10273,Large-scale/Custom Order Request,Ops Lead,1.8,Closed
+T10274,Spam,Ops Lead,0.2,Closed
+T10275,Spam,Ops Lead,0.2,Closed
+T10276,Large-scale/Custom Order Request,Morgan Reyes,4.7,Closed
+T10277,Spam,Ops Lead,0.8,Closed
+T10278,Spam,Ops Lead,1.9,Closed
+T10279,Pre-sale Support,Casey Lund,0.8,Closed
+T10280,Order/Shipping,Ops Lead,1.3,Closed
+T10281,Spam,Ops Lead,0.1,Closed
+T10282,Spam,Jordan Pike,0.2,Closed
+T10283,Spam,Ops Lead,0.6,Closed
+T10284,Spam,Morgan Reyes,0.1,Closed
+T10285,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10286,Accounting,Ops Lead,0.4,Closed
+T10287,Accounting,Jordan Pike,0.5,Closed
+T10288,Spam,Ops Lead,1.0,Closed
+T10289,Troubleshooting,Jordan Pike,1.3,Closed
+T10290,Pre-sale Support,Ops Lead,1.1,Closed
+T10291,Spam,Jordan Pike,0.6,Closed
+T10292,Large-scale/Custom Order Request,Ops Lead,2.1,Closed
+T10293,Pre-sale Support,Ops Lead,1.9,Closed
+T10294,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10295,Spam,Ops Lead,3.3,Closed
+T10296,Spam,Jordan Pike,0.0,Closed
+T10297,Order/Shipping,Ops Lead,8.2,Closed
+T10298,Spam,Morgan Reyes,0.1,Closed
+T10299,Troubleshooting,Ops Lead,0.9,Closed
+T10300,Spam,Ops Lead,0.3,Closed
+T10301,Spam,Ops Lead,2.1,Closed
+T10302,Order/Shipping,Ops Lead,1.3,Closed
+T10303,Spam,Morgan Reyes,0.8,Closed
+T10304,Spam,Ops Lead,1.7,Closed
+T10305,Spam,Ops Lead,0.6,Closed
+T10306,Spam,Ops Lead,0.2,Closed
+T10307,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10308,Accounting,Jordan Pike,3.6,Closed
+T10309,Spam,Ops Lead,2.7,Closed
+T10310,Pre-sale Support,Morgan Reyes,1.1,Closed
+T10311,Spam,Casey Lund,0.0,Closed
+T10312,Documentation Request,Ops Lead,3.9,Closed
+T10313,Spam,Ops Lead,0.5,Closed
+T10314,Spam,Ops Lead,1.4,Closed
+T10315,Spam,Ops Lead,1.6,Closed
+T10316,Accounting,Ops Lead,2.8,Closed
+T10317,Order/Shipping,Jordan Pike,2.1,Closed
+T10318,Spam,Ops Lead,0.3,Closed
+T10319,Spam,Casey Lund,0.5,Closed
+T10320,Order/Shipping,Morgan Reyes,0.8,Closed
+T10321,Order/Shipping,Jordan Pike,0.5,Closed
+T10322,Accounting,Ops Lead,1.2,Closed
+T10323,Spam,Ops Lead,0.0,Closed
+T10324,Spam,Ops Lead,0.0,Closed
+T10325,Spam,Ops Lead,0.0,Closed
+T10326,Spam,Jordan Pike,1.3,Closed
+T10327,Spam,Ops Lead,2.8,Closed
+T10328,Spam,Ops Lead,1.3,Closed
+T10329,Spam,Casey Lund,0.6,Closed
+T10330,Order/Shipping,Jordan Pike,1.0,Closed
+T10331,Pre-sale Support,Ops Lead,0.9,Closed
+T10332,Troubleshooting,Casey Lund,1.2,Closed
+T10333,Spam,Casey Lund,0.3,Closed
+T10334,Spam,Avery Stone,0.5,Closed
+T10335,Order/Shipping,Ops Lead,0.6,Closed
+T10336,Spam,Ops Lead,3.5,Closed
+T10337,Order/Shipping,Casey Lund,1.9,Closed
+T10338,Spam,Ops Lead,1.0,Closed
+T10339,Documentation Request,Ops Lead,1.8,Closed
+T10340,Spam,Ops Lead,1.1,Closed
+T10341,Order/Shipping,Ops Lead,1.4,Closed
+T10342,Pre-sale Support,Casey Lund,0.8,Closed
+T10343,Pre-sale Support,Avery Stone,0.4,Closed
+T10344,Spam,Casey Lund,0.9,Closed
+T10345,Documentation Request,Casey Lund,0.4,Closed
+T10346,Spam,Ops Lead,2.5,Closed
+T10347,Spam,Ops Lead,2.0,Closed
+T10348,Documentation Request,Ops Lead,4.9,Closed
+T10349,Spam,Ops Lead,0.2,Closed
+T10350,Large-scale/Custom Order Request,Ops Lead,1.6,Closed
+T10351,Pre-sale Support,Ops Lead,1.6,Closed
+T10352,Order/Shipping,Morgan Reyes,1.5,Closed
+T10353,Spam,Ops Lead,0.6,Closed
+T10354,Spam,Ops Lead,0.5,Closed
+T10355,Pre-sale Support,Ops Lead,2.0,Closed
+T10356,Spam,Ops Lead,3.0,Closed
+T10357,Spam,Ops Lead,0.7,Closed
+T10358,Large-scale/Custom Order Request,Ops Lead,1.0,Closed
+T10359,Pre-sale Support,Ops Lead,1.4,Closed
+T10360,Spam,Ops Lead,0.5,Closed
+T10361,Spam,Casey Lund,1.4,Closed
+T10362,Spam,Ops Lead,0.3,Closed
+T10363,Spam,Ops Lead,2.3,Closed
+T10364,Spam,Ops Lead,0.3,Closed
+T10365,Order/Shipping,Ops Lead,0.2,Closed
+T10366,Order/Shipping,Ops Lead,1.3,Closed
+T10367,Spam,Ops Lead,2.0,Closed
+T10368,Troubleshooting,Avery Stone,1.0,Closed
+T10369,Spam,Ops Lead,1.0,Closed
+T10370,Spam,Ops Lead,0.9,Closed
+T10371,Pre-sale Support,Ops Lead,3.2,Closed
+T10372,Pre-sale Support,Ops Lead,5.1,Closed
+T10373,Spam,Avery Stone,0.4,Closed
+T10374,Spam,Ops Lead,1.1,Closed
+T10375,Pre-sale Support,Ops Lead,0.2,Closed
+T10376,Pre-sale Support,Ops Lead,0.5,Closed
+T10377,Spam,Avery Stone,0.7,Closed
+T10378,Pre-sale Support,Jordan Pike,2.7,Closed
+T10379,Documentation Request,Ops Lead,1.6,Closed
+T10380,Spam,Ops Lead,0.8,Closed
+T10381,Pre-sale Support,Ops Lead,1.7,Closed
+T10382,Spam,Ops Lead,0.5,Closed
+T10383,Spam,Morgan Reyes,0.8,Closed
+T10384,Large-scale/Custom Order Request,Ops Lead,3.2,Closed
+T10385,Spam,Ops Lead,1.0,Closed
+T10386,Large-scale/Custom Order Request,Ops Lead,3.4,Closed
+T10387,Documentation Request,Avery Stone,0.3,Closed
+T10388,Order/Shipping,Ops Lead,4.7,Closed
+T10389,Spam,Jordan Pike,0.6,Closed
+T10390,Pre-sale Support,Ops Lead,0.4,Closed
+T10391,Spam,Ops Lead,0.3,Closed
+T10392,Order/Shipping,Ops Lead,5.0,Closed
+T10393,Troubleshooting,Avery Stone,4.4,Closed
+T10394,Spam,Morgan Reyes,0.9,Closed
+T10395,Spam,Casey Lund,0.4,Closed
+T10396,Spam,Ops Lead,0.3,Closed
+T10397,Spam,Morgan Reyes,0.9,Closed
+T10398,Order/Shipping,Ops Lead,0.5,Closed
+T10399,Accounting,Ops Lead,0.5,Closed
+T10400,Spam,Ops Lead,0.5,Closed
+T10401,Documentation Request,Ops Lead,2.9,Closed
+T10402,Spam,Jordan Pike,0.1,Closed
+T10403,Spam,Casey Lund,0.3,Closed
+T10404,Spam,Ops Lead,3.7,Closed
+T10405,Order/Shipping,Ops Lead,2.2,Closed
+T10406,Spam,Ops Lead,0.7,Closed
+T10407,Spam,Ops Lead,0.1,Closed
+T10408,Pre-sale Support,Ops Lead,6.6,Closed
+T10409,Spam,Jordan Pike,3.3,Closed
+T10410,Spam,Ops Lead,0.8,Closed
+T10411,Spam,Ops Lead,0.1,Closed
+T10412,Accounting,Ops Lead,2.5,Closed
+T10413,Pre-sale Support,Ops Lead,1.8,Closed
+T10414,Spam,Ops Lead,1.2,Closed
+T10415,Large-scale/Custom Order Request,Ops Lead,2.9,Closed
+T10416,Spam,Ops Lead,0.6,Closed
+T10417,Pre-sale Support,Ops Lead,3.6,Closed
+T10418,Spam,Casey Lund,1.2,Closed
+T10419,Spam,Ops Lead,0.7,Closed
+T10420,Spam,Ops Lead,1.1,Closed
+T10421,Spam,Ops Lead,1.7,Closed
+T10422,Spam,Ops Lead,2.0,Closed
+T10423,Large-scale/Custom Order Request,Ops Lead,1.0,Closed
+T10424,Spam,Ops Lead,0.1,Closed
+T10425,Pre-sale Support,Jordan Pike,0.2,Closed
+T10426,Spam,Jordan Pike,1.4,Closed
+T10427,Spam,Avery Stone,0.3,Closed
+T10428,Large-scale/Custom Order Request,Jordan Pike,2.5,Closed
+T10429,Spam,Jordan Pike,0.7,Closed
+T10430,Spam,Ops Lead,0.1,Closed
+T10431,Spam,Ops Lead,0.0,Closed
+T10432,Spam,Ops Lead,1.3,Closed
+T10433,Spam,Ops Lead,0.4,Closed
+T10434,Spam,Morgan Reyes,0.5,Closed
+T10435,Spam,Ops Lead,0.4,Closed
+T10436,Spam,Avery Stone,0.6,Closed
+T10437,Spam,Ops Lead,0.4,Closed
+T10438,Spam,Ops Lead,3.4,Closed
+T10439,Spam,Avery Stone,0.0,Closed
+T10440,Pre-sale Support,Ops Lead,1.3,Closed
+T10441,Order/Shipping,Ops Lead,2.9,Closed
+T10442,Spam,Avery Stone,0.2,Closed
+T10443,Troubleshooting,Ops Lead,3.5,Closed
+T10444,Large-scale/Custom Order Request,Jordan Pike,3.0,Closed
+T10445,Pre-sale Support,Ops Lead,2.7,Closed
+T10446,Spam,Casey Lund,1.6,Closed
+T10447,Spam,Ops Lead,0.7,Closed
+T10448,Pre-sale Support,Ops Lead,1.5,Closed
+T10449,Spam,Morgan Reyes,0.9,Closed
+T10450,Spam,Ops Lead,1.7,Closed
+T10451,Troubleshooting,Ops Lead,1.3,Closed
+T10452,Order/Shipping,Ops Lead,1.4,Closed
+T10453,Accounting,Morgan Reyes,2.3,Closed
+T10454,Large-scale/Custom Order Request,Morgan Reyes,1.0,Closed
+T10455,Spam,Avery Stone,1.2,Closed
+T10456,Accounting,Ops Lead,4.8,Closed
+T10457,Spam,Morgan Reyes,4.2,Closed
+T10458,Spam,Ops Lead,0.1,Closed
+T10459,Order/Shipping,Ops Lead,0.2,Closed
+T10460,Documentation Request,Ops Lead,0.8,Closed
+T10461,Spam,Ops Lead,0.4,Closed
+T10462,Accounting,Avery Stone,0.3,Closed
+T10463,Pre-sale Support,Avery Stone,0.8,Closed
+T10464,Spam,Ops Lead,1.9,Closed
+T10465,Documentation Request,Casey Lund,1.4,Closed
+T10466,Spam,Ops Lead,4.0,Closed
+T10467,Troubleshooting,Ops Lead,3.8,Closed
+T10468,Pre-sale Support,Casey Lund,1.2,Closed
+T10469,Accounting,Ops Lead,1.4,Closed
+T10470,Troubleshooting,Ops Lead,0.7,Closed
+T10471,Order/Shipping,Casey Lund,0.4,Closed
+T10472,Documentation Request,Jordan Pike,2.0,Closed
+T10473,Spam,Ops Lead,1.2,Closed
+T10474,Accounting,Ops Lead,2.7,Closed
+T10475,Large-scale/Custom Order Request,Ops Lead,1.2,Closed
+T10476,Troubleshooting,Ops Lead,3.5,Closed
+T10477,Spam,Avery Stone,1.8,Closed
+T10478,Troubleshooting,Ops Lead,2.1,Closed
+T10479,Pre-sale Support,Ops Lead,0.5,Closed
+T10480,Spam,Ops Lead,0.5,Closed
+T10481,Spam,Ops Lead,0.1,Closed
+T10482,Spam,Ops Lead,0.1,Closed
+T10483,Pre-sale Support,Jordan Pike,2.0,Closed
+T10484,Pre-sale Support,Ops Lead,2.7,Closed
+T10485,Order/Shipping,Avery Stone,0.5,Closed
+T10486,Accounting,Ops Lead,2.9,Closed
+T10487,Pre-sale Support,Ops Lead,1.1,Closed
+T10488,Accounting,Casey Lund,1.5,Closed
+T10489,Spam,Morgan Reyes,0.0,Closed
+T10490,Spam,Ops Lead,0.1,Closed
+T10491,Spam,Avery Stone,1.7,Closed
+T10492,Spam,Ops Lead,2.1,Closed
+T10493,Spam,Ops Lead,0.1,Closed
+T10494,Spam,Ops Lead,1.2,Closed
+T10495,Spam,Ops Lead,0.8,Closed
+T10496,Large-scale/Custom Order Request,Ops Lead,1.3,Closed
+T10497,Pre-sale Support,Casey Lund,1.8,Closed
+T10498,Large-scale/Custom Order Request,Avery Stone,1.7,Closed
+T10499,Spam,Ops Lead,2.0,Closed
+T10500,Spam,Ops Lead,3.4,Closed
+T10501,Spam,Casey Lund,0.7,Closed
+T10502,Order/Shipping,Avery Stone,1.5,Closed
+T10503,Spam,Avery Stone,0.4,Closed
+T10504,Order/Shipping,Avery Stone,2.1,Closed
+T10505,Spam,Ops Lead,0.0,Closed
+T10506,Spam,Ops Lead,0.5,Closed
+T10507,Spam,Ops Lead,0.3,Closed
+T10508,Large-scale/Custom Order Request,Ops Lead,0.7,Closed
+T10509,Spam,Ops Lead,0.4,Closed
+T10510,Order/Shipping,Ops Lead,0.3,Closed
+T10511,Spam,Avery Stone,0.1,Closed
+T10512,Spam,Ops Lead,0.7,Closed
+T10513,Order/Shipping,Ops Lead,2.4,Closed
+T10514,Spam,Ops Lead,0.2,Closed
+T10515,Troubleshooting,Ops Lead,1.0,Closed
+T10516,Spam,Avery Stone,0.3,Closed
+T10517,Spam,Ops Lead,0.8,Closed
+T10518,Spam,Avery Stone,0.1,Closed
+T10519,Large-scale/Custom Order Request,Ops Lead,5.3,Closed
+T10520,Troubleshooting,Morgan Reyes,0.8,Closed
+T10521,Pre-sale Support,Casey Lund,2.6,Closed
+T10522,Order/Shipping,Ops Lead,0.5,Closed
+T10523,Pre-sale Support,Ops Lead,1.5,Closed
+T10524,Accounting,Morgan Reyes,0.7,Closed
+T10525,Spam,Ops Lead,4.1,Closed
+T10526,Troubleshooting,Ops Lead,3.4,Closed
+T10527,Spam,Ops Lead,1.0,Closed
+T10528,Large-scale/Custom Order Request,Ops Lead,0.5,Closed
+T10529,Spam,Ops Lead,0.7,Closed
+T10530,Large-scale/Custom Order Request,Morgan Reyes,2.8,Closed
+T10531,Accounting,Ops Lead,1.0,Closed
+T10532,Accounting,Morgan Reyes,3.5,Closed
+T10533,Spam,Avery Stone,1.5,Closed
+T10534,Spam,Jordan Pike,3.1,Closed
+T10535,Spam,Ops Lead,0.9,Closed
+T10536,Spam,Jordan Pike,0.1,Closed
+T10537,Spam,Ops Lead,0.2,Closed
+T10538,Spam,Ops Lead,1.6,Closed
+T10539,Spam,Ops Lead,0.5,Closed
+T10540,Accounting,Ops Lead,1.3,Closed
+T10541,Troubleshooting,Ops Lead,0.5,Closed
+T10542,Documentation Request,Jordan Pike,4.3,Closed
+T10543,Spam,Ops Lead,2.2,Closed
+T10544,Spam,Ops Lead,2.9,Closed
+T10545,Large-scale/Custom Order Request,Ops Lead,1.7,Closed
+T10546,Accounting,Casey Lund,2.1,Closed
+T10547,Order/Shipping,Morgan Reyes,2.0,Closed
+T10548,Pre-sale Support,Ops Lead,2.3,Closed
+T10549,Spam,Ops Lead,1.6,Closed
+T10550,Documentation Request,Avery Stone,1.4,Closed
+T10551,Large-scale/Custom Order Request,Morgan Reyes,1.1,Closed
+T10552,Pre-sale Support,Jordan Pike,1.5,Closed
+T10553,Accounting,Casey Lund,1.3,Closed
+T10554,Spam,Jordan Pike,0.5,Closed
+T10555,Spam,Ops Lead,0.4,Closed
+T10556,Documentation Request,Ops Lead,1.7,Closed
+T10557,Spam,Ops Lead,0.8,Closed
+T10558,Spam,Jordan Pike,0.7,Closed
+T10559,Spam,Ops Lead,1.8,Closed
+T10560,Spam,Ops Lead,5.4,Closed
+T10561,Pre-sale Support,Avery Stone,2.4,Closed
+T10562,Pre-sale Support,Morgan Reyes,0.5,Closed
+T10563,Accounting,Ops Lead,2.8,Closed
+T10564,Spam,Ops Lead,0.3,Closed
+T10565,Spam,Ops Lead,1.3,Closed
+T10566,Spam,Ops Lead,0.3,Closed
+T10567,Pre-sale Support,Morgan Reyes,1.9,Closed
+T10568,Spam,Ops Lead,0.9,Closed
+T10569,Pre-sale Support,Morgan Reyes,1.0,Closed
+T10570,Spam,Ops Lead,0.6,Closed
+T10571,Spam,Ops Lead,0.2,Closed
+T10572,Spam,Ops Lead,0.5,Closed
+T10573,Troubleshooting,Jordan Pike,1.8,Closed
+T10574,Order/Shipping,Ops Lead,0.3,Closed
+T10575,Spam,Ops Lead,1.8,Closed
+T10576,Spam,Ops Lead,0.4,Closed
+T10577,Large-scale/Custom Order Request,Ops Lead,1.1,Closed
+T10578,Spam,Avery Stone,0.2,Closed
+T10579,Spam,Ops Lead,2.6,Closed
+T10580,Order/Shipping,Ops Lead,0.7,Closed
+T10581,Troubleshooting,Morgan Reyes,0.4,Closed
+T10582,Order/Shipping,Jordan Pike,1.1,Closed
+T10583,Spam,Casey Lund,0.1,Closed
+T10584,Pre-sale Support,Jordan Pike,2.4,Closed
+T10585,Spam,Ops Lead,0.7,Closed
+T10586,Spam,Ops Lead,3.0,Closed
+T10587,Spam,Morgan Reyes,0.4,Closed
+T10588,Spam,Ops Lead,1.3,Closed
+T10589,Spam,Ops Lead,0.2,Closed
+T10590,Order/Shipping,Ops Lead,1.9,Closed
+T10591,Spam,Casey Lund,0.1,Closed
+T10592,Documentation Request,Ops Lead,2.4,Closed
+T10593,Spam,Ops Lead,0.1,Closed
+T10594,Spam,Ops Lead,1.2,Closed
+T10595,Spam,Ops Lead,0.0,Closed
+T10596,Pre-sale Support,Ops Lead,2.2,Closed
+T10597,Documentation Request,Ops Lead,1.2,Closed
+T10598,Order/Shipping,Ops Lead,0.6,Closed
+T10599,Spam,Morgan Reyes,0.6,Closed
+T10600,Spam,Ops Lead,0.8,Closed
+T10601,Spam,Morgan Reyes,1.9,Closed
+T10602,Spam,Ops Lead,1.7,Closed
+T10603,Accounting,Ops Lead,2.6,Closed
+T10604,Spam,Jordan Pike,0.7,Closed
+T10605,Troubleshooting,Ops Lead,1.8,Closed
+T10606,Documentation Request,Avery Stone,1.3,Closed
+T10607,Large-scale/Custom Order Request,Ops Lead,0.9,Closed
+T10608,Pre-sale Support,Casey Lund,1.5,Closed
+T10609,Spam,Ops Lead,0.8,Closed
+T10610,Order/Shipping,Ops Lead,1.3,Closed
+T10611,Order/Shipping,Morgan Reyes,5.4,Closed
+T10612,Pre-sale Support,Ops Lead,1.5,Closed
+T10613,Spam,Ops Lead,0.7,Closed
+T10614,Order/Shipping,Ops Lead,1.2,Closed
+T10615,Documentation Request,Ops Lead,1.2,Closed
+T10616,Spam,Morgan Reyes,0.9,Closed
+T10617,Spam,Ops Lead,0.0,Closed
+T10618,Spam,Ops Lead,1.2,Closed
+T10619,Order/Shipping,Ops Lead,1.0,Closed
+T10620,Spam,Ops Lead,0.9,Closed
+T10621,Spam,Ops Lead,2.7,Closed
+T10622,Documentation Request,Ops Lead,0.7,Closed
+T10623,Spam,Ops Lead,1.7,Closed
+T10624,Troubleshooting,Ops Lead,2.9,Closed
+T10625,Spam,Ops Lead,0.2,Closed
+T10626,Spam,Avery Stone,0.4,Closed
+T10627,Order/Shipping,Ops Lead,2.5,Closed
+T10628,Spam,Jordan Pike,0.1,Closed
+T10629,Troubleshooting,Ops Lead,1.6,Closed
+T10630,Spam,Ops Lead,0.2,Closed
+T10631,Pre-sale Support,Avery Stone,0.8,Closed
+T10632,Documentation Request,Ops Lead,2.6,Closed
+T10633,Troubleshooting,Ops Lead,1.6,Closed
+T10634,Large-scale/Custom Order Request,Casey Lund,1.6,Closed
+T10635,Order/Shipping,Casey Lund,1.3,Closed
+T10636,Spam,Morgan Reyes,1.6,Closed
+T10637,Pre-sale Support,Ops Lead,1.2,Closed
+T10638,Spam,Ops Lead,0.4,Closed
+T10639,Spam,Ops Lead,1.4,Closed
+T10640,Documentation Request,Ops Lead,0.5,Closed
+T10641,Pre-sale Support,Avery Stone,0.6,Closed
+T10642,Spam,Ops Lead,0.3,Closed
+T10643,Spam,Ops Lead,1.0,Closed
+T10644,Spam,Casey Lund,1.6,Closed
+T10645,Large-scale/Custom Order Request,Ops Lead,2.8,Closed
+T10646,Troubleshooting,Ops Lead,0.4,Closed
+T10647,Troubleshooting,Ops Lead,0.4,Closed
+T10648,Spam,Casey Lund,0.3,Closed
+T10649,Pre-sale Support,Avery Stone,1.2,Closed
+T10650,Spam,Morgan Reyes,0.6,Closed
+T10651,Accounting,Ops Lead,1.1,Closed
+T10652,Spam,Ops Lead,0.4,Closed
+T10653,Order/Shipping,Avery Stone,2.2,Closed
+T10654,Large-scale/Custom Order Request,Ops Lead,1.7,Closed
+T10655,Spam,Ops Lead,0.8,Closed
+T10656,Spam,Casey Lund,1.5,Closed
+T10657,Spam,Ops Lead,0.1,Closed
+T10658,Spam,Avery Stone,0.9,Closed
+T10659,Pre-sale Support,Ops Lead,0.8,Closed
+T10660,Spam,Ops Lead,1.1,Closed
+T10661,Order/Shipping,Ops Lead,0.3,Closed
+T10662,Accounting,Ops Lead,4.0,Closed
+T10663,Accounting,Avery Stone,1.8,Closed
+T10664,Spam,Casey Lund,0.5,Closed
+T10665,Spam,Ops Lead,2.2,Closed
+T10666,Spam,Ops Lead,0.9,Closed
+T10667,Documentation Request,Ops Lead,1.9,Closed
+T10668,Large-scale/Custom Order Request,Casey Lund,1.0,Closed
+T10669,Spam,Ops Lead,0.7,Closed
+T10670,Spam,Ops Lead,0.8,Closed
+T10671,Large-scale/Custom Order Request,Avery Stone,4.4,Closed
+T10672,Spam,Ops Lead,0.6,Closed
+T10673,Spam,Ops Lead,1.2,Closed
+T10674,Spam,Ops Lead,3.5,Closed
+T10675,Order/Shipping,Casey Lund,0.5,Closed
+T10676,Large-scale/Custom Order Request,Morgan Reyes,3.0,Closed
+T10677,Pre-sale Support,Ops Lead,5.5,Closed
+T10678,Troubleshooting,Ops Lead,1.1,Closed
+T10679,Spam,Ops Lead,0.2,Closed
+T10680,Spam,Jordan Pike,0.5,Closed
+T10681,Spam,Ops Lead,0.2,Closed
+T10682,Order/Shipping,Avery Stone,1.9,Closed
+T10683,Pre-sale Support,Casey Lund,1.5,Closed
+T10684,Pre-sale Support,Ops Lead,3.2,Closed
+T10685,Spam,Ops Lead,0.5,Closed
+T10686,Pre-sale Support,Morgan Reyes,0.2,Closed
+T10687,Spam,Ops Lead,0.4,Closed
+T10688,Documentation Request,Ops Lead,0.5,Closed
+T10689,Troubleshooting,Jordan Pike,0.7,Closed
+T10690,Spam,Ops Lead,0.5,Closed
+T10691,Large-scale/Custom Order Request,Ops Lead,3.0,Closed
+T10692,Spam,Ops Lead,0.0,Closed
+T10693,Spam,Ops Lead,1.8,Closed
+T10694,Order/Shipping,Ops Lead,0.9,Closed
+T10695,Spam,Avery Stone,0.3,Closed
+T10696,Spam,Ops Lead,0.0,Closed
+T10697,Documentation Request,Morgan Reyes,1.6,Closed
+T10698,Pre-sale Support,Ops Lead,0.2,Closed
+T10699,Pre-sale Support,Ops Lead,0.9,Closed
+T10700,Spam,Ops Lead,1.8,Closed
+T10701,Order/Shipping,Ops Lead,0.9,Closed
+T10702,Large-scale/Custom Order Request,Casey Lund,1.4,Closed
+T10703,Pre-sale Support,Ops Lead,1.8,Closed
+T10704,Order/Shipping,Ops Lead,1.0,Closed
+T10705,Pre-sale Support,Ops Lead,1.5,Closed
+T10706,Pre-sale Support,Ops Lead,1.9,Closed
+T10707,Spam,Jordan Pike,0.2,Closed
+T10708,Spam,Ops Lead,0.8,Closed
+T10709,Accounting,Ops Lead,1.3,Closed
+T10710,Accounting,Ops Lead,0.7,Closed
+T10711,Troubleshooting,Ops Lead,0.7,Closed
+T10712,Documentation Request,Ops Lead,2.1,Closed
+T10713,Spam,Casey Lund,0.7,Closed
+T10714,Large-scale/Custom Order Request,Jordan Pike,2.5,Closed
+T10715,Order/Shipping,Casey Lund,1.2,Closed
+T10716,Pre-sale Support,Ops Lead,0.5,Closed
+T10717,Large-scale/Custom Order Request,Jordan Pike,4.4,Closed
+T10718,Pre-sale Support,Ops Lead,1.6,Closed
+T10719,Spam,Ops Lead,2.0,Closed
+T10720,Spam,Ops Lead,1.2,Closed
+T10721,Pre-sale Support,Ops Lead,0.9,Closed
+T10722,Spam,Ops Lead,2.5,Closed
+T10723,Troubleshooting,Avery Stone,1.5,Closed
+T10724,Troubleshooting,Ops Lead,4.8,Closed
+T10725,Pre-sale Support,Ops Lead,1.7,Closed
+T10726,Spam,Casey Lund,1.0,Closed
+T10727,Spam,Ops Lead,1.0,Closed
+T10728,Pre-sale Support,Ops Lead,0.4,Closed
+T10729,Spam,Ops Lead,0.2,Closed
+T10730,Order/Shipping,Casey Lund,0.3,Closed
+T10731,Spam,Ops Lead,1.8,Closed
+T10732,Order/Shipping,Casey Lund,2.5,Closed
+T10733,Spam,Avery Stone,0.4,Closed
+T10734,Spam,Ops Lead,1.0,Closed
+T10735,Large-scale/Custom Order Request,Ops Lead,1.1,Closed
+T10736,Spam,Casey Lund,0.3,Closed
+T10737,Order/Shipping,Avery Stone,4.6,Closed
+T10738,Large-scale/Custom Order Request,Avery Stone,1.3,Closed
+T10739,Large-scale/Custom Order Request,Ops Lead,1.3,Closed
+T10740,Spam,Ops Lead,0.5,Closed
+T10741,Spam,Ops Lead,4.4,Closed
+T10742,Pre-sale Support,Ops Lead,0.6,Closed
+T10743,Accounting,Avery Stone,1.8,Closed
+T10744,Order/Shipping,Ops Lead,1.4,Closed
+T10745,Spam,Ops Lead,1.1,Closed
+T10746,Spam,Ops Lead,2.3,Closed
+T10747,Spam,Ops Lead,1.0,Closed
+T10748,Pre-sale Support,Ops Lead,0.5,Closed
+T10749,Spam,Avery Stone,0.7,Closed
+T10750,Order/Shipping,Ops Lead,1.9,Closed
+T10751,Spam,Ops Lead,0.8,Closed
+T10752,Troubleshooting,Avery Stone,2.1,Closed
+T10753,Large-scale/Custom Order Request,Ops Lead,2.9,Closed
+T10754,Spam,Avery Stone,0.2,Closed
+T10755,Order/Shipping,Avery Stone,0.8,Closed
+T10756,Large-scale/Custom Order Request,Ops Lead,2.2,Closed
+T10757,Order/Shipping,Ops Lead,3.7,Closed
+T10758,Spam,Ops Lead,0.1,Closed
+T10759,Documentation Request,Ops Lead,1.2,Closed
+T10760,Documentation Request,Ops Lead,3.2,Closed
+T10761,Spam,Ops Lead,0.6,Closed
+T10762,Spam,Ops Lead,0.1,Closed
+T10763,Spam,Ops Lead,1.2,Closed
+T10764,Large-scale/Custom Order Request,Ops Lead,0.9,Closed
+T10765,Spam,Ops Lead,0.3,Closed
+T10766,Spam,Ops Lead,0.3,Closed
+T10767,Spam,Ops Lead,0.0,Closed
+T10768,Spam,Ops Lead,0.1,Closed
+T10769,Pre-sale Support,Ops Lead,3.2,Closed
+T10770,Pre-sale Support,Ops Lead,1.7,Closed
+T10771,Spam,Morgan Reyes,0.8,Closed
+T10772,Documentation Request,Ops Lead,1.1,Closed
+T10773,Spam,Ops Lead,1.6,Closed
+T10774,Pre-sale Support,Morgan Reyes,0.6,Closed
+T10775,Pre-sale Support,Ops Lead,2.9,Closed
+T10776,Documentation Request,Ops Lead,2.9,Closed
+T10777,Large-scale/Custom Order Request,Ops Lead,6.1,Closed
+T10778,Troubleshooting,Morgan Reyes,2.3,Closed
+T10779,Pre-sale Support,Jordan Pike,0.9,Closed
+T10780,Pre-sale Support,Ops Lead,1.8,Closed
+T10781,Troubleshooting,Jordan Pike,3.5,Closed
+T10782,Large-scale/Custom Order Request,Ops Lead,0.3,Closed
+T10783,Order/Shipping,Casey Lund,0.7,Closed
+T10784,Order/Shipping,Casey Lund,0.7,Closed
+T10785,Spam,Morgan Reyes,1.0,Closed
+T10786,Spam,Ops Lead,0.8,Closed
+T10787,Pre-sale Support,Ops Lead,5.2,Closed
+T10788,Spam,Ops Lead,6.6,Closed
+T10789,Pre-sale Support,Jordan Pike,2.1,Closed
+T10790,Pre-sale Support,Ops Lead,1.3,Closed
+T10791,Spam,Ops Lead,0.4,Closed
+T10792,Spam,Ops Lead,0.9,Closed
+T10793,Spam,Ops Lead,0.0,Closed
+T10794,Pre-sale Support,Avery Stone,0.7,Closed
+T10795,Troubleshooting,Avery Stone,1.5,Closed
+T10796,Spam,Morgan Reyes,0.0,Closed
+T10797,Spam,Ops Lead,0.4,Closed
+T10798,Spam,Ops Lead,0.1,Closed
+T10799,Spam,Ops Lead,0.4,Closed
+T10800,Spam,Ops Lead,0.1,Closed
+T10801,Pre-sale Support,Ops Lead,1.6,Closed
+T10802,Documentation Request,Ops Lead,0.5,Closed
+T10803,Spam,Ops Lead,0.0,Closed
+T10804,Order/Shipping,Ops Lead,0.3,Closed
+T10805,Large-scale/Custom Order Request,Ops Lead,2.8,Closed
+T10806,Spam,Jordan Pike,0.1,Closed
+T10807,Documentation Request,Ops Lead,1.1,Closed
+T10808,Spam,Jordan Pike,0.6,Closed
+T10809,Spam,Ops Lead,3.8,Closed
+T10810,Order/Shipping,Ops Lead,2.6,Closed
+T10811,Spam,Ops Lead,0.8,Closed
+T10812,Spam,Ops Lead,1.6,Closed
+T10813,Order/Shipping,Ops Lead,0.2,Closed
+T10814,Spam,Ops Lead,1.6,Closed
+T10815,Accounting,Ops Lead,3.0,Closed
+T10816,Order/Shipping,Avery Stone,3.0,Closed
+T10817,Spam,Ops Lead,1.3,Closed
+T10818,Large-scale/Custom Order Request,Ops Lead,3.0,Closed
+T10819,Spam,Casey Lund,0.0,Closed
+T10820,Spam,Ops Lead,0.5,Closed
+T10821,Spam,Ops Lead,0.6,Closed
+T10822,Order/Shipping,Ops Lead,2.0,Closed
+T10823,Spam,Ops Lead,3.4,Closed
+T10824,Pre-sale Support,Avery Stone,3.1,Closed
+T10825,Pre-sale Support,Ops Lead,2.1,Closed
+T10826,Pre-sale Support,Ops Lead,2.0,Closed
+T10827,Spam,Ops Lead,1.2,Closed
+T10828,Spam,Ops Lead,0.1,Closed
+T10829,Spam,Ops Lead,0.2,Closed
+T10830,Troubleshooting,Ops Lead,0.6,Closed
+T10831,Spam,Ops Lead,1.7,Closed
+T10832,Spam,Ops Lead,0.4,Closed
+T10833,Troubleshooting,Ops Lead,1.9,Closed
+T10834,Pre-sale Support,Casey Lund,2.3,Closed
+T10835,Spam,Morgan Reyes,1.6,Closed
+T10836,Spam,Ops Lead,0.7,Closed
+T10837,Spam,Ops Lead,1.7,Closed
+T10838,Troubleshooting,Ops Lead,0.2,Closed
+T10839,Spam,Ops Lead,1.1,Closed
+T10840,Pre-sale Support,Ops Lead,1.0,Closed
+T10841,Spam,Ops Lead,1.0,Closed
+T10842,Spam,Casey Lund,2.1,Closed
+T10843,Troubleshooting,Ops Lead,4.3,Closed
+T10844,Spam,Ops Lead,2.8,Closed
+T10845,Spam,Ops Lead,2.3,Closed
+T10846,Pre-sale Support,Ops Lead,0.7,Closed
+T10847,Troubleshooting,Ops Lead,1.4,Closed
+T10848,Spam,Ops Lead,0.4,Closed
+T10849,Spam,Morgan Reyes,1.1,Closed
+T10850,Large-scale/Custom Order Request,Casey Lund,0.5,Closed
+T10851,Spam,Ops Lead,0.1,Closed
+T10852,Spam,Ops Lead,0.2,Closed
+T10853,Spam,Jordan Pike,0.2,Closed
+T10854,Large-scale/Custom Order Request,Ops Lead,1.8,Closed
+T10855,Spam,Ops Lead,0.3,Closed
+T10856,Pre-sale Support,Ops Lead,1.2,Closed
+T10857,Spam,Ops Lead,0.3,Closed
+T10858,Spam,Jordan Pike,1.1,Closed
+T10859,Spam,Ops Lead,1.7,Closed
+T10860,Spam,Avery Stone,1.7,Closed
+T10861,Spam,Ops Lead,0.1,Closed
+T10862,Large-scale/Custom Order Request,Ops Lead,1.3,Closed
+T10863,Large-scale/Custom Order Request,Ops Lead,0.6,Closed
+T10864,Pre-sale Support,Casey Lund,1.8,Closed
+T10865,Large-scale/Custom Order Request,Jordan Pike,0.7,Closed
+T10866,Pre-sale Support,Ops Lead,2.6,Closed
+T10867,Spam,Ops Lead,1.4,Closed
+T10868,Pre-sale Support,Ops Lead,2.1,Closed
+T10869,Spam,Ops Lead,3.7,Closed
+T10870,Order/Shipping,Ops Lead,3.0,Closed
+T10871,Order/Shipping,Ops Lead,0.4,Closed
+T10872,Spam,Ops Lead,0.8,Closed
+T10873,Troubleshooting,Ops Lead,1.9,Closed
+T10874,Order/Shipping,Ops Lead,1.8,Closed
+T10875,Spam,Ops Lead,1.4,Closed
+T10876,Troubleshooting,Ops Lead,0.4,Closed
+T10877,Spam,Ops Lead,0.6,Closed
+T10878,Spam,Avery Stone,0.4,Closed
+T10879,Troubleshooting,Ops Lead,0.4,Closed
+T10880,Large-scale/Custom Order Request,Jordan Pike,0.7,Closed
+T10881,Accounting,Ops Lead,1.4,Closed
+T10882,Spam,Ops Lead,1.5,Closed
+T10883,Spam,Ops Lead,0.3,Closed
+T10884,Large-scale/Custom Order Request,Ops Lead,1.4,Closed
+T10885,Pre-sale Support,Morgan Reyes,0.9,Closed
+T10886,Accounting,Ops Lead,2.0,Closed
+T10887,Spam,Ops Lead,1.7,Closed
+T10888,Order/Shipping,Ops Lead,1.8,Closed
+T10889,Pre-sale Support,Ops Lead,0.4,Closed
+T10890,Troubleshooting,Morgan Reyes,0.7,Closed
+T10891,Spam,Morgan Reyes,1.4,Closed
+T10892,Spam,Ops Lead,0.3,Closed
+T10893,Troubleshooting,Ops Lead,1.2,Closed
+T10894,Order/Shipping,Ops Lead,2.6,Closed
+T10895,Spam,Ops Lead,1.0,Closed
+T10896,Order/Shipping,Ops Lead,1.4,Closed
+T10897,Documentation Request,Ops Lead,2.2,Closed
+T10898,Spam,Ops Lead,0.3,Closed
+T10899,Spam,Avery Stone,1.3,Closed
+T10900,Documentation Request,Ops Lead,0.4,Closed
+T10901,Spam,Avery Stone,0.1,Closed
+T10902,Documentation Request,Ops Lead,2.3,Closed
+T10903,Pre-sale Support,Ops Lead,0.6,Closed
+T10904,Large-scale/Custom Order Request,Morgan Reyes,0.4,Closed
+T10905,Order/Shipping,Jordan Pike,1.9,Closed
+T10906,Spam,Morgan Reyes,1.7,Closed
+T10907,Spam,Ops Lead,0.2,Closed
+T10908,Spam,Avery Stone,0.2,Closed
+T10909,Large-scale/Custom Order Request,Ops Lead,0.8,Closed
+T10910,Spam,Casey Lund,0.1,Closed
+T10911,Spam,Ops Lead,0.1,Closed
+T10912,Spam,Ops Lead,0.9,Closed
+T10913,Spam,Ops Lead,0.7,Closed
+T10914,Order/Shipping,Ops Lead,1.2,Closed
+T10915,Order/Shipping,Ops Lead,1.8,Closed
+T10916,Pre-sale Support,Ops Lead,3.2,Closed
+T10917,Documentation Request,Ops Lead,5.2,Closed
+T10918,Spam,Ops Lead,0.4,Closed
+T10919,Spam,Jordan Pike,1.7,Closed
+T10920,Pre-sale Support,Ops Lead,2.8,Closed
+T10921,Accounting,Ops Lead,3.0,Closed
+T10922,Spam,Ops Lead,3.3,Closed
+T10923,Spam,Ops Lead,1.4,Closed
+T10924,Spam,Ops Lead,2.3,Closed
+T10925,Documentation Request,Ops Lead,0.2,Closed
+T10926,Spam,Morgan Reyes,0.2,Closed
+T10927,Spam,Ops Lead,0.3,Closed
+T10928,Spam,Ops Lead,0.3,Closed
+T10929,Pre-sale Support,Ops Lead,1.0,Closed
+T10930,Spam,Ops Lead,0.8,Closed
+T10931,Spam,Ops Lead,0.6,Closed
+T10932,Pre-sale Support,Ops Lead,1.5,Closed
+T10933,Order/Shipping,Ops Lead,2.6,Closed
+T10934,Troubleshooting,Morgan Reyes,0.7,Closed
+T10935,Pre-sale Support,Ops Lead,0.5,Closed
+T10936,Troubleshooting,Ops Lead,2.4,Closed
+T10937,Large-scale/Custom Order Request,Ops Lead,2.3,Closed
+T10938,Spam,Ops Lead,1.6,Closed
+T10939,Spam,Casey Lund,0.1,Closed
+T10940,Spam,Ops Lead,0.7,Closed
+T10941,Accounting,Morgan Reyes,3.9,Closed
+T10942,Pre-sale Support,Ops Lead,2.5,Closed
+T10943,Accounting,Ops Lead,1.2,Closed
+T10944,Order/Shipping,Ops Lead,3.2,Closed
+T10945,Order/Shipping,Casey Lund,2.3,Closed
+T10946,Spam,Ops Lead,1.5,Closed
+T10947,Pre-sale Support,Ops Lead,3.3,Closed
+T10948,Order/Shipping,Ops Lead,1.1,Closed
+T10949,Accounting,Avery Stone,1.8,Closed
+T10950,Spam,Ops Lead,0.3,Closed
+T10951,Documentation Request,Jordan Pike,4.4,Closed
+T10952,Spam,Ops Lead,0.2,Closed
+T10953,Documentation Request,Ops Lead,4.7,Closed
+T10954,Documentation Request,Casey Lund,0.2,Closed
+T10955,Troubleshooting,Ops Lead,0.6,Closed
+T10956,Spam,Ops Lead,3.2,Closed
+T10957,Spam,Avery Stone,0.0,Closed
+T10958,Spam,Ops Lead,1.0,Closed
+T10959,Large-scale/Custom Order Request,Jordan Pike,1.2,Closed
+T10960,Accounting,Casey Lund,1.0,Closed
+T10961,Large-scale/Custom Order Request,Avery Stone,0.9,Closed
+T10962,Order/Shipping,Ops Lead,2.2,Closed
+T10963,Spam,Ops Lead,1.3,Closed
+T10964,Spam,Morgan Reyes,4.0,Closed
+T10965,Spam,Morgan Reyes,1.4,Closed
+T10966,Order/Shipping,Ops Lead,2.6,Closed
+T10967,Spam,Ops Lead,0.8,Closed
+T10968,Pre-sale Support,Casey Lund,0.8,Closed
+T10969,Spam,Ops Lead,0.2,Closed
+T10970,Spam,Ops Lead,1.1,Closed
+T10971,Large-scale/Custom Order Request,Ops Lead,2.8,Closed
+T10972,Spam,Ops Lead,2.0,Closed
+T10973,Spam,Jordan Pike,3.6,Closed
+T10974,Accounting,Ops Lead,1.8,Closed
+T10975,Spam,Casey Lund,1.8,Closed
+T10976,Large-scale/Custom Order Request,Ops Lead,1.1,Closed
+T10977,Spam,Ops Lead,1.9,Closed
+T10978,Spam,Ops Lead,1.4,Closed
+T10979,Pre-sale Support,Morgan Reyes,0.8,Closed
+T10980,Spam,Jordan Pike,0.3,Closed
+T10981,Spam,Jordan Pike,3.7,Closed
+T10982,Spam,Ops Lead,0.1,Closed
+T10983,Documentation Request,Avery Stone,2.2,Closed
+T10984,Spam,Avery Stone,0.4,Closed
+T10985,Order/Shipping,Ops Lead,1.1,Closed
+T10986,Large-scale/Custom Order Request,Ops Lead,7.6,Closed
+T10987,Spam,Ops Lead,0.5,Closed
+T10988,Spam,Jordan Pike,0.2,Closed
+T10989,Troubleshooting,Ops Lead,0.6,Closed
+T10990,Pre-sale Support,Ops Lead,1.3,Closed
+T10991,Spam,Avery Stone,1.5,Closed
+T10992,Pre-sale Support,Ops Lead,0.6,Closed
+T10993,Pre-sale Support,Ops Lead,2.5,Closed
+T10994,Troubleshooting,Ops Lead,2.4,Closed
+T10995,Order/Shipping,Ops Lead,1.7,Closed
+T10996,Spam,Ops Lead,1.7,Closed
+T10997,Spam,Ops Lead,0.9,Closed
+T10998,Spam,Ops Lead,4.0,Closed
+T10999,Accounting,Casey Lund,0.6,Closed

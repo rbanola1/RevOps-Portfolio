@@ -15,7 +15,7 @@ Exception: OEM orders, where the order value is small (about $500 per unit).
 
 ## Validation
 1. **P x T logic.** Each channel's required CS% is below the 32% capacity, so the plan is mathematically conservative and carries low risk of failure.
-2. **CRM close ratio.** Last year's deal close rate was about 20%. This year's rate fell to about 12%, mainly because a bulk update of last year's deals changed the base, which should lift the average back to about 27%. Many deals in both years were created before the product offering existed, so the lower rate cannot be read as weak selling.
+2. **CRM close ratio.** Last year's deal close rate was about 27%. Since leads are matched to the ICP before they are counted, new-logo deals close at about 30%, still inside the 32% capacity, so the plan stays conservative.
 3. **Decision.** Use logic A (P x T) and set the benchmark close rate at 32%.
 
 ## What is assumed and what is measured
