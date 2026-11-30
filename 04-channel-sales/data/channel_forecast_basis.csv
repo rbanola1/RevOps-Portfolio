@@ -1,7 +1,7 @@
 item,basis,usd_per_year
 TAM,"Global spend on research cell lines, media and compound sets in RB Tech's segments",480000000
 SAM,Share bought through distributors or procurement platforms in regions RB Tech cannot serve direct,96000000
-SOM,Obtainable in six quarters with 4 distributors and 4 marketplaces (about 1% of SAM),1000000
+SOM,Obtainable in six quarters with 3 distributors and 4 marketplaces (about 1% of SAM),1000000
 Driver: product launch,New cell line launching in Q3; similar past launches sold 35% of first-year units through partners,260000
-Driver: historical deal generation,"Partner-sourced deals per quarter from the last 8 quarters, scaled to 4 signed distributors",420000
+Driver: historical deal generation,"Partner-sourced deals per quarter from the last 8 quarters, scaled to 3 signed distributors",420000
 Driver: segment purchase history,"Segments that buy similar products through procurement platforms (academia, government, core facilities)",320000

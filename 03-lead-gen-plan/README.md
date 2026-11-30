@@ -53,7 +53,7 @@ Lowest cost per win: small-product OEM, webinars, distributors and inbound. High
 ## What the plan teaches
 - **Plan on ICP-matched leads, not raw volume.** Because MQL is defined from fit and intent ([see the lead scoring redesign](https://github.com/rbanola1/GTM-Strategy)), about half of MQLs become SQLs and the plan needs a few thousand qualified leads, not tens of thousands of contacts.
 - **Capacity checks keep targets honest.** If a channel needs a close rate above what the team can do, the plan is fiction until the inputs change.
-- **Plan versus actual shows which channels drive the result.** In the synthetic run every channel is at or above plan by month 9, led by distributors (4 signed in 7 months, ahead of the second-half ramp the plan assumed).
+- **Plan versus actual shows which channels drive the result.** In the synthetic run every channel is at or above plan by month 9, led by distributors (the first partners in Japan and Europe signed earlier than the second-half ramp the plan assumed; 3 signed within 12 months).
 - **Reorders matter.** Almost half of catalogue orders come from existing customers, so retention and reorder reminders are part of the lead plan.
 
 ## Documents and diagrams

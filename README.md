@@ -14,7 +14,7 @@ By [Rishabh Banola](https://github.com/rbanola1) · see the [profile](https://gi
 | CRM pipelines | Three separate pipelines: catalogue products, custom projects and free samples |
 | Lead funnel (per year) | About 12,000 new ICP-matched leads, 4,800 MQLs (40%), 2,400 SQLs (50%), 1,700 new-logo opportunities (70%) and about 400 new customers |
 | Deals and orders | About 2,600 deals a year (new-logo plus repeat), about 1,100 orders including samples |
-| Channel | 4 distributors signed in 7 months and 4 B2B marketplaces live; channel share forecast 2% to 21% of revenue in six quarters |
+| Channel | 3 distributors signed within 12 months (Japan and Europe) and 4 B2B marketplaces live from one master product sheet; channel share forecast 2% to 21% of revenue in six quarters |
 | Team and data | 4 reps, about 60,000 CRM contacts (32,000 at lead stage), about 2,400 support tickets a year |
 
 All data is synthetic, and every project uses these same figures.

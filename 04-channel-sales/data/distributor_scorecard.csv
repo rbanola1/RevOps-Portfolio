@@ -1,8 +1,8 @@
 distributor,territory,region,cold_chain_capable,own_warehouse,reach_1_5,portfolio_fit_1_5,financial_health_1_5,competitor_overlap,exclusive_to_competitor,score,tier,status,months_to_sign
-Dorvik Research Supply,Canada,Americas,True,True,2,5,5,False,False,91.0,Tier 1,Signed,2.0
-Halcyon Biolabs,Korea,Asia,True,True,5,3,4,False,False,86.0,Tier 1,Signed,4.0
-Quillon Lab Direct,UK/IE,EU,True,True,1,4,5,False,False,83.0,Tier 1,Signed,5.0
-Quillon Scientific,Taiwan,Asia,True,True,4,3,4,False,False,83.0,Tier 1,Signed,7.0
+Dorvik Research Supply,Japan,Asia,True,True,2,5,5,False,False,91.0,Tier 1,Signed,4.0
+Halcyon Biolabs,Germany,EU,True,True,5,3,4,False,False,86.0,Tier 1,Signed,8.0
+Quillon Lab Direct,Benelux,EU,True,True,1,4,5,False,False,83.0,Tier 1,Signed,12.0
+Quillon Scientific,Taiwan,Asia,True,True,4,3,4,False,False,83.0,Tier 1,Agreement Review,
 Ivermoor Life Science Supply,Italy,EU,True,True,2,4,4,False,False,82.0,Tier 1,Agreement Review,
 Brenmar Biolabs,Singapore,Asia,True,True,5,3,3,False,False,82.0,Tier 1,Agreement Review,
 Garrow Scientific,France,EU,True,True,4,4,2,False,False,80.0,Tier 1,Agreement Review,

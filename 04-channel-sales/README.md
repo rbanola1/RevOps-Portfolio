@@ -7,7 +7,7 @@
 ## At a glance
 ```mermaid
 flowchart LR
-    A["Distributors and marketplaces handled ad hoc"] --> B["Scorecard, product master and verified listings"] --> C["4 distributors in 7 months, 4 marketplaces live, channel share forecast 2% to 21%"]
+    A["Distributors and marketplaces handled ad hoc"] --> B["Scorecard, product master and verified listings"] --> C["3 distributors in 12 months (Japan and Europe), 4 marketplaces live, channel share forecast 2% to 21%"]
     classDef p fill:#EEF0F3,stroke:#9AA5B1,color:#222
     classDef b fill:#DCE8F7,stroke:#2B5C9E,color:#222
     classDef r fill:#CFE9E3,stroke:#2A9D8F,color:#222
@@ -21,7 +21,7 @@ flowchart LR
 - **Situation:** Revenue was almost all direct, while international and procurement-platform buyers were hard to serve.
 - **Task:** Build a second route to market so about a fifth of revenue flows through partners.
 - **Action:** Scored 40 distributor candidates, ran tier-first outreach, built one product master that feeds four marketplace formats, verified every listing before go-live, and forecast channel share from TAM/SAM/SOM, the upcoming product launch, historical deal generation and segment purchase history.
-- **Result:** 4 distributors signed in 7 months (3 more in agreement review); 4 B2B marketplaces live with 36 products listed consistently; channel share forecast to grow from 2% to 21% of revenue in six quarters.
+- **Result:** 3 distributors signed within 12 months, in Japan and Europe (4 more in agreement review); 4 B2B marketplaces live from one master product sheet with 36 products listed consistently, which raised the company's visibility with procurement buyers; channel share forecast to grow from 2% to 21% of revenue in six quarters.
 
 ## The problem
 Revenue came almost entirely from direct sales. International customers were hard to serve (cold-chain shipping and import rules), and university and government buyers increasingly purchase through procurement platforms instead of buying from individual suppliers. The goal was to build a second route to market so that about a fifth of revenue flows through channel partners within roughly six quarters.
@@ -47,7 +47,7 @@ Revenue came almost entirely from direct sales. International customers were har
 | Metric | Value |
 |---|---|
 | Distributor candidates scored | 40 (10 Tier 1, 13 Tier 2, 17 Tier 3) |
-| Pipeline | 37 contacted: **4 signed in 7 months**, 3 in agreement review, 8 in discussion, 22 awaiting reply; 3 not pursued (competitor-exclusive) |
+| Pipeline | 37 contacted: **3 signed within 12 months** (Japan, Germany, Benelux), 4 in agreement review, 8 in discussion, 22 awaiting reply; 3 not pursued (competitor-exclusive) |
 | Product master | 36 SKUs fed to 4 live platforms (LabBazaar, ProcureLink, GovLab Supply, AssayExchange) |
 | Listing verification | Every listing on every marketplace is checked against the product master before go-live, so SKU, price, pack size, classification code and lead time match on every platform |
 | Channel share forecast | 2% to 21% of revenue over six quarters (60% distributors, 40% marketplaces) |
@@ -59,9 +59,9 @@ The channel share is a forecast, built bottom-up and checked top-down ([data/cha
 |---|---|---|
 | TAM | Global spend on research cell lines, media and compound sets in RB Tech's segments | $480M |
 | SAM | The part bought through distributors or procurement platforms, in regions RB Tech cannot serve direct | $96M |
-| SOM | Obtainable in six quarters with 4 distributors and 4 marketplaces (about 1% of SAM) | about $1.0M |
+| SOM | Obtainable in six quarters with 3 distributors and 4 marketplaces (about 1% of SAM) | about $1.0M |
 | Upcoming product launch | A new cell line launches in Q3; similar past launches sold about 35% of first-year units through partners | about $260K |
-| Historical deal generation | Partner-sourced deals per quarter over the last eight quarters, scaled to four signed distributors | about $420K |
+| Historical deal generation | Partner-sourced deals per quarter over the last eight quarters, scaled to three signed distributors | about $420K |
 | Segment purchase history | Academia, government and core facilities already buy similar products through procurement platforms | about $320K |
 
 The three drivers add up to about $1.0M a year, which matches the SOM. At that run-rate the channel carries about 21% of quarterly revenue by the sixth quarter.
