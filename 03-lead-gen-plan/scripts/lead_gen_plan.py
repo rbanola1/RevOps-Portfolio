@@ -78,7 +78,7 @@ MONTH = 9
 seasonal = MONTH / 12
 act = plan[["channel", "revenue_target", "wins"]].copy()
 perf = rng.normal(1.10, 0.08, len(act)).clip(0.88, 1.30)                     # ICP-targeted leads convert ahead of plan
-perf[act.channel == "Distributor channel"] = 1.35                           # first distributors (Japan, Europe) signed ahead of the H2 ramp; 3 within 12 months
+perf[act.channel == "Distributor channel"] = 1.35                           # first distributors signed ahead of the H2 ramp; 3 across APAC, Europe and the Americas within 12 months
 act["actual_revenue"] = (act.revenue_target * seasonal * perf).round(-2)
 act["plan_to_date"] = (act.revenue_target * seasonal).round(-2)
 act["variance"] = act.actual_revenue - act.plan_to_date

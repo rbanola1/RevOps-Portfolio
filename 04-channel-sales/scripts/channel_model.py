@@ -55,11 +55,11 @@ d = d.sort_values("score", ascending=False).reset_index(drop=True)
 
 STAGES = ["Outreach Sent", "In Discussion", "Agreement Review", "Signed"]
 # Tier-first outreach over twelve months: the best-scored partners move furthest.
-# Result: 3 distributors signed within 12 months (Japan and Europe), 4 in agreement review, 8 in discussion.
+# Result: 3 distributors across APAC, Europe and the Americas within 12 months, 4 in agreement review, 8 in discussion.
 d["status"] = "Outreach Sent"
 ok = d.index[~d.exclusive_to_competitor]
 d.loc[ok[:3], "status"] = "Signed"
-d.loc[ok[:3], "territory"] = ["Japan", "Germany", "Benelux"]
+d.loc[ok[:3], "territory"] = ["Japan", "Germany", "Canada"]
 d["region"] = d.territory.map(REGIONS)
 d.loc[ok[3:7], "status"] = "Agreement Review"
 d.loc[ok[7:15], "status"] = "In Discussion"

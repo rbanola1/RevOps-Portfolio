@@ -48,7 +48,7 @@ Scale: a company with a revenue plan of $3.8M for the year, made up of catalogue
 | Full-year revenue | $3.80M | $3.90M forecast (+2.5%) |
 | Full-year operating profit | +$176K | +$213K forecast |
 
-**In plain words:** the company planned to sell $3.8M this year. Nine months in, it is ahead of plan, and the forecast says the year will finish around $3.9M with more profit than budgeted. The model shows why: ICP-targeted leads convert slightly better than planned, and the distributor channel (partners in Japan and Europe, 3 signed within 12 months) started contributing earlier than the midyear ramp the budget assumed.
+**In plain words:** the company planned to sell $3.8M this year. Nine months in, it is ahead of plan, and the forecast says the year will finish around $3.9M with more profit than budgeted. The model shows why: ICP-targeted leads convert slightly better than planned, and the distributor channel (3 distributors across APAC, Europe and the Americas within 12 months) started contributing earlier than the midyear ramp the budget assumed.
 **Won to invoiced:** invoices differ from CRM closed-won because shipping and tax are billed but not in deal amounts, partly offset by orders won but not yet shipped; the bridge in the chart reconciles the two ($2.61M closed-won to $2.71M invoiced), so sales and finance quote one number.
 **Scenarios:** even if the pipeline converts 15% worse, the year still lands at about $3.70M with an operating profit of about $102K; if it converts 10% better, revenue reaches about $4.02M. A 10% hiring increase costs about $54K of profit.
 
