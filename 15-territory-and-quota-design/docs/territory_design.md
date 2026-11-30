@@ -13,14 +13,14 @@
 Four territories with potential between $3.317M and $3.322M each; account counts range from 626 to 977 because dense hubs hold higher-value accounts.
 
 ## International routing rules
-| Country group | Default route | Exception |
+| Region group | Default route | Exception |
 |---|---|---|
-| Canada | Nearest rep by province group | None |
-| United Kingdom and Ireland | Distributor | Large account: direct rep, distributor informed |
-| Germany, France, Benelux | Distributor | Same |
-| Nordics and Switzerland | Distributor | Same |
-| Japan and Korea | Distributor | Same |
-| China, Singapore, Australia | Distributor | Same |
+| Americas (outside US) | Nearest rep | None |
+| Europe: British Isles | Distributor | Large account: direct rep, distributor informed |
+| Europe: Western | Distributor | Same |
+| Europe: Northern and Alpine | Distributor | Same |
+| APAC: North Asia | Distributor | Same |
+| APAC: East and Southeast Asia, Oceania | Distributor | Same |
 | Rest of world | Inside-sales queue, quotes only | Move to a distributor when one is signed |
 
 ### How an AI assistant was used

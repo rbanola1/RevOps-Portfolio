@@ -47,7 +47,7 @@ Revenue came almost entirely from direct sales. International customers were har
 | Metric | Value |
 |---|---|
 | Distributor candidates scored | 40 (10 Tier 1, 13 Tier 2, 17 Tier 3) |
-| Pipeline | 37 contacted: **3 signed within 12 months** (APAC: Japan; Europe: Germany; Americas: Canada), 4 in agreement review, 8 in discussion, 22 awaiting reply; 3 not pursued (competitor-exclusive) |
+| Pipeline | 37 contacted: **3 signed within 12 months** (one each in APAC, Europe and the Americas), 4 in agreement review, 8 in discussion, 22 awaiting reply; 3 not pursued (competitor-exclusive) |
 | Product master | 36 SKUs fed to 4 live platforms (LabBazaar, ProcureLink, GovLab Supply, AssayExchange) |
 | Listing verification | Every listing on every marketplace is checked against the product master before go-live, so SKU, price, pack size, classification code and lead time match on every platform |
 | Channel share forecast | 2% to 21% of revenue over six quarters (60% distributors, 40% marketplaces) |

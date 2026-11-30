@@ -45,7 +45,7 @@ TITLES = ["Postdoctoral Fellow", "Professor", "Research Scientist", "Graduate St
           "Director of R&D", "VP Research", "Procurement Specialist", "Clinical Researcher",
           "CGT Process Scientist", "CRO Project Lead", "Core Facility Manager", "Marketing Manager",
           "Consultant", "Unknown"]
-REGIONS = {"US": .60, "EU/UK/CH": .22, "Canada": .06, "Asia": .09, "Other": .03}
+REGIONS = {"US": .60, "Europe": .22, "Americas (other)": .06, "APAC": .09, "Other": .03}
 
 df = pd.DataFrame({
     "contact_id": [f"C{300000 + i}" for i in range(N)],
@@ -97,7 +97,7 @@ demote = (df.marketing_contact & (df.last_open_days >= 365) & (~df.ever_clicked)
 promote = (~df.marketing_contact & ((df.sales_reply_days <= 90) | (df.sales_click_days <= 90)
                                     | (df.engagement_score >= 30)))
 df["action"] = np.select([demote, promote], ["Demote to non-marketing", "Promote to marketing"], "Keep")
-df["consent_check_needed"] = promote & (df.region == "EU/UK/CH")
+df["consent_check_needed"] = promote & (df.region == "Europe")
 df["marketing_contact_after"] = (df.marketing_contact & ~demote) | (promote & ~df.consent_check_needed)
 mk_after = int(df.marketing_contact_after.sum())
 

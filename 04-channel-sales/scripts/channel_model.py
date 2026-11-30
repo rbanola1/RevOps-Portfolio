@@ -29,15 +29,12 @@ FIRST = ["Alder", "Brenmar", "Calden", "Dorvik", "Elmstead", "Fenwick", "Garrow"
          "Jandell", "Kestrel", "Lindqvist", "Marlow", "Norvane", "Oakridge", "Pelham", "Quillon", "Rowan",
          "Sterling", "Tavistock"]
 SECOND = ["Scientific", "Biolabs", "Life Science Supply", "Bio Partners", "Lab Direct", "Research Supply"]
-REGIONS = {"Germany": "EU", "France": "EU", "Italy": "EU", "Spain": "EU", "Benelux": "EU", "Nordics": "EU",
-           "UK/IE": "EU", "Switzerland": "EU", "Japan": "Asia", "Korea": "Asia", "Singapore": "Asia",
-           "Taiwan": "Asia", "Canada": "Americas"}
+TERRITORIES = ["Europe"] * 8 + ["APAC"] * 4 + ["Americas"]   # weighted by candidate supply
 N_D = 40
 d = pd.DataFrame({
     "distributor": [f"{FIRST[i % 20]} {SECOND[i % 6]}" for i in range(N_D)],
-    "territory": rng.choice(list(REGIONS), N_D),
+    "region": rng.choice(TERRITORIES, N_D),
 })
-d["region"] = d.territory.map(REGIONS)
 d["cold_chain_capable"] = rng.random(N_D) < 0.55          # can handle cryo shipping and import
 d["own_warehouse"] = rng.random(N_D) < 0.7
 d["reach_1_5"] = rng.integers(1, 6, N_D)
@@ -59,8 +56,7 @@ STAGES = ["Outreach Sent", "In Discussion", "Agreement Review", "Signed"]
 d["status"] = "Outreach Sent"
 ok = d.index[~d.exclusive_to_competitor]
 d.loc[ok[:3], "status"] = "Signed"
-d.loc[ok[:3], "territory"] = ["Japan", "Germany", "Canada"]
-d["region"] = d.territory.map(REGIONS)
+d.loc[ok[:3], "region"] = ["APAC", "Europe", "Americas"]
 d.loc[ok[3:7], "status"] = "Agreement Review"
 d.loc[ok[7:15], "status"] = "In Discussion"
 d.loc[(d.exclusive_to_competitor), "status"] = "Not pursued"

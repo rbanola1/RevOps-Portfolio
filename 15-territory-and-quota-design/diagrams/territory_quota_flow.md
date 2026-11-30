@@ -5,7 +5,7 @@ flowchart LR
     A[Target accounts with potential] --> B[Cut territories by balanced potential]
     L[International leads] --> M[AI-assisted country grouping and ranking]
     M --> N{Route}
-    N -->|Canada| B
+    N -->|Americas outside US| B
     N -->|Europe, Asia-Pacific| P[Distributor]
     N -->|Large account| Q[Direct rep, distributor informed]
     N -->|Rest of world| R[Inside-sales queue]

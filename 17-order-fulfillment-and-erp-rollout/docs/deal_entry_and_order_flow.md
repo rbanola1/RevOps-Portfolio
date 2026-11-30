@@ -44,7 +44,7 @@ A new product launched on the website flows one way into the product data hub an
 ## Sample orders (non-revenue pipeline)
 - Trigger for the non-animal-model samples: the signed sample form; for general free samples: written client confirmation. Create the deal if none exists and tell the team in chat first so nobody duplicates it.
 - Deal setup: Free samples pipeline, free sample property set to the sample type, correct product and quantity, project title and institution or assay details in the description, contact and company associated.
-- Limits: inside the US one sample ships with shipping waived; outside the US and Canada, quantity and shipping cost need executive approval; the standard cap is two vials or one kit, and anything above needs approval.
+- Limits: inside the US one sample ships with shipping waived; outside North America, quantity and shipping cost need executive approval; the standard cap is two vials or one kit, and anything above needs approval.
 - After closing, the rep collects shipping and billing details and a delivery phone number directly from the client; commercial operations creates the order and sends the confirmation with sample terms; operations ships; finance invoices after shipment (a quotation is optional unless the client asks).
 
 ## When to mark a deal closed lost

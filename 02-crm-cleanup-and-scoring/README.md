@@ -32,7 +32,7 @@ Four connected pieces, each with written rules so the work is repeatable and exp
 | Piece | What it does |
 |---|---|
 | **Marketing-tier audit and cleanup** | Finds contacts that cost money but never engage and moves them to non-marketing, without deleting anything |
-| **Promotion list** | Finds non-marketing contacts who engaged with sales email and promotes them, holding EU/UK/CH contacts for a consent check |
+| **Promotion list** | Finds non-marketing contacts who engaged with sales email and promotes them, holding European contacts for a consent check |
 | **Segment field** | Replaces a messy industry picklist with one clean Segment field using 10 market segments, filled from a mapping table and then job-title rules |
 | **Engagement score with decay** | The starting point: scores replies, sales clicks and opens, decaying 20% per quarter so old activity stops counting. Its limits, and the replacement that adds fit and intent, are covered in [GTM-Strategy 02](https://github.com/rbanola1/GTM-Strategy/tree/main/02-lead-scoring-redesign) |
 
@@ -41,7 +41,7 @@ Four connected pieces, each with written rules so the work is repeatable and exp
 |---|---|---|
 | Marketing-contact tier (limit 50,000) | 47,190 (94%) | 28,913 (58%) |
 | Contacts demoted to non-marketing | | 18,337 |
-| Engaged contacts promoted | | 60 (plus 21 held for EU/UK/CH consent check) |
+| Engaged contacts promoted | | 60 (plus 21 held for European consent check) |
 | Duplicates merged | | 77 |
 | Contacts with a usable industry or segment | 55% | 88% |
 | Distinct industry values | 18 | 10 segments |

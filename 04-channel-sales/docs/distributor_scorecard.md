@@ -21,7 +21,7 @@ Score is set to zero if the distributor is the **exclusive** agent for a competi
 | Tier 3 | below 55 | Hold, or serve through marketplaces |
 
 ## Rules
-- Target regions: Europe and wealthy Asian markets; Canada selectively.
+- Target regions: Europe and APAC first; the Americas outside the US selectively.
 - One distributor per territory at first; do not contact a second until the first agreement concludes.
 - Treat a group that owns several distributors as one conversation.
 - One decision-maker plus at most one escalation contact per distributor; verify emails before sending.

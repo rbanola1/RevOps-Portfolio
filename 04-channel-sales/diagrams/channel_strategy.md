@@ -19,7 +19,7 @@ flowchart LR
 ```mermaid
 flowchart TD
     A[New customer demand] --> B{Where is the buyer}
-    B -->|US or Canada| C{How do they buy}
+    B -->|North America| C{How do they buy}
     B -->|Europe or Asia| DI[Local distributor]
     C -->|direct order| D[Direct]
     C -->|through procurement platform| M[Marketplace listing]

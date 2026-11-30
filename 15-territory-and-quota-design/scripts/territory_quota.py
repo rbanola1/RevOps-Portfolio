@@ -111,9 +111,9 @@ att_tbl = pd.DataFrame({k: dict(median_attainment=np.median(v), share_of_reps_at
 att_tbl.to_csv(DATA / "attainment_simulation.csv")
 print(cmp_.to_string(index=False)); print(terr[["accounts", "customers", "potential"]]); print(q.round(0)); print(att_tbl)
 
-# ---------- international leads: route by country group, not by rep geography ----------
-INTL = {"Canada": (110, "Rep 1 or Rep 4 by province group", 1.0), "United Kingdom and Ireland": (90, "Distributor", 1.0), "Germany, France, Benelux": (140, "Distributor", 1.1),
-        "Nordics and Switzerland": (60, "Distributor", 1.3), "Japan and Korea": (80, "Distributor", 1.2), "China, Singapore, Australia": (90, "Distributor", .9),
+# ---------- international leads: route by region group, not by rep geography ----------
+INTL = {"Americas (outside US)": (110, "Rep 1 or Rep 4 by nearest region", 1.0), "Europe: British Isles": (90, "Distributor", 1.0), "Europe: Western": (140, "Distributor", 1.1),
+        "Europe: Northern and Alpine": (60, "Distributor", 1.3), "APAC: North Asia": (80, "Distributor", 1.2), "APAC: East and Southeast Asia, Oceania": (90, "Distributor", .9),
         "Rest of world": (50, "Inside sales queue, quote only", .5)}
 irows = []
 for c, (n, route, mult) in INTL.items():

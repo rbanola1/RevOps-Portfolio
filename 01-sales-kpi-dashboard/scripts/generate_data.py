@@ -34,7 +34,7 @@ CUSTOMERS = [f"{a} {b}" for a in ["Northbridge", "Lakeshore", "Summit", "Harbor"
                                   "Evergreen", "Bluestone", "Meridian", "Granite", "Willow", "Atlas"]
              for b in ["University", "Institute", "Biologics", "Therapeutics", "Research Labs"]]
 SEGMENTS = ["Academia", "Biotech", "Pharma", "CRO", "Hospital", "Government", "Core Facility"]
-REGIONS = {"United States": 0.78, "Canada": 0.08, "Europe": 0.10, "Asia": 0.04}
+REGIONS = {"United States": 0.78, "Americas (other)": 0.08, "Europe": 0.10, "APAC": 0.04}
 STAGES = [("Discovery and Scoping", 0.15), ("Proposal/Quote Sent", 0.30),
           ("Verbal Commit", 0.60), ("Closed Won", 1.00), ("Closed Lost", 0.0)]
 FORECAST = {"Discovery and Scoping": "PIPELINE", "Proposal/Quote Sent": "BEST_CASE",
