@@ -33,6 +33,8 @@ A service desk on the CRM's service hub, covering every channel, with rules, SLA
 |---|---|---|
 | **Ticket intake** | Email, website form, phone calls and manual entry all create a ticket in one support pipeline | [docs/ticketing_setup.md](docs/ticketing_setup.md) |
 | **Categories and owners** | Each inquiry type has a team inbox, an owner team, a tag and an alert | [docs/ticketing_setup.md](docs/ticketing_setup.md) |
+| **Live Contact Us form workflow** | Form submission, 1-minute wait, branch on inquiry category, ticket with a named owner, customer follow-up email and internal alert; Careers and Investors get an email only | [diagrams/contact_form_workflow.md](diagrams/contact_form_workflow.md) · [diagrams/category_owner_routing.md](diagrams/category_owner_routing.md) |
+| **AI spam agent (design extension)** | Removes spam before the team sees it: about 48% fewer tickets on the synthetic run | [diagrams/ai_spam_filter.md](diagrams/ai_spam_filter.md) |
 | **Workflow automations** | Eleven automations as built: ticket received email with loop guards, reply-once reset, customer service and tech support round robins, spam auto-close, HR routing, status workflows, closed-ticket survey, Friday triage report, deal inactivity email, lifecycle workflows, plus the email-loop incident and its guardrails | [docs/service_hub_workflows.md](docs/service_hub_workflows.md) · [docs/ticket_fields_and_phone_details.md](docs/ticket_fields_and_phone_details.md) |
 | **Statuses and SLAs** | Statuses change automatically as the conversation moves; reply within 24 hours, close within 72 | [docs/ticketing_setup.md](docs/ticketing_setup.md) |
 | **Refund and replacement process** | Investigate first, replace before refunding, management approval, tickets attached to the existing deal | [docs/refund_replacement_process.md](docs/refund_replacement_process.md) |
@@ -65,7 +67,7 @@ The numbers are simulated; the setup and rules reflect how a support desk like t
 8. **Phone routing by menu, ownership by answer.** Calls are assigned to whoever answers, and unassigned calls are reviewed daily.
 
 ## Diagrams
-- [diagrams/ticket_intake.md](diagrams/ticket_intake.md) · [diagrams/ivr_tree.md](diagrams/ivr_tree.md) · [diagrams/refund_flow.md](diagrams/refund_flow.md) · [diagrams/loop_guardrails.md](diagrams/loop_guardrails.md)
+- [diagrams/contact_form_workflow.md](diagrams/contact_form_workflow.md) · [diagrams/category_owner_routing.md](diagrams/category_owner_routing.md) · [diagrams/ai_spam_filter.md](diagrams/ai_spam_filter.md) · [diagrams/ticket_intake.md](diagrams/ticket_intake.md) · [diagrams/ivr_tree.md](diagrams/ivr_tree.md) · [diagrams/refund_flow.md](diagrams/refund_flow.md) · [diagrams/loop_guardrails.md](diagrams/loop_guardrails.md)
 
 ## Reproduce
 ```bash

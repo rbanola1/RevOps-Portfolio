@@ -1,5 +1,7 @@
 # AI support agents
 
+> The live desk routes by the inquiry category the customer picks on the Contact Us form, see [contact_form_workflow](../diagrams/contact_form_workflow.md). The AI agents below are a simulated design extension on synthetic data, not part of the live build.
+
 ## Roles
 | Agent | Job | Human control |
 |---|---|---|
